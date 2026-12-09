@@ -1,0 +1,12 @@
+title: ECOLIA — Savoirs scolaires RDC
+description: Notions de cours, exercices corrigés et programmes officiels de la RDC (7e à 4e Humanités scientifiques), rédigés pour les élèves francophones.
+lang: fr
+url: "https://ecolia-course.github.io"
+baseurl: "/ecolia-savoirs-rdc"
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+markdown: kramdown
+exclude:
+  - README.md
+  - LICENSE.md
