@@ -1,0 +1,1635 @@
+---
+layout: default
+title: "Sciences physiques, technologie et TIC — 4e année des Humanités (6e secondaire) — Humanités scientifiques"
+description: "Programme officiel RDC : Sciences physiques, technologie et TIC — 4e année des Humanités (6e secondaire) — Humanités scientifiques. Matrices : savoirs essentiels, compétence, situation, activités, évaluation."
+titre: "Sciences physiques, technologie et TIC — 4e année des Humanités (6e secondaire) — Humanités scientifiques"
+matiere: Sciences physiques, technologie et TIC
+pays: RDC
+langue: fr
+niveau: 4e-HUM
+option: Humanités scientifiques
+type_contenu: "programme officiel (matrices : savoirs essentiels, compétence, situation, activités, évaluation)"
+base: programme_officiel
+source: "Programme éducatif officiel RDC (MEPST / DIPROMAD), mis en forme par ECOLIA — https://ecolia-course.pages.dev"
+nb_matrices: 62
+---
+
+# Sciences physiques, technologie et TIC — 4e année des Humanités (6e secondaire) — Humanités scientifiques
+
+Chaque bloc `###` est autonome : il correspond à une matrice du programme officiel (code officiel dans le titre).
+Contenu repris du programme ; aucune correction ni résolution n'y est ajoutée.
+
+## Index
+
+- `MSPC6.1` Concentration d’une solution
+- `MSPC6.2` Matériel de laboratoire
+- `MSPC6.3` Laboratoire
+- `MSPC6.4` Titrages volumetriques
+- `MSPC6.6` Titrages volumetriques
+- `MPC6.7` Électrochimie
+- `MSPC6.8` Étude de l’atome
+- `MSPC6.9` Étude de l’atome
+- `MSPC6.10` Étude du noyau atomique
+- `MSPC6.11` Étude du noyau atomique
+- `MSPC6.12` Étude du noyau atomique
+- `MSPC6.13` Méthodes physico-chimiques de séparation
+- `MSPC6.14` Identification des cations
+- `MSPC6.15` Identification des anions
+- `MSPC6.16` Technique de préparation des produits de consommation
+- `MSPC6.17` Techniques de préparation des produits de consommation
+- `MSP6.1` Éléments de base de la cinématique
+- `MSP6.2` Mouvement rectiligne uniforme
+- `MSP6.3` Mouvement rectiligne uniformément varie
+- `MSP6.4` Chute libre des corps
+- `MSP6.5` Mouvements circulaires
+- `MSP6.6` Principes de la dynamique
+- `MSP6.7` Balistique
+- `MSP6.8` Dynamique du mouvement circulaire uniforme
+- `MSP6.9` Dynamique du mouvement circulaire uniforme
+- `MSP6.10` Poids d’un corps et attraction universelle
+- `MSP6.11` Forces de frottement
+- `MSP6.12` Ascenseurs
+- `MSP6.13` Mouvement d’une sphère sur un plan incliné
+- `MSP6.14` Résistance de l’air
+- `MSP6.15` Énergie mécanique
+- `MSP6.16` Quantité de mouvement
+- `MSP6.17` Moment cinétique
+- `MSP6.18` Volant
+- `MSP6.19` Marteau
+- `MSP6.20` Notions de thermodynamique
+- `MSP6.21` Moteurs à combustion interne
+- `MSP6.23` Pendule simple
+- `MSP6.24` Pendule pesant
+- `MSP6.25` Pendule élastique
+- `MSP6.26` Pendule conique
+- `MSP6.27` Pendule de torsion
+- `MSP6.28` Pendule magnétique
+- `MSP6.29` Ondes électromagnétiques
+- `MSP6.30` Composition de deux vibrations de même fréquence et d’élongations parallèles
+- `MSP6.31` Interférences mécaniques
+- `MSP6.32` Interférences lumineuses
+- `MSP6.33` Ondes stationnaires
+- `MSP6.34` Notions de base d’acoustique
+- `MSP6.35` Effet doppler
+- `MSP6.36` Lois d’ohm en courant alternatif
+- `MSP6.37` Lois d’ohm en courant alternatif
+- `MSP6.38` Puissance et transformateur
+- `MTIC6.1` Les réseaux informatiques
+- `MTIC6.2` Réseau local filaire (lan)
+- `MTIC6.3` Les réseaux sans fil
+- `MTIC6.4` Les systèmes clients-serveurs
+- `MTIC6.5` Réseaux sociaux
+- `MTIC6.6` Sécurité informatique
+- `MTIC6.7` Big-data et objets connectés
+- `MTIC6.8` Algorithmes de recherche alpha-beta
+- `MTIC6.9` Intelligence artificielle
+
+---
+### MSPC6.1 — Concentration d’une solution
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: concentration d’une solution 4e-HUM ; cours concentration d’une solution 4e année des Humanités (6e secondaire) RDC ; exercices concentration d’une solution 4e-HUM ; preparation d’une solution titree
+- savoirs_essentiels: PREPARATION D’UNE SOLUTION TITREE
+- competence: Traiter des situations faisant appel à : Préparation d’une solution titrée.
+- exemple_situation: L’enseignant de sciences physiques de la 4e année des humanités scientifiques au collège Shabana à Kabinda constate que ses élèves ne savent pas préparer des solutions diluées à partir des solutions et substances commerciales à fortes concentrations. Pour ce faire, il les amène au laboratoire, les regroupe, leur donne un protocole et leur demande de préparer des solutions titrées par dilution et par pesée partant des solutions et substances commerciales.
+- activites_eleve:
+  - (1) Dilution
+  - Restituer la définition de la dilution
+  - Schématiser la dilution
+  - Expliquer le mélange des solutions de même nature le mélange des solutions antagonistes
+  - Effectuer les calculs des concentrations des solutions en utilisant les formules de dilution
+  - Restituer la définition d’une solution titrée
+  - (2) Préparation d’une solution par dilution
+  - Actions de l’élève
+  - Contenus sur lesquels s’appliquent les actions
+  - Rassembler le matériel et les produits indispensables pour la manipulation.
+  - Identifier les variables théoriques de la préparation
+  - Calculer la quantité du solvant à ajouter en utilisant la formule de la concentration : C1. V1= C2 .V2
+  - Prélever la quantité calculée à l’étape précédente à l’aide d’une pipette.
+  - Remplir la fiole jaugée au ¾ avec de l’eau distillée
+  - Verser le volume prélevé dans la fiole jaugée.
+  - Ajouter du solvant jusqu’à l’obtention du volume total de solution maximal.
+  - Boucher la fiole jaugée
+  - Placer le pouce sur le bouchon de la fiole afin d’assurer une meilleure étanchéité.
+  - Agiter pour homogénéiser la solution
+  - Etiqueter le produit préparé
+  - Nettoyer et ranger le matériel
+  - (3) Préparation d’une solution par pesée
+  - Disposer du matériel et des produits nécessaires
+  - Effectuer les calculs pour déterminer la quantité du solide à peser
+  - Poser la capsule sur la balance et effectuer le tarage
+  - Peser la masse précise du soluté
+  - Introduire le solide pesé dans une fiole jaugée en se servant éventuellement d’un entonnoir
+  - Rincer la capsule et l’entonnoir avec de l’eau distillée sur la fiole jaugée
+  - Remplir la fiole jaugée au ¾ avec de l’eau distillée
+  - Agiter pour dissoudre le soluté
+  - Compléter le volume en ajoutant de l’eau distillée jusqu’au trait de jauge
+  - Boucher la fiole jaugée
+  - Placer le pouce sur le bouchon de la fiole afin d’assurer une meilleure étanchéité
+  - Agiter pour homogénéiser la solution
+  - Etiqueter La solution ou le produit préparé
+  - Nettoyer et ranger le matériel
+- evaluation_items: 1) Exemples d’items • Citer les deux modes de préparation d’une solution • Préparer une solution décimolaire de KOH. 2) Situation similaire à traiter. Préparation de 500 ml d’une solution centimolaire de HNO3 à partir de la solution commerciale de HNO3 (d= 1.33 et 52.5 %).
+
+### MSPC6.2 — Matériel de laboratoire
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: matériel de laboratoire 4e-HUM ; cours matériel de laboratoire 4e année des Humanités (6e secondaire) RDC ; exercices matériel de laboratoire 4e-HUM ; securite au laboratoire
+- savoirs_essentiels: SECURITE AU LABORATOIRE
+- competence: Traiter des situations faisant appel à : Sécurité au laboratoire.
+- exemple_situation: Les parents des élèves du collège Maele de Kisangani constatent que leurs enfants des humanités scientifiques sont souvent exposés à des risques de santé chaque fois qu’ils travaillent au laboratoire et ce, par manque de dispositions sécuritaires adéquates. Interpellé par le comité des parents sur cette situation, le préfet des études dudit collège demande à l’enseignant des sciences physiques de prendre toutes ses dispositions pour que pareille situation ne puisse plus arriver. L’enseignant à son tour regroupe ses élèves de la 4e année des humanités scientifiques et leur demande d’élaborer sous sa supervision des normes de sécurité et un code de bonne conduite à observer au laboratoire.
+- activites_eleve:
+  - (1) Les obligations au laboratoire
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Porter une blouse en coton et non en polyester (le coton brûle en cas de contact avec une flamme, alors que le polyester fond et adhère à la peau).
+  - Laver soigneusement les mains en entrant/sortant du laboratoire, avant de prendre un repas, ou avant d'aller aux toilettes
+  - Repérer les emplacements de matériel de sécurité : douche fixe de premiers secours, extincteur, etc
+  - Se débarrasser des bijoux et des maquillages
+  - Attacher les cheveux ( pour les filles)
+  - Porter des lunettes de sécurité, masque, gants, etc. pendant les manipulations
+  - Eviter • de traîner au sol ou sur les paillasses, les objets inutiles
+  - • les accumulations de grandes quantités (solvants, emballages, déchets, etc.) sur la paillasse
+  - • de stocker des contenants dangereux (flacons en verre, ...) près d'un bord de paillasse, ou sur un bord d'étagère.
+  - Fermer solidement les bouteilles de gaz et les éloigner de toute source de chaleur
+  - Manipuler Un produit gazeux ou volatil sous une hotte
+  - Ranger le matériel dès qu’il n’est plus nécessaire
+  - Gérer bien l’espace et le temps de travail
+  - Etiqueter tous les flacons et emballages
+  - Lire les instructions d'un matériel ou d'un flacon du commerce
+  - Vérifier le matériel en verre avant utilisation
+  - Se référer aux pictogrammes quand ils sont présents
+  - Mettre les poisons, les matières dangereuses, les acides, les bases, les liquides inflammables, les produits périmés, dans des endroits protégés
+  - Installer une poubelle pour la verrerie, une pour les métaux et une pour les matières décomposables
+  - Vérifier régulièrement les moyens de sécurité (extincteurs, alarmes d'incendie, , ventilation, etc.)
+  - (2) Les interdictions au laboratoire
+  - Eviter • de fumer
+  - • de boire
+  - • de préparer ou de manger dans le laboratoire
+  - Pipeter à la bouche tout produit chimique est interdit
+  - Utiliser les pro pipettes pour pipeter tout produit chimique
+  - Manipuler • un produit inflammable à proximité d’une flamme ou d’un point chaud est strictement interdit
+  - • sans lunettes de protection, sans blouse et sans gants adaptés est aussi interdit
+  - Verser l’acide concentré dans l’eau et non le contraire
+- evaluation_items: • Dire pourquoi il est conseillé de porter une blouse en coton et non en polyester dans un laboratoire? • Expliquer le rôle d’un extincteur au laboratoire.
+- evaluation_situation: Visite dans le laboratoire d’un centre de recherche en sciences physiques
+
+### MSPC6.3 — Laboratoire
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: laboratoire 4e-HUM ; cours laboratoire 4e année des Humanités (6e secondaire) RDC ; exercices laboratoire 4e-HUM ; materiel de laboratoire
+- savoirs_essentiels: MATERIEL DE LABORATOIRE
+- competence: Traiter des situations faisant appel à : Matériel de laboratoire.
+- exemple_situation: Dans le cadre de la modernisation des enseignements des sciences, le laboratoire du collège Bienheureuse Annualité vient d’être approvisionné en matériel de laboratoire. Après avoir équipé la salle de laboratoire en armoires, étagères, tabourets…, le préfet de ladite école demande à l’enseignant des sciences physiques de procéder au classement du matériel de laboratoire reçu. Ce dernier à son tour, amène ces élèves de la 4e année des humanités scientifiques au laboratoire, les regroupe, leur remet un catalogue et leur demande de (d’) : - Ranger les matériels de laboratoire selon les règles d’usages, de nommer et d’expliquer leur utilité - Elaborer une fiche descriptive du matériel de laboratoire
+- activites_eleve:
+  - Observer le matériel de laboratoire
+  - Lire attentivement le catalogue
+  - Expliquer les matériaux utilisés dans la fabrication du matériel de laboratoire
+  - Nommer les différents matériels
+  - Ranger les matériels selon leurs usages
+  - Elaborer la fiche descriptive du matériel de laboratoire
+- evaluation_items: • Citer quelques matériels de laboratoire en verre • Donner l’importance d’une pipette jaugée.
+- evaluation_situation: Fabrication du matériel de laboratoire à partir des ressources locales.
+
+### MSPC6.4 — Titrages volumetriques
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: titrages volumetriques 4e-HUM ; cours titrages volumetriques 4e année des Humanités (6e secondaire) RDC ; exercices titrages volumetriques 4e-HUM ; titrages acido-basiques titrages par précipitation
+- savoirs_essentiels: Titrages acido-basiques Titrages par précipitation
+- competence: Traiter des situations faisant appel à : Titrages acido-basiques.
+- exemple_situation: Au laboratoire des sciences physiques de l’institut Ebenga à Kinshasa, l’enseignant des sciences physiques constate la présence d’un flacon étiqueté « solution H2SO4 » dont la concentration n’est pas indiquée. Et pourtant, les élèves devraient utiliser cette solution acide pour une manipulation prochaine. A ce sujet, l’enseignant regroupe ces élèves et leur demande de déterminer la concentration de cet acide en utilisant une méthode appropriée. Ils devront aussi expliquer la démarche scientifique suivie. Monsieur Mulopwe Kimba, géologue et chercheur de son état, apporte au laboratoire des sciences physiques de l’institut Mbutwile de Malemba-N’kulu un échantillon de minerai d’argent dont il en veut connaitre la teneur. Ayant réceptionné le minerai, l’enseignant des sciences physiques de ladite école amène les élèves de la 4e année des humanités scientifiques au laboratoire, les regroupe, leur remet un protocole et leur demande de déterminer la teneur de l’argent dans le minerai. Ils devront aussi décrire la démarche scientifique suivie.
+- activites_eleve:
+  - (1) Détermination de la concentration de H2SO4
+  - Rassembler le matériel et les réactifs
+  - Réaliser un montage du titrage volumétrique
+  - Prélever un échantillon de volume connu de la solution de H2SO4 et la mettre dans un bécher
+  - Ajouter dans la solution acide quelques gouttes d’un indicateur coloré
+  - Remplir la burette de la solution de base (NaOH) de concentration connue
+  - Ouvrir le robinet de la burette
+  - Laisser couler goutte à goutte la solution de NaOH dans la solution de H2SO4
+  - Fermer le robinet de la burette au changement de coloration de la solution se trouvant dans le bécher (point équivalent)
+  - Lire sur la burette, le volume de la solution de NaOH utilisé
+  - Déterminer la concentration de la solution de H2SO4 en utilisant la relation fondamentale de la volumétrie
+  - (2) Titrage volumétrique
+  - Restituer la définition du titrage volumétrique
+  - Schématiser le titrage volumétrique
+  - Enumérer le matériel de laboratoire utilisé dans le titrage volumétrique
+  - Citer les types de titrages volumétriques
+  - Formuler la relation fondamentale de la volumétrie
+  - (3) Titrages acido-basiques
+  - Restituer les définitions de :
+  - • neutralisation,
+  - • acidimétrie,
+  - • alcalimétrie,
+  - • courbe de neutralisation,
+  - • point équivalent.
+  - Calculer le pH lors du titrage
+  - Tracer la courbe de neutralisation
+  - Déterminer le domaine du saut du pH
+  - Restituer la définition d’un indicateur coloré
+  - Décrire les types d’indicateurs colorés
+  - Choisir les indicateurs colorés
+  - Utiliser
+  - Calculer les erreurs de titrage dues aux indicateurs colorés
+  - (1) Détermination de la teneur en Ag du minerai
+  - Rassembler le matériel et les réactifs
+  - Observer le minerai
+  - Peser l’échantillon (m1)
+  - Dissoudre l’échantillon dans une solution de HNO3
+  - Ajouter le HCl pour précipiter l’ion Ag+
+  - Filtrer la solution
+  - Laver le précipité de AgCl
+  - Sécher
+  - Peser le précipité (m2)
+  - Effectuer des calculs pour déterminer la teneur de l’argent dans le minerai
+  - (2) La gravimétrie
+  - Restituer la définition de la gravimétrie
+  - Enumérer les étapes de la gravimétrie
+  - Calculer • le facteur gravimétrique,
+  - • la masse et le pourcentage en masse de la substance à doser
+  - Enoncer la définition de l’argentimétrie
+  - Citer les méthodes de dosages par argentimétrie (Gay-Lussac,
+  - Mohr, Charpentier-Volhard et Fajans). Expliquer
+- evaluation_items: . Exemples d’items • Citer les types de titrages volumétriques • Définir : a) l’acidimétrie b) l’alcalimétrie • Schématiser le titrage volumétrique
+- evaluation_situation: . Situation similaire à traiter Dosage de 40 ml de soude caustique à partir d’une solution commerciale d’acide chlorhydrique (d=1.19 et 37%) diluée dix fois. MSPC 6. 5 TITRAGES VOLUMETRIQUES (1). Exemples d’items • Enumérer les étapes de la gravimétrie • Citer les méthodes de dosages argentimétriques (2). Situation similaire à traiter Expliquer et effectuer le dosage du Baryum
+
+### MSPC6.6 — Titrages volumetriques
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: titrages volumetriques 4e-HUM ; cours titrages volumetriques 4e année des Humanités (6e secondaire) RDC ; exercices titrages volumetriques 4e-HUM ; titrages d’oxydoreduction
+- savoirs_essentiels: TITRAGES D’OXYDOREDUCTION
+- competence: Traiter des situations faisant appel à : Titrages d’oxydoréduction.
+- exemple_situation: Madame Huguette Kilubuka, propriétaire de la clinique de beauté « Tout est grâce » vient de réceptionner une quantité de solution commerciale d’eau oxygénée à 10 volumes. Produit qu’elle utilise souvent dans les soins esthétiques de ses clients. Dans le but de se rassurer de la qualité du produit, elle se réfère à Monsieur Pierre Banza, enseignant des sciences physiques au Lycée Amani de Kalemie à qui elle donne un échantillon du produit pour qu’il l’aide à déterminer sa concentration. A son tour, l’enseignant amène le produit au laboratoire de l’école, regroupe ses élèves de la 4ème des humanités scientifiques et leur demande d’effectuer le dosage de cette eau oxygénée.
+- activites_eleve:
+  - (1) Dosage de l’eau oxygénée à 10 volumes
+  - Rassembler le matériel et les réactifs
+  - Réaliser le montage du titrage
+  - Diluer la solution commerciale de H2O2 à 10 volumes (10 fois)
+  - Prélever 10 ml de cette solution et la mettre dans le bécher
+  - Remplir la burette de la solution de KMnO4 2.10-2 M
+  - Ouvrir le robinet de la burette
+  - Laisser couler goutte à goutte la solution de KMnO4 dans la solution de
+  - H2O2
+  - Fermer le robinet de la burette à l’apparition de la coloration rose de la solution se trouvant dans le bécher
+  - Lire sur la burette, le volume de la solution de KMnO4 utilisé
+  - Déterminer Par calcul la concentration de la solution de H2O2
+  - (2) Réaction d’oxydoréduction
+  - Restituer la définition de :
+  - • oxydation,
+  - • réduction,
+  - • nombre d’oxydation,
+  - • réaction d’oxydoréduction,
+  - • oxydant et réducteur
+  - Ecrire • une équation d’oxydation
+  - • une équation de réduction
+  - • une réaction d’oxydoréduction
+  - Calculer le nombre d’oxydation
+  - Identifier le couple oxydant et le couple réducteur dans une équation redox
+  - Equilibrer une équation d’oxydoréduction
+  - (3) Manganimétrie
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Restituer la définition de la manganimétrie
+  - Ecrire les équations de réduction de l’ion MnO4- selon la nature du milieu réactionnel
+  - Effectuer le titrage manganimétrique
+  - Enumérer les avantages et inconvénients de la manganimétrie
+  - Equilibrer les équations en manganimétrie
+  - Résoudre les exercices de manganimétrie
+  - (4) Iodométrie / iodimétrie
+  - Actions (de l’élève)
+  - Restituer la définition de :
+  - • l’Iodométrie
+  - • Iodimétrie
+  - Ecrire la demi-équation redox du couple I2/2I-
+  - Effectuer les titrages en iodométrie / Iodimétrie
+  - Enumérer les avantages et inconvénients de l’iodométrie
+  - Equilibrer les équations en iodométrie
+  - Résoudre les exercices en iodométrie
+- evaluation_items: . Exemples d’items • Définir une réaction d’oxydoréduction • Expliquer l’équation redox suivante : KI + NaBrO3 + H2SO4 → NaBr + K2SO4 + I2 + H2O • Enumérer les avantages du titrage en retour
+- evaluation_situation: . Situation similaire à traiter Détermination chlorométrique de l’eau de javel par dosage iodométrique suivant l’équation : ClO- + 2I- + 2H+ → Cl- + I2 + H2O Le diode formé est ensuite dosé par le thiosulfate de sodium suivant la réaction : I2 + 2S2O32- → 2I- + S4O62-
+
+### MPC6.7 — Électrochimie
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: MPC | base: programme_officiel
+- requetes_cibles: électrochimie 4e-HUM ; cours électrochimie 4e année des Humanités (6e secondaire) RDC ; exercices électrochimie 4e-HUM ; potentiel redox et pile électrochimique
+- savoirs_essentiels: Potentiel redox et pile électrochimique
+- competence: Traiter des situations faisant appel à : Potentiel redox et pile électrochimique.
+- exemple_situation: Dans le souci de susciter l’esprit de recherche auprès de ses élèves de la 4e année des humanités scientifiques, l’enseignant des sciences physiques de l’institut Lukolela1 de Kikwit amène lesdits élèves dans la salle informatique de l’école, les regroupe et leur demande d’effectuer des recherches en électrochimie sur le Net. A l’issu de cette recherche, chaque groupe devra élaborer un résumé et faire un exposé sur le potentiel redox et la pile électrochimique.
+- activites_eleve:
+  - (1). Potentiel redox
+  - Restituer la définition de : .l’électrochimie le potentiel redox le potentiel standard d’électrode
+  - Schématiser l’électrode à Hydrogène normal
+  - Expliquer la formule de Nernst
+  - Enumérer et expliquer les facteurs influençant le potentiel redox
+  - Etablir la relation entre le potentiel redox et la constante d’équilibre
+  - (2). Pile électrochimique
+  - Restituer la définition d’une pile électrochimique
+  - Schématiser une pile électrochimique
+  - Calculer la force électromotrice d’une pile
+  - Ecrire les équations à l’anode, à la cathode et l’équation globale au sein de la pile
+  - Indiquer le sens des électrons et du courant dans une pile
+  - Prédire le sens d’une réaction redox
+  - Citer les sortes de piles électrochimiques
+- evaluation_items: . Exemples d’items • Schématiser l’électrode à Hydrogène normal • Calculer la f.é.m. de la pile : Ag/Ag+ (E0=+0,800 V) // Cu/Cu2+(E0=+0,34 V).
+- evaluation_situation: . Situation similaire à traiter Expliquer les réactions chimiques dans la pile Daniell.
+
+### MSPC6.8 — Étude de l’atome
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: étude de l’atome 4e-HUM ; cours étude de l’atome 4e année des Humanités (6e secondaire) RDC ; exercices étude de l’atome 4e-HUM ; constituants de l’atome et modeles atomiques
+- savoirs_essentiels: CONSTITUANTS DE L’ATOME ET MODELES ATOMIQUES
+- competence: Traiter des situations faisant appel à : Constituants de l’atome et modèles atomiques.
+- exemple_situation: Monsieur Vasco KAPENGA, enseignant des sciences physiques au groupe scolaire LUBUYE de Kalemie, surprend ses élèves de la 4ème année scientifique en train de discuter sur la neutralité électrique ou non de l’atome. Comme ils ne s’accordaient pas sur la question, il les amène tous dans la salle informatique, les regroupe et leur demande de faire des recherches sur le net afin de répondre aux préoccupations suivantes : - les constituants de l’atome et leurs caractéristiques - les différents modèles atomiques
+- activites_eleve:
+  - (1) Les constituants de l’atome et leurs caractéristiques
+  - Citer les constituants de l’atome
+  - Expliquer les expériences ayant permis la découverte de chaque particule constitutive de l’atome
+  - Enumérer les caractéristiques de chaque constituant de l’atome
+  - Déduire la nature électrique et la masse d’un atome
+  - (2) Les modèles atomiques
+  - Citer les modèles atomiques
+  - Expliquer • le modèle de Thomson
+  - • le modèle de Rutherford Schématiser
+  - Expliquer • le phénomène des spectres atomiques
+  - • le modèle de Bohr
+  - Enoncer les conditions de Bohr
+- evaluation_items: • Citer les constituants d’un atome • Enoncer les conditions de Bohr
+- evaluation_situation: Interprétation du spectre atomique d’Hydrogène
+
+### MSPC6.9 — Étude de l’atome
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: étude de l’atome 4e-HUM ; cours étude de l’atome 4e année des Humanités (6e secondaire) RDC ; exercices étude de l’atome 4e-HUM ; nombres quantiques et structure électronique des atomes.
+- savoirs_essentiels: Nombres quantiques et structure électronique des atomes.
+- competence: Traiter des situations faisant appel à : Nombres quantiques et structure électronique des atomes.
+- exemple_situation: Après que les élèves de 4ème année des humanités scientifiques du Complexe scolaire La Borne ont cherché et réussi brillamment à trouver les constituants de l’atome et les modèles atomiques sur le Net, leur enseignant des sciences, monsieur Kabasele, leur fait remarquer par la suite que les atomes, bien qu’ayant quasiment les mêmes types de constituants, ils n’ont pas la même structure électronique. A ce sujet, elle les amène à nouveau dans la salle informatique, les regroupe et leur demande de faire des recherches sur le Net. Ils devront ainsi : - expliquer les nombres quantiques - énoncer les règles et principes qui président l’écriture de la structure électronique des atomes et des ions - expliquer les orbitales atomiques - Différencier les électrons d’un atome par les nombres quantiques
+- activites_eleve:
+  - (1) Les nombres quantiques
+  - Actions (de l’élève)
+  - Citer le nombre quantique :
+  - • Principal
+  - • Secondaire
+  - • Magnétique
+  - • de spin
+  - Expliquer
+  - Déterminer Les valeurs des nombres quantiques
+  - (2)
+  - (3) Structure électronique des atomes et ions
+  - Enoncer • le principe d’exclusion de Pauli
+  - • la règle de Klechkowski
+  - • la règle de Hund
+  - Décrire les structures électroniques des atomes et ions
+  - (4) Notion d’orbitale
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Expliquer • la notion d’orbitale
+  - • la notion de dualité de la lumière
+  - Restituer la définition de l’orbitale
+  - Enoncer le principe d’incertitude de HEISENBERG
+  - Expliquer les types d’orbitales
+  - Schématiser
+  - Remplir les orbitales de quelques éléments
+  - Expliquer la notion d’activation et d’hybridation des orbitales
+  - Etablir la classification périodique des éléments à partir du remplissage des orbitales
+- evaluation_items: • Enoncer le principe d’exclusion de Pauli • Ecrire la structure électronique de Na Z=11
+- evaluation_situation: Partant de la structure électronique, expliquer la stabilité de l’ion fluor et non de l’atome de Fluor.
+
+### MSPC6.10 — Étude du noyau atomique
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: étude du noyau atomique 4e-HUM ; cours étude du noyau atomique 4e année des Humanités (6e secondaire) RDC ; exercices étude du noyau atomique 4e-HUM ; radioactivite et transformation du noyau
+- savoirs_essentiels: RADIOACTIVITE ET TRANSFORMATION DU NOYAU
+- competence: Traiter des situations faisant appel à : Radioactivité et transformation du noyau.
+- exemple_situation: En effectuant des recherches sur le Net, monsieur SIOSIO, élève de la 4ème année des humanités scientifiques au collège St Théophile est informé de l’accessibilité très restreinte et réglementée dans les mines d’Uranium de Shinkolobwe au Haut Katanga. A l’école, il demande à son enseignant des sciences physiques de lui fournir des éclaircissements à ce sujet. Ce dernier à son tour amène tous ses élèves de la 4ème année des humanités scientifiques dans la salle informatique, les regroupe, leur demande d’effectuer des recherches sur le Net et d’expliquer : - le comportement et les caractéristiques de l’Uranium - les effets induits de l’Uranium
+- activites_eleve:
+  - (1) Radioactivité
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Restituer la définition de la radioactivité
+  - Expliquer la découverte de la radioactivité
+  - Enumérer les rayonnements radioactifs
+  - Expliquer
+  - Donner les propriétés des rayonnements radioactifs
+  - Citer les effets des rayonnements radioactifs
+  - Expliquer
+  - Ecrire et équilibrer les équations nucléaires
+  - (2) La détection radioactive
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Restituer la définition de la détection radioactive
+  - Expliquer le principe de détection radioactive
+  - Citer les appareils de détection radioactive
+  - Schématiser
+  - Expliquer le fonctionnement des appareils de détection radioactive
+  - (3) Transformations des noyaux
+  - Expliquer la stabilité nucléaire
+  - Tracer la ligne de stabilité des noyaux
+  - Interpréter
+  - Enumérer les types de radioactivités
+  - Expliquer
+  - Restituer la définition de la transmutation nucléaire
+  - Citer et décrire les types de transmutations nucléaires
+  - Décrire la famille radioactive
+  - Expliquer la loi de désintégration radioactive
+- evaluation_items: • Définir : a) la radioactivité b) la famille radioactive • Enumérer trois appareils de détection radioactive
+- evaluation_situation: Etude de la famille nucléaire de l’Uranium-238.
+
+### MSPC6.11 — Étude du noyau atomique
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: étude du noyau atomique 4e-HUM ; cours étude du noyau atomique 4e année des Humanités (6e secondaire) RDC ; exercices étude du noyau atomique 4e-HUM ; energie nucleaire et son utilisation.
+- savoirs_essentiels: ENERGIE NUCLEAIRE ET SON UTILISATION.
+- competence: Traiter des situations faisant appel à : Energie nucléaire et son utilisation.
+- exemple_situation: A l’issue de l’étude du noyau atomique, l’élève Amani de la quatrième année des humanités scientifiques à l’institut ENANO, se souvient de l’histoire de la deuxième guerre mondiale et du lancement de la bombe atomique sur Hiroshima et Nagasaki. Soucieux d’être éclairé à ce sujet, il pose le problème à son enseignant des sciences physiques. Celui-ci à son tour regroupe ses élèves de la 4e année des humanités scientifiques et leur demande d’expliquer le fait que l’atome, un élément matériel peut produire de l’énergie.
+- activites_eleve:
+  - (1) Energie nucléaire
+  - Expliquer le défaut de masse et l’énergie de liaison
+  - Citer les deux types d’énergies nucléaires
+  - Restituer la définition de la fusion nucléaire et de la fission nucléaire
+  - Décrire la fusion nucléaire la fission nucléaire
+  - Schématiser le mécanisme de la fission nucléaire
+  - Expliquer la réaction en chaine le principe d’une bombe nucléaire
+  - (2) Réacteur nucléaire
+  - Restituer la définition du réacteur nucléaire
+  - Schématiser le réacteur nucléaire
+  - Décrire le fonctionnement du réacteur nucléaire
+  - Enumérer les applications du réacteur nucléaire
+  - Restituer la définition d’un accélérateur de particules
+  - Citer et expliquer les accélérateurs des particules
+- evaluation_items: • Citer les deux types d’énergies nucléaires • Schématiser un réacteur nucléaire
+- evaluation_situation: . Situation similaire à traiter Expliquer le fonctionnement du cyclotron
+
+### MSPC6.12 — Étude du noyau atomique
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: étude du noyau atomique 4e-HUM ; cours étude du noyau atomique 4e année des Humanités (6e secondaire) RDC ; exercices étude du noyau atomique 4e-HUM ; radio-isotopes et leurs applications
+- savoirs_essentiels: RADIO-ISOTOPES ET LEURS APPLICATIONS
+- competence: Traiter des situations faisant appel à : Radio- isotopes et leurs applications.
+- exemple_situation: Lors d’une visite guidée au sein de la salle d’imagerie médicale de l’Hôpital Général Militaire du Camp Lieutenant Kokolo, les élèves de la 4e année des humanités scientifiques de l’institut Kimbuta1 constatent qu’un produit est injecté au malade avant de passer devant le scanner de la prostate. D’après les explications fournies par le radiologue aux élèves, ce produit contient un radio-isotope qui permet de détecter rapidement les anomalies de fonctionnement de la prostate. De retour à l’école, l’enseignant regroupe ses élèves, leur demande de rédiger un rapport de visite dans lequel ils devront expliquer les radio-isotopes et leurs applications dans la vie pratique.
+- activites_eleve:
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Rédiger un rapport de visite
+  - Restituer la définition d’un radio-isotope
+  - Enumérer les différents domaines d’applications des radioisotopes
+  - Expliquer le rôle des radio-isotopes dans la médecine, biologie, agriculture, chimie, géologie et dans l’industrie
+  - Restituer la définition de la géochronologie nucléaire
+  - Donner le principe de la géochronologie nucléaire
+  - Ecrire l’équation de désintégration des radio-isotopes
+  - Expliquer la méthode de datation :
+  - • des roches
+  - • des échantillons organiques
+- evaluation_items: . Exemples d’items • Enoncer le principe de la géochronologie nucléaire • Expliquer le rôle des radio-isotopes dans la chimie
+- evaluation_situation: . Situation similaire à traiter Eradication des ravageurs de maïs à l’aide des radio-isotopes.
+
+### MSPC6.13 — Méthodes physico-chimiques de séparation
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: méthodes physico-chimiques de séparation 4e-HUM ; cours méthodes physico-chimiques de séparation 4e année des Humanités (6e secondaire) RDC ; exercices méthodes physico-chimiques de séparation 4e-HUM ; chromatographie sur couche mince (c.c.m)
+- savoirs_essentiels: CHROMATOGRAPHIE SUR COUCHE MINCE (C.C.M)
+- competence: Traiter des situations faisant appel à : Chromatographie sur couche mince.
+- exemple_situation: La chlorophylle est un pigment qui permet aux plantes de réaliser la photosynthèse; soit la fabrication de glucose et d’oxygène à partir de gaz carbonique et de l’eau. Cette réaction catalysée par la lumière produit de grandes quantités d’oxygène. Ce que l’on nomme chlorophylle est en réalité un mélange de plusieurs molécules de structures très proches. On en dénombre actuellement cinq que l’on distingue par l’appellation de chlorophylles a,b, c, d et f. Les chlorophylles a et b sont les plus abondantes dans les végétaux à feuilles vertes. C’est dans cette optique, que l’enseignant des sciences physiques de la 4ème année des humanités, regroupe ses élèves au laboratoire de chimie, leur demande d’isoler et d’identifier les chlorophylles des feuilles d’épinard. En plus, ils devront expliquer la démarche suivie.
+- activites_eleve:
+  - (1) Extraction de la chlorophylle
+  - Rassembler le matériel et les produits nécessaires
+  - Couper quelques feuilles d’épinard
+  - Placer les feuilles d’épinard dans un mortier
+  - Ajouter aux feuilles coupées un peu de sable (pour faciliter le broyage), éventuellement une pointe de spatule de
+  - Ca(HCO36.7)2 et quelques ml de propanone (acétone).
+  - Broyer le tout sous ventilation
+  - Filtrer le mélange
+  - Obtenir la chlorophylle
+  - (2) Séparation des types de chlorophylles
+  - Préparer une plaque de gel de silice en faisant un trait horizontal au moyen d’un crayon à papier à ~1,5 cm du bas de la plaque
+  - N.B: Veuillez ne pas presser avec le crayon pour ne pas endommager la couche de silice).
+  - Prélever au moyen d'un tube capillaire un peu du filtrat et le déposer sous forme d’un spot sur le centre du trait de crayon.
+  - Placer la plaque dans une cuve à chromatographie contenant l’éluant
+  - (composé de100ml d’éther de pétrole, 10ml d’isopropanol et
+  - 0,25ml d’eau).
+  - Laisser migrer le solvant jusqu’à environ 1cm de l’extrémité supérieure de la plaque.
+  - Sortir la plaque de la cuve,
+  - Marquer avec un crayon le front du solvant, entourer tous les spots laisser sécher la plaque sous hotte de ventilation
+  - Calculer les Rf de tous les spots obtenus
+  - Photographier /
+  - Photocopier la plaque car la couleur des spots disparaît avec le temps.
+  - (3) Notions de chromatographie sur couche mince
+  - Restituer la définition de la chromatographie
+  - Donner l’historique de la chromatographie sur couche mince
+  - Enoncer le principe de la chromatographie sur couche mince
+  - Expliquer les principaux éléments d’une séparation chromatographique sur couche mince.
+- evaluation_items: • Citer les principaux éléments d’une séparation chromatographique sur couche mince • Expliquer le principe d’une chromatographie sur couche mince
+- evaluation_situation: . Situation similaire à traiter Réaliser la chromatographie sur couche mince de piment jaune.
+
+### MSPC6.14 — Identification des cations
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: identification des cations 4e-HUM ; cours identification des cations 4e année des Humanités (6e secondaire) RDC ; exercices identification des cations 4e-HUM ; cations des 1er, 2e et 3e groupes
+- savoirs_essentiels: Cations des 1er, 2e et 3e groupes
+- competence: Traiter des situations faisant appel à : Cations des 1er, 2e et 3e groupes.
+- exemple_situation: Monsieur Rombaut Ngoyi, chercheur au CEREDIP, apporte un échantillon d’eau de source au laboratoire des sciences physiques du collège Boboto pour des analyses et ce, en rapport avec ses recherches sur les métaux. L’enseignant des sciences physiques de ladite école amène ses élèves de la 4ème année scientifique au laboratoire, les regroupe, leur donne un protocole et leur demande d’identifier les cations éventuellement présents dans cette eau. Ils devront aussi expliquer la démarche scientifique suivie.
+- activites_eleve:
+  - (1) Identification des cations du 1er groupe : Ag+, Hg22+, Pb2+…
+  - Rassembler le matériel et les réactifs
+  - Prélever 2 ml d’eau de source et la mettre dans un tube à essai
+  - Préparer une solution de HCl 1M
+  - Verser quelques gouttes de la solution de HCl dans le tube contenant l’eau de source
+  - Observer la réaction
+  - Décanter s’il y a formation d’un précipité
+  - Justifier l’existence des cations du 1er groupe dans l’eau de source
+  - (2) Identification des cations du 2e groupe : Cu2+, Bi3+, Cd2+…
+  - Rassembler le matériel et les réactifs
+  - Prélever 2 ml d’eau de source et la mettre dans un tube à essai
+  - Ajouter quelques gouttes de HNO3 à l’eau de source (pH environ 0.5).
+  - Verser quelques gouttes de thioacétamide ou d’un autre réactif qui produit les ions S2-
+  - Observer la réaction
+  - Décanter s’il y a formation d’un précipité
+  - Justifier l’existence des cations du 2e groupe dans l’eau de source
+  - (3) Identification des cations du 3e groupe : Co2+, Zn2+, Ni2+…
+  - Rassembler le matériel et les réactifs
+  - Prélever 2 ml d’eau de source et la mettre dans un tube à essai
+  - Ajouter quelques gouttes de solution basique à l’eau de source (pH environ 8-9).
+  - Verser quelques gouttes d’un réactif qui produit les ions S2-
+  - Observer la réaction
+  - Décanter s’il y a formation d’un précipité
+  - Justifier l’existence des cations du 3e groupe dans l’eau de source
+- evaluation_items: . Exemples d’items • Citer quelques cations du 1er et du 2e groupe • Expliquer le mode opératoire pour identifier les cations du 3e groupe
+- evaluation_situation: . Situation similaire à traiter Chercher et appliquer le protocole d’identification des cations du 4ème groupe : Ba2+, Ca2+
+
+### MSPC6.15 — Identification des anions
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: identification des anions 4e-HUM ; cours identification des anions 4e année des Humanités (6e secondaire) RDC ; exercices identification des anions 4e-HUM ; anions des 1er et 2e groupes
+- savoirs_essentiels: Anions des 1er et 2e groupes
+- competence: Traiter des situations faisant appel à : Anions des 1er et 2e groupes.
+- exemple_situation: Satisfait de l‘excellent travail exécuté par les élèves du collège Boboto sur l’identification des cations de son échantillon d’eau de source, monsieur Rombaut Ngoyi, chercheur au CEREDIP, revient au même collège pour faire analyser des anions éventuels dans un échantillon de la même eau de source. L’enseignant des sciences physiques de ladite école amène ses élèves de la 4e année scientifique au laboratoire, les regroupe, leur donne un protocole et leur demande d’identifier les anions éventuellement présents dans cette eau. Ils devront aussi expliquer la démarche scientifique suivie.
+- activites_eleve:
+  - (1) Identification des anions du 1er groupe : SO42- , SO32- , CO32-…
+  - Disposer du matériel et des réactifs
+  - Prélever 2 ml d’eau de source et la mettre dans un tube à essai
+  - Verser quelques gouttes de la solution de BaCl2(en solution neutre ou faiblement basique) dans le tube contenant l’eau de source
+  - Observer la réaction
+  - Décanter s’il y a formation d’un précipité
+  - Justifier l’existence des anions du 1er groupe dans l’eau de source
+  - (2) Identification des anions du 2e groupe : I- , Cl-, Br-…
+  - Disposer du matériel et des réactifs
+  - Prélever 2 ml d’eau de source et la mettre dans un tube à essai
+  - Ajouter quelques gouttes de nitrate d’argent à l’eau de source
+  - Observer la réaction
+  - Décanter s’il y a formation d’un précipité
+  - Justifier l’existence des anions du 2e groupe dans l’eau de source.
+- evaluation_items: . Exemples d’items • Citer quelques anions du 1er groupe • Expliquer le mode opératoire pour identifier les anions du 2e groupe
+- evaluation_situation: Identification de l’anion permanganate MnO4- dans une solution
+
+### MSPC6.16 — Technique de préparation des produits de consommation
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: technique de préparation des produits de consommation 4e-HUM ; cours technique de préparation des produits de consommation 4e année des Humanités (6e secondaire) RDC ; exercices technique de préparation des produits de consommation 4e-HUM ; preparation d’un indicateur chimique
+- savoirs_essentiels: PREPARATION D’UN INDICATEUR CHIMIQUE
+- competence: Traiter des situations faisant appel à : Préparation d’un indicateur chimique.
+- exemple_situation: Les élèves de la 4e année des humanités scientifiques de l’institut d’Ibanda à Bukavu dans le Sud- Kivu intensifient les manipulations de chimie au laboratoire dans le cadre des préparatifs aux épreuves pratiques d’examen d’état. Par manque d’empois d’amidon (indicateur chimique), ils n’arrivent pas à effectuer l’iodométrie et l’iodimétrie. Saisi du problème, le préfet des études demande à l’enseignant des sciences physiques de préparer ce produit. A son tour, l’enseignant regroupe les mêmes élèves de la 4ème année des humanités scientifiques, leur remet un mode opératoire et leur demande de préparer l’empois d’amidon à partir d’un kilogramme de manioc.
+- activites_eleve:
+  - Consulter le mode opératoire
+  - Rassembler le matériel et les produits nécessaires
+  - Éplucher le manioc
+  - Nettoyer le manioc avec de l’eau
+  - Broyer le manioc
+  - Tremper la pâte obtenue dans l’eau
+  - Secouer le mélange
+  - Reposer le mélange pendant quelques minutes, il se forme deux phases
+  - Filtrer le mélange
+  - Obtenir l’empois d’amidon (phase solide)
+  - Sécher l’empois d’amidon obtenu
+  - Conserver l’empois d’amidon dans un flacon
+  - Etiqueter le produit
+- evaluation_items: • Citer le matériel utilisé dans la préparation de l’empois d’amidon • Expliquer le procédé de l’obtention d’empois d’amidon
+- evaluation_situation: . Situation similaire à traiter Produire de l’amidon au laboratoire à partir du maïs.
+
+### MSPC6.17 — Techniques de préparation des produits de consommation
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: techniques de préparation des produits de consommation 4e-HUM ; cours techniques de préparation des produits de consommation 4e année des Humanités (6e secondaire) RDC ; exercices techniques de préparation des produits de consommation 4e-HUM ; preparation de la peinture latex
+- savoirs_essentiels: PREPARATION DE LA PEINTURE LATEX
+- competence: Traiter des situations faisant appel à : Préparation de la peinture latex.
+- exemple_situation: Le lycée Tuendeleye de Lubumbashi a l’habitude d’accueillir chaque année les élèves de différentes écoles de Lubumbashi pour le jury pratique de chimie à l’examen d’état. En prévision de ses épreuves, la sœur préfet propose de repeindre le laboratoire. L’intendant a circulé dans toutes les quincailleries de la ville, mais hélas, n’a pas trouvé la peinture souhaitée. La sœur recourt enfin à son enseignant des sciences physiques, qui à son tour, regroupe ses élèves de la 4ème année scientifique et leur demande de préparer la peinture (latex blanc) en suivant le mode opératoire préétabli
+- activites_eleve:
+  - Rassembler le matériel et les produits à utiliser
+  - Verser de l’eau dans un récipient en plastique
+  - Ajouter une quantité appropriée de tylose
+  - Agiter la solution pour homogénéiser le tylose et de l’eau
+  - Rajouter la charge, l’oxyde de titane, l’ammoniac…
+  - Malaxer la solution
+  - Homogénéiser
+  - Ajouter le parfum et le conservant
+  - Emballer la peinture obtenue
+  - Etiqueter la peinture obtenue
+  - Conserver la peinture pour usage
+- evaluation_items: • Quels sont les produits qui entrent dans la production d’une peinture latex • Dire l’importance de la charge dans la préparation de la peinture
+- evaluation_situation: Préparation d’une peinture latex pierre de France. II. SCIENCES PHYSIQUES / PHYSIQUE
+
+### MSP6.1 — Éléments de base de la cinématique
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: éléments de base de la cinématique 4e-HUM ; cours éléments de base de la cinématique 4e année des Humanités (6e secondaire) RDC ; exercices éléments de base de la cinématique 4e-HUM ; quelques concepts de la cinématique
+- savoirs_essentiels: Quelques concepts de la cinématique
+- competence: Traiter des situations faisant appel à : Quelques concepts de la cinématique.
+- exemple_situation: A la rentrée scolaire, Monsieur Ndongala qui a la charge d’assurer le cours des sciences physiques en 4HSC au Collège Saint Cyprien, demande à chaque élève de donner son nom, son post nom, relater où et comment il a passé ses grandes vacances. Un garçon se lève et dit : je m’appelle Nimi Tsasa Papy, j’ai passé mes vacances à Boma. J’ai quitté cette ville avant-hier soir vers 18h 00 et je suis arrivé hier à 9h 30. En cours de route, je voyais les arbres et les maisons défiler et trop de remorques nous dépasser. A certains endroits, on roulait vite et à d’autres moins vite. Au niveau de péage, on s’arrêtait pour payer certaines taxes. Partant de ces réponses, Monsieur Ndongala demande à tous les élèves d’y dégager les concepts physiques et de les définir.
+- activites_eleve:
+  - Actions (de l’élève)
+  - Contenus sur lesquels portent les actions
+  - Identifier le mobile le référentiel le mouvement le repos la position le déplacement la trajectoire la durée la vitesse l’accélération
+  - Définir le mobile le référentiel le mouvement le repos la position le déplacement la trajectoire la durée la vitesse l’accélération.
+- evaluation_items: 1. Exemples d’items ➢ Restituer la définition des concepts suivants : référentiel, repère, déplacement, mouvement, vecteur position, vecteur accélération, vecteur vitesse ➢ Faire la différence entre le temps et la durée, l’abscisse et la distance 2. Situation similaire à traiter Demander aux élèves de prendre part à une course organisée lors d’une leçon de gymnastique et identifier certains concepts de la cinématique.
+
+### MSP6.2 — Mouvement rectiligne uniforme
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: mouvement rectiligne uniforme 4e-HUM ; cours mouvement rectiligne uniforme 4e année des Humanités (6e secondaire) RDC ; exercices mouvement rectiligne uniforme 4e-HUM ; définitions, lois et graphiques
+- savoirs_essentiels: Définitions, lois et graphiques
+- competence: Traiter des situations faisant appel à : Définitions, lois et graphiques.
+- exemple_situation: Dans la ville de Kananga au Kasaï central, un véhicule aborde le tronçon de Bena Mukangala.L’ élève Kalala, à pieds, observe le mouvement de ce véhicule et note les données dans le tableau ci-dessous : Durée (en minutes) Distance (en mètres) 0 0 1 5 2 10 3 15 4 2O Monsieur Iyolo, professeur des sciences physiques en 4e HSC de l’Institut Bukole, saisit cette opportunité et demande à ses élèves d’exploiter les données apportées par leur copain en vue de : • déterminer la distance que parcourt ce véhicule à chaque instant, • dire si cette distance est toujours la même à chaque instant ; • donner le nom approprié à cette distance ; • donner le nom au mouvement de ce véhicule; • donner les lois de ce de mouvement ; • faire la représentation graphique
+- activites_eleve:
+  - Observer les données du tableau
+  - Déterminer la distance parcourue après 1, 2, 3 et 4 minutes
+  - Comparer les valeurs trouvées
+  - Donner le nom approprié à cette distance le nom approprié à ce mouvement
+  - Restituer la définition de ce mouvement
+  - Déterminer les lois de ce mouvement les différentes équations de ce mouvement
+  - Représenter les graphiques de ce mouvement
+- evaluation_items: 1. Exemples d’items a) Déterminer les unités SI de l’abscisse et de la vitesse b) Établir les équations horaires de l’abscisse et de la vitesse 2. Situation similaire à traiter Le long du boulevard du 30 juin à Kinshasa, la société TRANSCO a placé des arrêts équidistants de 300m.Un cycliste quitte le premier arrêt à 8h00 et arrive au second à 8h10’, au troisième à 8h20’,au quatrième à 8h30’.Déterminer : - la vitesse du cycliste pour aller d’un arrêt à un autre - la nature du mouvement de ce cycliste.
+
+### MSP6.3 — Mouvement rectiligne uniformément varie
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: mouvement rectiligne uniformément varie 4e-HUM ; cours mouvement rectiligne uniformément varie 4e année des Humanités (6e secondaire) RDC ; exercices mouvement rectiligne uniformément varie 4e-HUM ; définition, lois et graphiques
+- savoirs_essentiels: Définition, lois et graphiques
+- competence: Traiter des situations faisant appel à : Définitions, lois et graphiques.
+- exemple_situation: Un poste de la police à Kinshasa présente les données consignées dans le tableau ci-dessous pour une voiture en circulation sur le tronçon « arrêt Air force – arrêt Bitabe » : t(s) v (m.s-1) ∆𝒗 (m.s-1) a (m.s-2) 0 0 0 0 5 6 +6 1,2 10 12 +6 1,2 15 18 +6 1,2 20 24 +6 1,2 25 30 +6 1,2 Madame Huguette Kilubuka, enseignante des sciences Physiques en 4e HSC au Collège Cardinal Malula de Kinshasa, présente ce tableau à ses élèves et leur demande de décrire le mouvement correspondant à ces données en précisant les lois et l’allure des graphiques.
+- activites_eleve:
+  - Observer les données du tableau
+  - Déterminer la distance parcourue après 5, 10, 15,20 et 25 minutes
+  - Comparer les valeurs trouvées pour la vitesse les valeurs trouvées pour l’accélération
+  - Donner le nom approprié à ce mouvement
+  - Restituer la définition de ce mouvement
+  - Déterminer les lois de ce mouvement les différentes équations de ce mouvement
+  - Représenter les graphiques de ces lois
+- evaluation_items: 1. Exemples d’items a) Déterminer l’équation horaire de l’espace et de la vitesse b) Déterminer la relation qui exprime l’équation de Galilée et l’espace parcouru pendant les intervalles de temps successifs égaux. c) Expliquer les différents graphiques réalisés 2. Situation similaire à traiter Voulant se rendre à une formation sur la réforme des programmes éducatifs du DAS, site de Lukunga à Kinshasa, l’enseignant Kasusula quitte sa maison à 7h00 et roule à la vitesse de 30 km/h. A 7h20’, il prend la vitesse de 35 km/h de peur d’arriver en retard sur le site de formation. Déterminer la durée de son parcours, l’accélération et la distance parcourue par l’enseignant kasusula.
+
+### MSP6.4 — Chute libre des corps
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: chute libre des corps 4e-HUM ; cours chute libre des corps 4e année des Humanités (6e secondaire) RDC ; exercices chute libre des corps 4e-HUM ; définitions, lois et caractères de la pesanteur
+- savoirs_essentiels: Définitions, lois et caractères de la pesanteur
+- competence: Traiter des situations faisant appel à : Définitions, lois et caractères de la pesanteur.
+- exemple_situation: Monsieur Hubert MIHALO, enseignant des Sciences Physiques à l’EDAP/UPN demande à ses élèves de 4e HSC, de décrire le mouvement et déterminer les caractères de la pesanteur en faisant tomber à une même hauteur, un caillou et une feuille de papier duplicateur dans l’air libre.
+- activites_eleve:
+  - Lâcher le caillou à partir d’une certaine hauteur
+  - Prélever la durée de chute du caillou
+  - Lâcher la feuille de papier duplicateur à partir de la même hauteur
+  - Comparer les deux mouvements de chute
+  - Définir le mouvement de chute libre des corps
+  - Déterminer les lois du mouvement de chute libre des corps les caractères de la pesanteur
+- evaluation_items: 1) Exemples d’Items a) Définir le mouvement de chute libre des corps b) Déterminer les caractères de la pesanteur c) Enoncer les lois de chute libre des corps 2) Situation similaire à traiter L’enseignant demande à ses élèves de lâcher, à une même hauteur, certains objets tels que la craie, le coton, le sachet et un bloc de glace pour décrire leurs mouvements.
+
+### MSP6.5 — Mouvements circulaires
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: mouvements circulaires 4e-HUM ; cours mouvements circulaires 4e année des Humanités (6e secondaire) RDC ; exercices mouvements circulaires 4e-HUM ; mouvement circulaire uniforme (mcu) et mouvement circulaire uniforméme
+- savoirs_essentiels: Mouvement circulaire uniforme (MCU) et Mouvement circulaire uniformément varié (MCUV)
+- competence: Traiter des situations faisant appel à : Mouvement circulaire uniforme (MCU) et Mouvement circulaire uniformément varié (MCUV).
+- exemple_situation: Pour illustrer le mouvement circulaire, le professeur met à la disposition de ses élèves un vélo et une barre de craie et leur demande de : • faire une tache sur le pneu arrière de la bicyclette • mettre le pneu arrière en rotation sans qu’il adhère au sol • Observer le mouvement et en déterminer la nature, les caractéristiques et les équations horaires.
+- activites_eleve:
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Placer le vélo en position renversée (selle et guidon plaqués au sol et les deux pneus en haut)
+  - Marquer la tache sur le pneu arrière de la bicyclette avec la craie blanche
+  - Tourner le pneu arrière à l’aide de la pédale
+  - Observer le mouvement de la tache blanche
+  - Définir le mouvement de la tache blanche
+  - Déterminer la nature du mouvement de la tache blanche si la vitesse linéaire ou angulaire :
+  - • est constante
+  - • augmente régulièrement
+  - • diminue régulièrement les relations mathématiques qui caractérisent :
+  - • le mouvement circulaire uniforme
+  - • le mouvement circulaire uniformément varié.
+- evaluation_items: 1) Exemples d’items 1. Déterminer la différence essentielle entre le MRU et le MCU 2. Etablir les relations qui caractérisent : a) les abscisses curviligne et angulaire du MCU ; b) les vitesses linéaire et angulaire du MCU ; c) les abscisses curviligne et angulaire du MCUV ; d) les vitesses linéaire et angulaire du MCUV ; e) les accélérations linéaire et angulaire du MCUV ; 3. Déterminer la relation entre : a) l’abscisse curviligne et l’abscisse angulaire du MCU ; b) vitesse linéaire et vitesse angulaire du MCU ; c) période et fréquence ; d) vitesse angulaire et fréquence ; e) vitesse angulaire et période. 2) Situation similaire à traiter Rechercher par le net ou une documentation les applications courantes du MCU.
+
+### MSP6.6 — Principes de la dynamique
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: principes de la dynamique 4e-HUM ; cours principes de la dynamique 4e année des Humanités (6e secondaire) RDC ; exercices principes de la dynamique 4e-HUM ; lois de newton
+- savoirs_essentiels: Lois de Newton
+- competence: Traiter des situations faisant appel à : Lois de Newton.
+- exemple_situation: En vue de concrétiser les lois de Newton, Monsieur Ngoma, enseignant des sciences physiques en 4e HSC, au Collège Don Bosco, présente à ses élèves un dispositif comprenant un carton chargé posé sur un plan horizontal (table) et un bloc posé sur un plan incliné (pente). Il leur demande de partir des trois lois de Newton pour expliquer pourquoi le carton, bien que pouvant se déplacer horizontalement, se maintient indéfiniment dans cet état et pourquoi le bloc, lui, peut glisser.
+- activites_eleve:
+  - Observer le dispositif
+  - Ressortir les forces agissant sur le carton les forces agissant sur le bloc carré
+  - Donner les caractéristiques des forces agissant sur le carton les caractéristiques des forces agissant sur le bloc carré
+  - Interpréter la première loi de Newton
+  - Illustrer
+  - Interpréter la deuxième loi de Newton
+  - Illustrer
+  - Interpréter la troisième loi de Newton
+  - Illustrer
+  - Appliquer ces lois au système carton-bloc carré
+- evaluation_items: 1) Exemples d’items 1. Expliquer et justifier l’importance du port des ceintures de sécurité exigé aux passagers dans les systèmes de transport (véhicules, trains, etc.) 2. Que se passe-t-il si la résultante des forces agissant sur un objet est nulle ? 3. Un train dont la masse est de 500 tonnes démarre grâce à une force motrice de 70000 N, alors que les frottements (supposés constants) s’élèvent à 30000 N. a) calculer la vitesse acquise après 200 s d’accélération b) calculer l’intensité de la force motrice nécessaire pour maintenir la vitesse acquise 2) Situation similaire à traiter - Schématiser toutes les actions musculaires (forces) appliquées aux deux armoires par les trois opérateurs ci-dessous. - Dire pourquoi et dans quel sens va se déplacer l’armoire droite - Laquelle des deux situations semble plus désespérée et dire pourquoi
+
+### MSP6.7 — Balistique
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: balistique 4e-HUM ; cours balistique 4e année des Humanités (6e secondaire) RDC ; exercices balistique 4e-HUM ; définition, caractéristiques, tir horizontal, tir oblique et parabole 
+- savoirs_essentiels: Définition, caractéristiques, tir horizontal, tir oblique et parabole de sûreté
+- competence: Traiter des situations faisant appel à : Définition, caractéristiques, tir horizontal, tir oblique et parabole de sûreté.
+- exemple_situation: Pour illustrer la notion de balistique, l’enseignant de 4me H.SC met à la disposition de ses élèves une seringue de 10 ml, de l’eau, un mètre ruban, un mètre mesureur en bois, un rapporteur et une table (ou un banc). Il leur demande de : a) jeter de l’eau à l’aide de la seringue selon les angles de 0°, 30°,45°,60° et 90° en disposant celle-ci au même point sur le plan de la table ; b) mesurer, chaque fois, la hauteur maximale atteinte par le jet d’eau et la distance horizontale qui sépare le point de lancement et le point d’impact ; c) comparer ces hauteurs et ces distances horizontales. d) déterminer les différentes grandeurs et leurs définitions
+- activites_eleve:
+  - Aspirer de l’eau à l’aide de la seringue
+  - Jeter de l’eau avec la seringue suivant les différents angles
+  - Mesurer la hauteur maximale du jet d’eau la distance du point de départ au point d’impact du jet d’eau
+  - Comparer les hauteurs maximales et les distances horizontales
+  - Déterminer les caractéristiques du mouvement du jet d’eau
+  - Définir la balistique le projectile ou missile balistique la portée du tir la parabole de sûreté
+- evaluation_items: 1) Exemple d’Items 1. Expliquer ces concepts : a) balistique b) projectile ou missile balistique c) portée du tir 2. Déterminer les différentes équations pour un projectile lancé ; a) horizontalement b) verticalement c) obliquement 2) Situation similaire à traiter Le professeur de la quatrième année des humanités scientifiques amène ses élèves sur le terrain de football de l’école pour y effectuer, en tapant dans le ballon, des tirs verticaux et horizontaux et en déterminer théoriquement les distances réalisées, à partir des équations horaires du mouvement de projectiles.
+
+### MSP6.8 — Dynamique du mouvement circulaire uniforme
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: dynamique du mouvement circulaire uniforme 4e-HUM ; cours dynamique du mouvement circulaire uniforme 4e année des Humanités (6e secondaire) RDC ; exercices dynamique du mouvement circulaire uniforme 4e-HUM ; force centripète et force centrifuge
+- savoirs_essentiels: Force centripète et force centrifuge
+- competence: Traiter des situations faisant appel à : Force centripète et force centrifuge.
+- exemple_situation: Un bus scolaire transportant les élèves de la 4e HSC aborde un virage au niveau du rond-point Ngaba de Kinshasa, décrivant ainsi une trajectoire circulaire de rayon R, à la vitesse V. Pendant ce temps, les élèves ont eu tendance à être éloignés du centre de rotation et entrainés vers l’extérieur du virage. Ils se posent la question de savoir à quoi est dû cela, l’enseignant de physique se trouvant à bord de ce même bus leur dit qu’il s’agit des « effets de centrifugation » dûs à la naissance subite d’une force d’inertie centrifuge agissant sur la masse m de chacun d’eux. Le prof leur demande alors de mettre en évidence les éléments et l’expression mathématique de la force centrifuge subie, et les applications pratiques de cette force.
+- activites_eleve:
+  - Actions (de l’élève)
+  - Identifier les quatre éléments (direction, sens, point d’application, intensité) de la force ressentie par les passagers du bus
+  - Déterminer les éléments de l’expression de la force centrifuge (ou de la force centripète)
+  - Etablir l’expression de la force centrifuge la relation qui caractérise un véhicule dans le virage
+  - Restituer la définition de la force centripète la définition de la force centrifuge
+- evaluation_items: 1) Définir : a) la force centripète b) la force centrifuge
+- evaluation_situation: 2) convertir en radians/s : a)1 tour/min b) 1 tour/s (3) Situation similaire à traiter Tenir la manche d’un seau contenant de l’eau, tourner ce seau à l’aide de votre bras, décrire et expliquer les phénomènes observés.
+
+### MSP6.9 — Dynamique du mouvement circulaire uniforme
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: dynamique du mouvement circulaire uniforme 4e-HUM ; cours dynamique du mouvement circulaire uniforme 4e année des Humanités (6e secondaire) RDC ; exercices dynamique du mouvement circulaire uniforme 4e-HUM ; moment d’inertie
+- savoirs_essentiels: Moment d’inertie
+- competence: Traiter des situations faisant appel à : Moment d’inertie.
+- exemple_situation: Bernard Tshilanda, enseignant des sciences physiques en 4e HS au Collège Bosembo de Kinshasa, présente à ses élèves un balai et leur demande d’exercer le mouvement de rotation en positions (1) et (2) telles qu’indiquées sur la figure cidessous et de dire à quelle position le mouvement est difficile. Cette petite expérience leur permettra de comprendre la notion de moment d’inertie.
+- activites_eleve:
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Prendre le balai en main
+  - Tourner le balai suivant la position (1)
+  - Observer le mouvement
+  - Tourner Le balai suivant la position (2)
+  - Observer le mouvement
+  - Comparer les deux mouvements relativement à la vitesse de rotation du balai
+  - Identifier la position dans laquelle le mouvement du balai est facile la position dans laquelle le mouvement du balai est difficile
+- evaluation_items: 1) Exemples d’items a) Définir le moment d’inertie b) Donner l’unité SI du moment d’inertie 2) Situation similaire à traiter L’enseignant met à la disposition des élèves les objets suivants : un ballon de tennis, un CD, une bague de mariage et une portion du tuyau de la Régideso. Il leur demande de déterminer le moment d’inertie pour chacun de ces objets.
+
+### MSP6.10 — Poids d’un corps et attraction universelle
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: poids d’un corps et attraction universelle 4e-HUM ; cours poids d’un corps et attraction universelle 4e année des Humanités (6e secondaire) RDC ; exercices poids d’un corps et attraction universelle 4e-HUM
+- savoirs_essentiels: Poids d’un corps et attraction universelle
+- competence: Traiter des situations faisant appel à : Poids d’un corps et attraction universelle.
+- exemple_situation: Pour illustrer la notion du poids d’un corps, Monsieur Jules Kasusula, enseignant des sciences physiques au Lycée Notre Dame de la Providence de Kinshasa, amène ses élèves de 4HSC vers l’un de manguiers de l’école et demande à l’élève Djenny Mitongu de prendre un bâton et de cueillir quelques mangues. Pendant l’exécution de cette tâche, les élèves présentes sur le lieu se rendent compte que chaque mangue accrochée au bâton tombe. L’une de ces élèves pose alors la question à Monsieur Jules pour savoir pourquoi toutes ces mangues tombent-elles ? Et ce dernier demande à ces élèves de (d’) : - donner des explications à cette réalité - nommer l’agent causal de la chute de toutes ces mangues - expliquer l’attraction universelle
+- activites_eleve:
+  - Expliquer le pourquoi de la chute de toutes ces mangues
+  - Nommer l’agent causal de la chute de toutes ces mangues
+  - Déterminer les caractéristiques de cet agent causal l’expression mathématique de cet agent causal les paramètres de variation de cet agent causal la différence entre la masse et le poids
+  - Expliquer l’attraction universelle
+  - Enoncer la loi de l’attraction universelle
+  - Déterminer l’expression qui résume cette loi
+  - Définir l’état d’apesanteur
+- evaluation_items: 1) Exemples d’items a) Définir le poids d’un corps b) Donner l’expression du poids d’un corps c) Enoncer la loi de l’attraction universelle d) Différencier la masse d’un corps du poids d’un corps 2) Situation similaire à traiter Le prof montre aux élèves les images des astronautes sur la terre et sur la lune et leur demande de comparer leurs mouvements respectifs.
+
+### MSP6.11 — Forces de frottement
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: forces de frottement 4e-HUM ; cours forces de frottement 4e année des Humanités (6e secondaire) RDC ; exercices forces de frottement 4e-HUM
+- savoirs_essentiels: Forces de frottement
+- competence: Traiter des situations faisant appel à : Forces de frottement.
+- exemple_situation: Pour illustrer la notion frottement, Monsieur Kitenge, enseignant des sciences physiques en 4e HSC à l’Institut Bobokoli de Kinshasa, demande à ses élèves d’apporter des billes, des morceaux de planche, des morceaux de bois et des feuilles de papier. Il leur demande ensuite d’observer le mouvement : • des billes sur la planche en position horizontale et puis inclinée • des morceaux de bois sur la planche en position horizontale et puis inclinée • des feuilles de papier en l’air. A la fin, il leur demande de décrire les phénomènes observés et de les interpréter.
+- activites_eleve:
+  - Lâcher une bille sur une planche en position horizontale
+  - Observer le mouvement de la bille
+  - Décrire
+  - Lâcher une bille sur une planche en position inclinée
+  - Observer le mouvement de la bille
+  - Décrire
+  - Comparer les mouvements de la bille
+  - Lâcher le morceau de bois sur une planche en position horizontale
+  - Observer le mouvement du morceau de bois
+  - Décrire
+  - Lâcher le morceau de bois sur une planche en position inclinée
+  - Observer le mouvement du morceau de bois
+  - Décrire
+  - Comparer les mouvements du morceau de bois
+  - Lâcher une feuille de papier en l’air
+  - Observer Le mouvement de la feuille de papier
+  - Décrire
+  - Interpréter les phénomènes observés
+- evaluation_items: 1) Exemples d’items • Différencier : a) le frottement statique du frottement dynamique b) le frottement de glissement du frottement de roulement c) le frottement sec du frottement visqueux • Quels sont les facteurs susceptibles d’influencer le frottement ? 2) Situation similaire à traiter Amener les élèves devant une table des billards, leur demander d’observer le mouvement de ces billards et en déterminer les types de frottement.
+
+### MSP6.12 — Ascenseurs
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: ascenseurs 4e-HUM ; cours ascenseurs 4e année des Humanités (6e secondaire) RDC ; exercices ascenseurs 4e-HUM ; ascenseurs et tensions mécaniques
+- savoirs_essentiels: Ascenseurs et tensions mécaniques
+- competence: Traiter des situations faisant appel à : Ascenseurs et tensions mécaniques.
+- exemple_situation: Pour atteindre le niveau élevé d’un immeuble on recourt à un ascenseur. En vue de faire comprendre les variations du poids dans un ascenseur (et leurs conséquences physiologiques), le professeur de la 4e année des humanités scientifiques demande à ses élèves d’expliquer et justifier les résultats consignés dans le tableau ci-dessous : POIDS APPARENT ET POIDS REEL LORS DES DIFFERENTS MOUVEMENTS DE L’ASCENSEUR P’=P Poids apparent = Poids réel P’>P Poids apparent > Poids réel P’<P Poids apparent < Poids réel Ascenseur au repos Ascenseur en MRU a) En MRUA vers le haut b) En MRUD vers le bas c) En MRUD vers le haut d) En MRUA vers le bas
+- activites_eleve:
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Considérer un passager dans la cabine d’un ascenseur en mouvement
+  - Schématiser les forces réelles agissant sur lui
+  - Considérer l’accélération «a» prise par la cabine la deuxième loi de Newton
+  - Trouver la valeur de «a» lorsque l’ascenseur est au repos ou en
+  - MRU
+  - Déduire l’expression du poids apparent de la cabine
+  - Considérer l’ascenseur en MRUA vers le haut
+  - Déduire l’expression du poids apparent de la cabine
+  - Considérer l’ascenseur en MRUD vers le haut
+  - Déduire l’expression du poids apparent de la cabine
+- evaluation_items: 1) Exemples d’items Une cage d’ascenseur a une masse de 150 kg ; 4 personnes de masse 75, 60, 50, 45 kg y prennent place. Calculer le travail nécessaire pour les monter au 7e étage (la hauteur de chaque étage est 4 m), (g = 9,8 m/s².) 2) Situation similaire à traiter Etablir les relations du poids apparent d’une personne dans un ascenseur selon que l’ascenseur : -monte et freine ; - monte et accélère ; -descend et freine ; - descend et accélère.
+
+### MSP6.13 — Mouvement d’une sphère sur un plan incliné
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: mouvement d’une sphère sur un plan incliné 4e-HUM ; cours mouvement d’une sphère sur un plan incliné 4e année des Humanités (6e secondaire) RDC ; exercices mouvement d’une sphère sur un plan incliné 4e-HUM ; plan incliné et quelques accélérations b. b. compétence après avoir ré
+- savoirs_essentiels: Plan incliné et quelques accélérations B. B. Compétence Après avoir réalisé l’ensemble des activités proposées, l’élève sera capable de traiter avec succès et de manière acceptable, des situations faisant appel aux savoirs essentiels qui suivent « Plan incliné et quelques accélérations ».
+- exemple_situation: L’élève Phaka de la 4HSC à l’Institut Bobokoli de Kinshasa pose la question suivante à son enseignant des sciences physiques : « Pourquoi chaque fois qu’il faut charger ou décharger notre camion de fûts d’huile, les membres de l’équipage placent toujours une planche en position oblique, et joignant l’arrière du camion au sol horizontal ? » L’enseignant répond en disant qu’il s’agit de l’utilisation d’un plan incliné et demande à tous les élèves d’aller vérifier cette réalité.
+- activites_eleve:
+  - Actions de
+  - (l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Descendre dans la famille de Phaka
+  - Assister au chargement ou déchargement du camion
+  - Observer le mouvement des membres de l’équipage le mouvement des fûts d’huile
+  - Décrire le mouvement des fûts d’huile le dispositif utilisé
+  - Mesurer la longueur de la planche oblique la distance qui sépare l’arrière du camion et le sol horizontal
+  - Estimer la masse d’un fût d’huile
+  - Calculer l’accélération d’un fût d’huile
+  - Définir le plan incliné
+- evaluation_items: 1) Exemples d’items a) Définir un plan incliné b) Donner l’importance d’un plan incliné 2) Situation similaire à traiter Calculer l’accélération de quelques objets qui se déplacent sur un plan incliné.
+
+### MSP6.14 — Résistance de l’air
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: résistance de l’air 4e-HUM ; cours résistance de l’air 4e année des Humanités (6e secondaire) RDC ; exercices résistance de l’air 4e-HUM ; résistance de l’air, traînée, lois et vitesse limite
+- savoirs_essentiels: Résistance de l’air, traînée, lois et vitesse limite
+- competence: Traiter des situations faisant appel à : Résistance de l’air, traînée, lois et vitesse limite.
+- exemple_situation: L’enseignant des sciences physiques de la 4e année des humanités scientifiques demande à ses élèves de mettre en évidence la notion de la résistance de l’air par des actions pratiques. Il leur présente un caillou et une feuille de papier et leur demande de lâcher ces objets d’une même hauteur, observer leurs mouvements de chute et les interpréter.
+- activites_eleve:
+  - Soulever les deux objets à la même hauteur
+  - Lâcher simultanément les deux objets
+  - Observer les mouvements de chute de ces deux objets
+  - Décrire le mouvement de chute de chaque objet
+  - Constater la difficulté ou la facilité de se mouvoir pour l’un des objets
+  - Identifier la cause de cette facilité ou cette difficulté de se mouvoir
+  - Déterminer les facteurs qui influencent cette facilité ou cette difficulté de se mouvoir
+- evaluation_items: 1) Exemples d’items 1. Dire comment agit la résistance de l’air a) Pour un corps immobile dans de l’air en mouvement b) Pour un corps en mouvement dans l’air immobile 2. Comment varie la résistance de l’air sur un mobile dont la vitesse : a) double b) diminue de la moitié 3. Calculer la résistance de l’air s’exerçant sur une automobile dont le coefficient K (½Cx) est voisin de 0,3; la surface du maitre-couple de l’ordre de 2 m2 et qui se déplace dans l’air calme à la vitesse de 72 km/h. 2) Situation similaire à traiter L’enseignant place à la hauteur de 2 m, un papier duplicateur et un caillou. Il lâche simultanément ces deux objets et demande aux élèves de décrire les phénomènes observés
+
+### MSP6.15 — Énergie mécanique
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: énergie mécanique 4e-HUM ; cours énergie mécanique 4e année des Humanités (6e secondaire) RDC ; exercices énergie mécanique 4e-HUM ; travail, puissance et énergie
+- savoirs_essentiels: Travail, puissance et énergie
+- competence: Traiter des situations faisant appel à : Travail, puissance et énergie.
+- exemple_situation: Par suite de la professionnalisation de l’enseignement prônée par le DAS, les élèves de la 4eHSC décident de fabriquer les briques pendant les vacances, comme ils l’avaient autrefois appris à l’école. Le montant gagné pourra ainsi servir au règlement de leurs besoins scolaires. Ils se divisent en deux groupes, A et B, de cinq élèves chacun. Au bout de deux heures le groupe A fabrique 50 briques. Au bout de trois heures, le groupe B fabrique aussi 50 briques. Arrivé après quatre heures et satisfait du travail fait, le patron paie cent dollars à chaque groupe. Le prof demande à la classe d’apprécier ces deux groupes en termes de travail, de puissance et d’énergie.
+- activites_eleve:
+  - Restituer la définition du travail la définition de la puissance la définition de l’énergie
+  - Apprécier chaque groupe en terme de travail
+  - Considérer le temps de travail de chaque groupe
+  - Déterminer la puissance de chaque groupe
+  - Comparer les deux puissances
+  - Identifier le groupe de plus grande puissance
+  - Apprécier chaque groupe en termes d’énergie.
+- evaluation_items: 1. Exemples d’items a) Définir et préciser l’unité des concepts ci-après : - Travail - Puissance - Energie b) Du sol ferme, on tire une pirogue en produisant un travail définit par W = F.AB cos (). On demande de ressortir tous les paramètres de W et de donner leurs unités dans le Système International (SI) 2. Situation similaire à traiter Le préfet du Groupe Scolaire du Mont Amba demande à sa secrétaire de lui rendre un petit service en poussant sa voiture, mais elle n’arrive pas à la faire démarrer. Poussée par le préfet lui-même, la voiture démarre. Lors de la leçon de physique sur le travail, la puissance et l’énergie mécanique, le professeur demande à ses élèves qui ont assisté au démarrage de la voiture d’expliquer le succès de Monsieur le préfet en termes de force, puissance et énergie.
+
+### MSP6.16 — Quantité de mouvement
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: quantité de mouvement 4e-HUM ; cours quantité de mouvement 4e année des Humanités (6e secondaire) RDC ; exercices quantité de mouvement 4e-HUM ; conservation de la quantité de mouvement et applications
+- savoirs_essentiels: Conservation de la quantité de mouvement et applications
+- competence: Traiter des situations faisant appel à : Conservation de la quantité de mouvement et applications.
+- exemple_situation: Au Lycée Disanka de Tshikapa, il y a eu un match de compétition interclasse entre les élèves des 3e et 4e années des HSC. Pendant le match, les élèves de la 4ème constatent que le ballon s’arrêtait difficilement après un tir, et cela, puisqu’il était plus lourd. Le lendemain, ils avaient une leçon sur la quantité de mouvement, et l’un d’eux demande au professeur d’expliquer le phénomène constaté. Pour répondre à leur préoccupation, le professeur les met en sous-groupes et leur demande de : • déterminer la quantité de mouvement de ce ballon • donner les applications de la quantité de mouvement.
+- activites_eleve:
+  - Descendre sur le terrain de football
+  - Disponibiliser le ballon de football
+  - Choisir les élèves pour tirer le ballon
+  - Observer le mouvement du ballon après chaque tir
+  - Comparer les vitesses du ballon après plusieurs tirs
+  - Nommer la grandeur physique engendrée
+  - Définir la quantité de mouvement
+- evaluation_items: 1. Exemples d’items a) Restituer la définition de la quantité de mouvement b) Donner l’unité de la quantité de mouvement Donner et expliquer le théorème de la quantité de mouvement 2. Situation similaire à traiter L’enseignant de la 4e année des HSC montre à ses élèves quelques images des fantassins et leur demande de dire pourquoi les armes sont placées sur les pieds.
+
+### MSP6.17 — Moment cinétique
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: moment cinétique 4e-HUM ; cours moment cinétique 4e année des Humanités (6e secondaire) RDC ; exercices moment cinétique 4e-HUM ; théorème du moment cinétique et applications
+- savoirs_essentiels: Théorème du moment cinétique et applications
+- competence: Traiter des situations faisant appel à : Théorème du moment cinétique et applications.
+- exemple_situation: Lors d’une leçon sur le moment cinétique en 4e année des HSC du Lycée de Kingasani II, le professeur présente à ses élèves le schéma qui représente un point matériel A de masse m, décrivant une circonférence de centre O et de rayon r ,autour d’un axe. Il leur demande ensuite d’identifier toutes les grandeurs physiques et de les définir.
+- activites_eleve:
+  - Observer le schéma
+  - Identifier les grandeurs physiques disponibles
+  - Définir chaque grandeur disponible
+  - Enoncer le théorème du moment cinétique la règle de tire- bouchon
+  - Déterminer les applications du moment cinétique
+- evaluation_items: 1. Exemples d’items a) Restituer la définition du moment cinétique b) Donner l’unité du moment cinétique dans le SI c) Donner les expressions mathématiques de la vitesse angulaire et du moment cinétique. 2. Situation similaire à traiter Si on applique un couple de freinage constant C à un volant (de moment d'inertie J, tournant autour de son axe avec une vitesse angulaire w), au bout d’un certain temps t, le volant s’arrête. Déterminer ce temps t. Partir du fait que l'impulsion angulaire est égale à la variation du moment cinétique, c’est-à-dire : Ct = J2w2 – J1w1.
+
+### MSP6.18 — Volant
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: volant 4e-HUM ; cours volant 4e année des Humanités (6e secondaire) RDC ; exercices volant 4e-HUM ; types de volant et pouvoir régulateur d’un volant
+- savoirs_essentiels: Types de volant et pouvoir régulateur d’un volant
+- competence: Traiter des situations faisant appel à : Types de volant et pouvoir régulateur d’un volant.
+- exemple_situation: Kenerdy Mbele, élève en 4HSC au C.S Les Loupiots de Kinshasa, remarque que le conducteur du véhicule qui l’amène souvent à l’école a l’habitude de manipuler quelques pièces pour avancer, freiner, virer à gauche ou à droite. Pour satisfaire à sa curiosité, il va alors poser la question à son enseignant des sciences physiques pour savoir laquelle de pièces est utilisée dans le mécanisme de direction du véhicule. Pour répondre à cette question, l’enseignant demande que tous les élèves prennent place à bord du bus scolaire pour observer les différents gestes du conducteur.
+- activites_eleve:
+  - Prendre place à bord du bus scolaire par les élèves
+  - Observer le démarrage du moteur du bus par le conducteur le démarrage du bus par le conducteur
+  - Identifier la pièce de démarrage du moteur la pièce de démarrage du bus la pièce utilisée dans le mécanisme de direction du bus
+  - Nommer la pièce utilisée dans le mécanisme de direction du bus
+  - Définir le volant
+  - Décrire la composition du volant
+  - Déterminer le pouvoir régulateur du volant
+  - F. Evaluation
+  - 1. Exemples d’items a) Restituer la définition du volant b) Donner la composition du volant c) Donner le pouvoir régulateur du volant
+  - 2. Situation similaire à traiter
+  - Demander aux élèves faire des recherches pour montrer que le volant est un accumulateur d’énergie mécanique.
+
+### MSP6.19 — Marteau
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: marteau 4e-HUM ; cours marteau 4e année des Humanités (6e secondaire) RDC ; exercices marteau 4e-HUM ; types, force, poids et énergie du marteau
+- savoirs_essentiels: Types, force, poids et énergie du marteau
+- competence: Traiter des situations faisant appel à : Types, force, poids et énergie du marteau.
+- exemple_situation: Lors de la réparation des pupitres au Lycée Mpokolo de Mbuji mayi, Monsieur Kalala, enseignant des sciences physiques en classe de 4e HSC, demande à ses élèves d’assister aux activités du menuisier, d’identifier les différents outils qu’il utilise et donner le rôle que joue chacun d’eux.
+- activites_eleve:
+  - Actions (de l’élève)
+  - Contenus sur lesquels portent les actions
+  - Visiter le menuisier
+  - Observer les mouvements et gestes du menuisier
+  - Identifier tous les outils à la portée du menuisier
+  - Restituer la définition de chacun des outils
+  - Décrire le rôle de chaque outil dans la menuiserie
+  - Mettre à l’écart un clou et deux planches
+  - Prélever la longueur du clou la masse du marteau
+  - Calculer la force pour faire pénétrer le clou dans ces planches
+  - Assembler les deux planches à l’aide du clou
+  - Déterminer la nature de l’énergie mise en jeu dans cette opération l’expression de l’énergie mise en jeu dans cette opération.
+- evaluation_items: 1. Exemples d’items a) Restituer la définition du marteau b) Donner le rôle du marteau c) Citer les types de marteau 2. Situation similaire à traiter Utiliser ce marteau pour séparer les deux planches assemblées.
+
+### MSP6.20 — Notions de thermodynamique
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: notions de thermodynamique 4e-HUM ; cours notions de thermodynamique 4e année des Humanités (6e secondaire) RDC ; exercices notions de thermodynamique 4e-HUM ; principes de la thermodynamique
+- savoirs_essentiels: Principes de la thermodynamique
+- competence: Traiter des situations faisant appel à : Principes de la thermodynamique.
+- exemple_situation: Lors d’une leçon sur l’équilibre et le rendement thermique d’un système thermodynamique, l’enseignant de 4e H.SC met à la disposition de ses élèves un thermomètre, un récipient métallique A contenant de l’eau chaude à une température T1, un récipient B contenant une quantité d’eau chaude à la température T2 et un petit bac C contenant de l’eau froide à la température T3 (tel que : T1 > T2 > T 3), les parois de ces trois récipients étant en métal de très faible épaisseur. Le professeur demande à ses élèves de réaliser les équilibres et de déterminer les rendements thermiques entre le premier et le second récipient puis de l’ensemble de ces deux récipients avec le petit bac.
+- activites_eleve:
+  - Repérer la température des contenus de récipients A et B
+  - Déterminer le rendement du système AB
+  - Placer le récipient A dans le récipient B
+  - Repérer la température d’équilibre du système AB la température du bac C
+  - Déterminer le rendement du système (AB, C)
+  - Définir la thermodynamique
+  - Enoncer le principe zéro de la thermodynamique le premier principe de la thermodynamique le deuxième principe de la thermodynamique.
+- evaluation_items: 1) Exemples d’items 1. Expliquer la notion d’équilibre thermique 2. Énoncer : a) le principe zéro b) le premier et le deuxième principe de la thermodynamique c) le principe de Carnot. 2) Situation similaire à traiter Concevoir une situation pour mettre en évidence le principe zéro et le rendement thermique d’un système thermodynamique
+
+### MSP6.21 — Moteurs à combustion interne
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: moteurs à combustion interne 4e-HUM ; cours moteurs à combustion interne 4e année des Humanités (6e secondaire) RDC ; exercices moteurs à combustion interne 4e-HUM ; moteurs à quatre temps et moteurs à deux temps o.h.s, équation, caract
+- savoirs_essentiels: Moteurs à quatre temps et moteurs à deux temps O.H.S, équation, caractéristiques, vitesse, accélération, conditions d’existence et énergie mécanique
+- competence: Traiter des situations faisant appel à : Moteurs à quatre temps et moteurs à deux temps.
+- exemple_situation: Lors d’une visite guidée dans un garage, l’enseignant de la 4e HSC demande à ses élèves de bien observer les différents moteurs, de poser différentes questions au mécanicien, de faire un rapport après avoir fait des recherches documentaires et par net puis ; de dégager les différents éléments caractéristiques (alésage, course, cylindrée unitaire, cylindrée totale, rapport volumétrique) d’un moteur représenté par le schéma ci-dessous. Lors d’une leçon sur l’oscillateur harmonique, l’enseignant de 4e année des H.SC du Collège Saint Augustin, met à la disposition de ses élèves un dispositif comprenant un ressort à spires non jointives, un stylo marqueur, une bande de papier et un objet de masse quelconque. Il demande à ses élèves de réaliser le mouvement oscillatoire (rectiligne sinusoïdal) du système objet-ressort afin de visualiser la courbe et d’en dégager les éventuelles équations horaires.
+- activites_eleve:
+  - Visiter le garage
+  - Donner le rôle d’un moteur thermique à combustion interne
+  - Observer les différents moteurs
+  - Expliquer le principe de fonctionnement d’un moteur
+  - Donner les différentes parties d’un moteur diesel à quatre temps les différentes parties d’un moteur à essence à quatre temps les différentes parties d’un moteur à deux temps
+  - Observer le schéma
+  - Identifier l’alésage, la course et la chambre de combustion
+  - Déterminer l’expression de la cylindrée unitaire de la cylindrée totale le rapport volumétrique
+  - Définir un oscillateur harmonique
+  - Disponibiliser le dispositif
+  - Placer le dispositif sur une table
+  - Tracer une droite horizontale de 30 cm au milieu de la bande de papier une droite verticale parallèle au ressort et à l’extrémité de la droite horizontale
+  - Marquer un point 0 à l’intersection de ces deux droites deux traits A et - A symétriques à ce point 0 sur la droite verticale, perpendiculaire à la droite horizontale
+  - Attacher l’objet de masse m au ressort
+  - Tirer le ressort vers le bas jusqu’au point – A
+  - Lâcher le ressort
+  - Tirer à vitesse constante la bande de papier aussitôt le ressort lâché
+  - Observer le graphique enregistré sur la bande de papier.
+  - Déterminer l’équation horaire du mouvement harmonique simple
+  - (sinusoïdale) l’équation horaire de la vitesse l’équation horaire de l’accélération.
+- evaluation_items: 1. Exemples d’items 1. Déterminer le rôle d’un moteur thermique 2. Enoncer le principe de fonctionnement d’un moteur thermique 3. Définir : a) l’alésage b) la course c) la chambre de combustion 4. Donner la formule qui exprime : a) la cylindrée unitaire b) la cylindrée totale pour un moteur à n cylindres c) le rapport volumétrique (appelé improprement taux de compression) 2. Situation similaire à traiter a) Elaborer le rapport de la visite b) Faire une recherche documentaire ou par le net et dessiner un moteur à quatre temps tout en indiquant ses différentes parties. MSP 6. 22 OSCILLATEUR HARMONIQUE SIMPLE (O.H.S) 1. Exemples d’items 1. Déterminer la nature du graphique enregistré sur la bande de papier 2. Déduire les équations horaires de la vitesse et de l’accélération à partir de celle de l’abscisse x = a sin (𝜔t +𝜑) 2. Situation similaire à traiter Monter un dispositif d’étude du mouvement sinusoïdal
+
+### MSP6.23 — Pendule simple
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: pendule simple 4e-HUM ; cours pendule simple 4e année des Humanités (6e secondaire) RDC ; exercices pendule simple 4e-HUM ; période, fréquence angulaire, tension du fil, lois et phénomène de bat
+- savoirs_essentiels: Période, fréquence angulaire, tension du fil, lois et phénomène de battement
+- competence: Traiter des situations faisant appel à : Période, fréquence angulaire et tension du fil et phénomène de battement.
+- exemple_situation: Un élève de la 4e année des H.SC.au collège Saint Raphaël a vu une petite bille suspendue à un fil et entrain d’osciller. Il demande à quoi cela peut servir en physique et le professeur lui dit que c’est exactement cela le pendule simple. Aux élèves, le professeur demande de construire un pendule simple, déterminer sa période et de trouver l’expression de la tension du fil.
+- activites_eleve:
+  - D1. Période et fréquence angulaire
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Construire un pendule simple en suspendant une petite boule à un fil
+  - Mesurer la longueur du fil (distance allant du point de suspension au centre de gravité de la boule)
+  - Ecarter légèrement la boule du pendule simple
+  - Chronométrer le temps θ de n oscillations
+  - Lâcher la bille sans la pousser
+  - Observer le mouvement de la boule
+  - Nommer
+  - Restituer la définition du pendule simple
+  - Ecrire l’expression de la période d’un pendule simple l’expression de la fréquence angulaire d’un pendule simple
+  - Enoncer les lois du pendule simple
+  - D2.Tension du fil
+  - Schématiser un pendule simple
+  - Indiquer toutes les forces en présence
+  - Préciser la force responsable des oscillations
+  - Exprimer la tension du fil.
+  - D3. Phénomène de battement
+  - Construire deux pendules simples de longueurs légèrement différentes
+  - Comparer les deux longueurs
+  - Ecarter simultanément les deux boules de pendules
+  - Chronométrer le temps θ de n oscillations
+  - Lâcher simultanément les deux boules de pendules
+  - Observer les mouvements de deux pendules
+  - Déterminer les périodes T1 et T2 de deux pendules
+  - Comparer
+  - Justifier la différence éventuelle entre les valeurs T1 et T2
+  - Restituer la définition du phénomène de battement
+  - Déterminer l’expression de la fréquence de battement.
+- evaluation_items: 1) Exemple d’Items a) Définir la période et la fréquence b) Donner la relation entre la période et la fréquence c) Préciser l’unité de chacune de ces deux grandeurs 2) Situation similaire à traiter Le professeur de la quatrième HSC demande aux élèves de construire quatre pendules de longueurs 25, 36, 49 et 64 cm, de déterminer leurs périodes et enfin, de confirmer ou Infirmer la déclaration suivante : « Les périodes des pendules dont les longueurs correspondent aux carrés des premiers nombres entiers forment une progression arithmétique de raison 0,2s ».
+
+### MSP6.24 — Pendule pesant
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: pendule pesant 4e-HUM ; cours pendule pesant 4e année des Humanités (6e secondaire) RDC ; exercices pendule pesant 4e-HUM ; période et fréquence angulaire
+- savoirs_essentiels: Période et fréquence angulaire
+- competence: Traiter des situations faisant appel à : Période et fréquence angulaire.
+- exemple_situation: Voulant faire voir à ses élèves de 4HSC la différence entre un pendule simple et un pendule pesant (composé), Monsieur Nimi amène ses élèves dans la cour de l’école maternelle Sainte Thérèse de Ngaliema. Sur place, il demande aux élèves d’observer le mouvement exécuté par certains élèves de la maternelle lorsqu’ils sont sur la balançoire, de dire si cette dernière ressemble à quel type de pendule et de déterminer le période de celui-ci.
+- activites_eleve:
+  - Choisir un élève pour monter sur la planche un élève pour pousser la planche
+  - Demander au deuxième élève de tirer la planche
+  - Observer le mouvement de la planche
+  - Nommer
+  - Déterminer à quel type de pendule ressemble ce dispositif
+  - Restituer la définition de ce pendule
+  - Déterminer l’expression de la période de ce pendule l’expression de la fréquence angulaire de ce pendule.
+- evaluation_items: 1) Exemple d’Items a) Définir un pendule pesant b) Restituer la formule de la période d’un pendule pesant c) Restituer la formule de la fréquence angulaire d’un pendule pesant 2) Situation similaire à traiter Demander aux élèves de construire un pendule pesant en suspendant un objet à un clou et déterminer sa période.
+
+### MSP6.25 — Pendule élastique
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: pendule élastique 4e-HUM ; cours pendule élastique 4e année des Humanités (6e secondaire) RDC ; exercices pendule élastique 4e-HUM ; période et fréquence angulaire.
+- savoirs_essentiels: Période et fréquence angulaire.
+- competence: Traiter des situations faisant appel à : Période et fréquence angulaire.
+- exemple_situation: Lors d’une séquence sur le pendule élastique, l’enseignant de 4e année des H.SC du Collège Don Bosco de Kinshasa, met à la disposition de ses élèves un dispositif comprenant un ressort à spires non jointives. Il demande à ses élèves de réaliser le mouvement oscillatoire (rectiligne sinusoïdal) du système objet-ressort afin de déterminer la période, la fréquence angulaire et la constante de raideur du ressort.
+- activites_eleve:
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Disponibiliser une masse et un ressort
+  - Placer les objets sur une table
+  - Construire le pendule élastique en suspendant la masse au ressort
+  - Déterminer le nombre n d’oscillations
+  - Ecarter légèrement la masse vers le bas à partir de sa position d’équilibre avant de la laisser osciller
+  - Lâcher la masse sans la pousser
+  - Chronométrer le temps θ de n oscillations
+  - Observer le mouvement de la masse
+  - Déterminer l’expression de la période de ce mouvement l’expression de la fréquence angulaire de ce mouvement la constante de raideur du ressort.
+- evaluation_items: 1. Exemples d’items a) Définir un pendule élastique b) Restituer la formule de la période d’un pendule élastique c) Restituer la formule de la fréquence angulaire d’un pendule élastique 2. Situation similaire à traiter Accrocher un objet d’une masse différente et étudier le mouvement de ce pendule.
+
+### MSP6.26 — Pendule conique
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: pendule conique 4e-HUM ; cours pendule conique 4e année des Humanités (6e secondaire) RDC ; exercices pendule conique 4e-HUM ; tension du fil, angle d’inclinaison, vitesse angulaire et période
+- savoirs_essentiels: Tension du fil, angle d’inclinaison, vitesse angulaire et période
+- competence: Traiter des situations faisant appel à : Tension du fil, angle d’inclinaison, vitesse angulaire et période.
+- exemple_situation: Une élève de la 4e année des H.SC.de l’Institut Bulunda de Tshikapa a appris qu’à partir d’une petite bille suspendue à un fil on peut avoir le pendule conique. Le professeur ajoute qu’il faut, en plus de cela, que l’axe auquel est fixé le fil soit mis en rotation. Partant d’une planche qui illustre cette réalité, le professeur demande à ses élèves de trouver l’expression mathématique de la période de ce pendule.
+- activites_eleve:
+  - Observer le schéma du pendule sur la planche
+  - Identifier toutes les grandeurs qui y figurent les forces qui agissent sur la bille
+  - Déterminer le rôle que joue chaque force
+  - Restituer la définition du pendule conique
+  - Trouver l’expression mathématique de la tension du fil l’expression mathématique de l’angle d’inclinaison l’expression mathématique de la vitesse angulaire l’expression mathématique de la période.
+- evaluation_items: 1) Exemple d’Items a) pourquoi l’appellation de pendule conique? b) donner les valeurs de la période pour les valeurs limites de l’angle θ c) trouver l’expression de la fréquence d’un pendule conique 2) Situation similaire à traiter Demander aux élèves de rassembler le matériel (un axe vertical, un fil inextensible de masse négligeable, une petite bille et un petit moteur de fortune), construire un pendule conique, déterminer sa période et la tension de son fil.
+
+### MSP6.27 — Pendule de torsion
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: pendule de torsion 4e-HUM ; cours pendule de torsion 4e année des Humanités (6e secondaire) RDC ; exercices pendule de torsion 4e-HUM ; couple de rappel, fréquence angulaire et période
+- savoirs_essentiels: Couple de rappel, fréquence angulaire et période
+- competence: Traiter des situations faisant appel à : Couple de rappel, fréquence angulaire et période.
+- exemple_situation: Le professeur des sciences physiques en 4e HSC de l’Institut Imara de Lubumbashi, remet à ses élèves une photographie et le schéma d’un pendule de torsion. Il leur demande de construire ce pendule de et de trouver sa période.
+- activites_eleve:
+  - D1 Construction du pendule de torsion
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Rassembler le matériel nécessaire (support, axe horizontal, fil en acier, barre horizontale, deux masses)
+  - Monter l’axe horizontal sur le support un cadran horizontal sur l’axe
+  - Fixer le fil d’acier (portant, soudée sur lui, une aiguille) sur l’axe horizontal une aiguille horizontale sur le fil vertical la barre horizontale sur le fil vertical
+  - D2 Détermination de la période d’un pendule de torsion
+  - Déterminer le nombre n d’oscillations
+  - Ecarter légèrement la barre horizontale d’un angle α (amplitude)
+  - Lâcher la barre sans la pousser
+  - Chronométrer le temps θ de n oscillations
+  - Déterminer la valeur de la période l’expression mathématique de la période
+- evaluation_items: 1) Exemple d’Items Détermination de la constante de torsion a) Calculer le moment d’inertie J d’un pendule de torsion comprenant une barre légère sur laquelle sont posées deux masses étalons valant chacune m = 50 g et écartée chacune d’une distance d = 50 cm d’un axe en acier fermement fixé dans un mandrin. b) Déterminer la période pratique T c) Déterminer, pour θ=30°, la constante K de torsion 2) Situation similaire à traiter Demander aux élèves de : - construire un pendule de torsion - calculer sa période pratique pour une amplitude θ donnée - calculer sa période pour différentes valeurs d’amplitude.
+
+### MSP6.28 — Pendule magnétique
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: pendule magnétique 4e-HUM ; cours pendule magnétique 4e année des Humanités (6e secondaire) RDC ; exercices pendule magnétique 4e-HUM ; fréquence angulaire et période.
+- savoirs_essentiels: Fréquence angulaire et période.
+- competence: Traiter des situations faisant appel à : Fréquence angulaire et période.
+- exemple_situation: Monsieur Kalambayi Smoon, enseignant des sciences de la 4e année des HSC au Groupe scolaire Mont Amba de Kinshasa, présente à ses élèves le résumé d’un documentaire qu’il a suivi hier à la télé : « Un pendule magnétique est un barreau aimanté, de moment M, suspendu à un fil de torsion, faisant au départ un angle θ avec la composante horizontale du champ magnétique uniforme B (terrestre ou non) et oscillant horizontalement dans ce champ. Il accompagne ce résumé d’un croquis et demande à ses élèves de trouver la période d’un pendule magnétique.
+- activites_eleve:
+  - Disposer du matériel comprenant un fil, un aimant et une boussole
+  - Construire le pendule magnétique en suspendant la boussole
+  - Déterminer le nombre n d’oscillations
+  - Observer la direction du champ magnétique la direction de la boussole
+  - Ecarter légèrement la boussole
+  - Lâcher la boussole sans la pousser
+  - Chronométrer le temps θ de n oscillations
+  - Déterminer la valeur de la période l’expression mathématique de la période
+- evaluation_items: 1) Exemple d’Items a) Comment varie le mouvement (rapidité) du pendule avec les variations du champ ? b) Dans une expérience, on varie l’induction B (facile à réaliser avec le champ d’un solénoïde ou le champ d’une boucle circulaire), comment varie T²B ? c) On surcharge les deux extrémités de l’aiguille aimantée avec deux petites sphères de cire molle, comment varie T²/J ? d) Restituer les unités S.I.de J, L et B Augmentation de B Vérification du produit T²B Augmentation de M et de J Vérification du quotient T²/J 2) Situation similaire à traiter Le professeur remet deux fils, un aimant, une boussole et une bille à ses.élèves. Il leur demande de construire un pendule simple synchrone du pendule magnétique.
+
+### MSP6.29 — Ondes électromagnétiques
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: ondes électromagnétiques 4e-HUM ; cours ondes électromagnétiques 4e année des Humanités (6e secondaire) RDC ; exercices ondes électromagnétiques 4e-HUM ; notion d’onde, onde électromagnétique, spectre électromagnétique et én
+- savoirs_essentiels: Notion d’onde, onde électromagnétique, spectre électromagnétique et énergie rayonnante
+- competence: Traiter des situations faisant appel à : Notion d’onde, onde électromagnétique, spectre électromagnétique et énergie rayonnante.
+- exemple_situation: Monsieur Tshilanda, enseignant des sciences physiques en classe de 4e HSC à l’Institut Bonsomi de NDJILI, présente deux figures à ces élèves et leur demande de les analyser en vue de décrire les ondes électromagnétiques et déterminer leurs applications pratiques. Figure 1 : Nature et propagation d’une onde électromagnétique Figure 2 : Spectre électromagnétique
+- activites_eleve:
+  - Observer la figure 1
+  - Identifier les deux champs qui caractérisent une onde électromagnétique
+  - Déterminer la vitesse de propagation d’une onde électromagnétique dans le vide la position relative des champs électrique et magnétique
+  - Observer la figure 2
+  - Identifier les deux grandeurs qui caractérisent une onde électromagnétique
+  - Classifier les différentes ondes électromagnétiques selon leur fréquence et leur longueur d’onde
+  - Déterminer la relation qui définit l’énergie d’un rayonnement électromagnétique.
+- evaluation_items: 1. Exemples d’items 1. Déterminer : a) les champs qui caractérisent une onde électromagnétique b) la relation qui définit l’énergie d’un rayonnement électromagnétique c) la plage des longueurs d’onde qui correspond à la lumière visible 2. Calculer l’énergie émise par les ondes radio suivantes : a) Radio AM: 106 Hz b) Radio FM: 108 Hz 2. Situation similaire à traiter Faire une recherche documentaire ou à l’internet pour : 1. dresser un tableau qui comportera comme rubriques : longueur d’onde, fréquence et catégorie d’ondes électromagnétiques. 2. proposer les précautions peu couteuses, émises par les agences sanitaires, afin de se protéger les êtres vivants contre l’exposition aux champs électromagnétiques
+
+### MSP6.30 — Composition de deux vibrations de même fréquence et d’élongations parallèles
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: composition de deux vibrations de même fréquence et d’élongations parallèles 4e-HUM ; cours composition de deux vibrations de même fréquence et d’élongations parallèles 4e année des Humanités (6e secondaire) RDC ; exercices composition de deux vibrations de même fréquence et d’élongations parallèles 4e-HUM ; mouvement vibratoire, vibrations en concordance, en opposition et en q
+- savoirs_essentiels: Mouvement vibratoire, vibrations en concordance, en opposition et en quadrature de phase
+- competence: Traiter des situations faisant appel à : Mouvement vibratoire, vibrations en concordance, en opposition et en quadrature de phase.
+- exemple_situation: L’enseignant de la 4e H.SC met à la disposition de ses élèves des lattes et des compas afin de déterminer graphiquement et algébriquement la vibration résultante de deux vibrations partielles y1= a1 sin𝜔t et y2 = a2 sin(𝜔t +𝜑2) ,de même période et d’élongations parallèles , agissant simultanément dans un milieu donné, tout en se servant du vecteur tournant conventionnel imaginé par le physicien Fresnel d’ un mouvement vibratoire dont l’élongation y est de la forme y = a sin(𝜔t + 𝜑) et qui permet de résoudre graphiquement ce problème. Comment s’y prendre ?
+- activites_eleve:
+  - 1. Vecteur conventionnel de Fresnel
+  - Tracer deux axes orthogonaux, x et y dans le plan xOy un vecteur 𝑂𝐴⃗⃗⃗⃗⃗⃗ ,de module a, tournant à la vitesse angulaire 𝜔
+  - Projeter le vecteur 𝑂𝐴⃗⃗⃗⃗⃗ sur l’axe Oy
+  - Noter OA’ la projection du vecteur 𝑂𝐴⃗⃗⃗⃗⃗
+  - Déterminer l’expression de OA’
+  - 2. Vibrations en concordance de phase
+  - Poser 𝜑2= 0 dans y2
+  - Tracer l’axe Ox horizontal (origine des phases) les amplitudes a1 et a2 parallèlement ,ayant même sens et respectivement pour extrémités A1 et A2 (a1< a2) l’amplitude résultante OA = a
+  - Déterminer algébriquement l’amplitude résultante a la différence de phase ∆𝜑
+  - 3. Vibration en opposition de phase
+  - Poser 𝜑2= 𝜋 dans y2
+  - Tracer l’axe Ox horizontal (origine des phases) les amplitudes a1 et a2 parallèlement ,de sens opposés et ayant respectivement pour extrémités A1 et A2, y1 étant la vibration de plus grande amplitude (a1> a2) l’amplitude résultante OA = a
+  - 4. Vibration en quadrature de phase
+  - Poser 𝜑2= ± 𝜋 2 dans y2
+  - Tracer l’axe Ox horizontal (origine des phases) successivement les amplitudes a1 et a2 perpendiculairement et ayant respectivement pour extrémités A1 et A2 l’amplitude résultante OA = a
+  - Noter Φ l’angle formé par a1 et a
+  - Déterminer l’amplitude a = √𝑎12 + 𝑎22 tg Φ = 𝜑 si y2 est en quadrature retard ou avance par rapport à y1
+  - 5. Vibrations quelconques
+  - Fixer 𝜑 quelconque
+  - Tracer l’axe Ox horizontal (origine des phases) successivement les amplitudes a1 et a2 perpendiculairement et ayant respectivement pour extrémités A1 et A2 l’amplitude résultante OA = a
+  - Noter Φ l’angle formé par a1 et a
+  - Déterminer la vibration résultante y = a sin(𝜔t +φ) l’amplitude a = √𝑎12 + 𝑎22 + 2𝑎1𝑎2𝑐𝑜𝑠𝜑 le déphasage ϕ tel que 𝑡𝑔𝜙 = 𝑎1 sin 𝜑1 + 𝑎2 sin 𝜑2 𝑎1 cos 𝜑1 + 𝑎2 cos 𝜑2
+- evaluation_items: 1. Exemples d’items 1. Donner l’équation horaire de la vibration résultante de deux vibrations : a) en concordance de phase b) en opposition de phase c) quelconques 2. Déterminer l’amplitude résultante de deux vibrations a) en concordance de phase b) en opposition de phase c) en quadrature de phase d) quelconques 3. Indiquer le type de quadrature de phase qui correspond la phase résultante si : a) 𝜑 = 𝜑1 + Φ b) 𝜑 = 𝜑1 – Φ 2. Situation similaire à traiter Etablir l’équation horaire d’un mouvement résultant de la superposition des vibrations sinusoïdales d’élongations parallèles d’équations : 𝑦1 = 3 sin ( 3𝜋 2 𝑡 + 30°) et 𝑦2 = sin ( 3𝜋 2 𝑡 + 150°)
+
+### MSP6.31 — Interférences mécaniques
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: interférences mécaniques 4e-HUM ; cours interférences mécaniques 4e année des Humanités (6e secondaire) RDC ; exercices interférences mécaniques 4e-HUM ; interférences, interférences constructives et interférences destructiv
+- savoirs_essentiels: Interférences, interférences constructives et interférences destructives
+- competence: Traiter des situations faisant appel à : Interférences, interférences constructives et interférences destructives.
+- exemple_situation: Ayant jeté simultanément deux pierres à la surface libre d’un étang, deux élèves de la 4eHSC constatent que les crêtes créées se propagent et se compénètrent, et que tous les points de la surface de l’eau n’ont pas même mouvement. Le prof montre que pour une vraie simultanéité, on utilise, à la place des pierres, deux fourchettes (sources cohérente) d’un vibreur, frappant la surface d’une cuve à ondes. Lorsque deux ondes de propagation se superposent, elles interfèrent entre elles en formant une onde résultante dont la valeur en chaque point de l’espace est la somme des valeurs des ondes individuelles. Le prof demande aux élèves de : - visualiser ces interférences à ondes progressives circulaires, - définir et exprimer la longueur d’onde; - trouver les abscisses de tous les points de la surface ayant une amplitude maximale; - trouver les abscisses de tous les points de la surface ayant une amplitude nulle
+- activites_eleve:
+  - Disposer d’un bassin transparent
+  - Verser l’eau dans le bassin
+  - Faire tomber une pierre dans l’eau du bassin
+  - Constater la naissance des crêtes le déplacement des crêtes la distance entre deux crêtes successives
+  - Nommer
+  - Restituer la définition de la longueur d’onde
+  - Exprimer théoriquement la longueur d’onde en fonction de la vitesse v de propagation et de la fréquence N du mouvement théoriquement la longueur d’onde en fonction de la vitesse v et de la période T
+  - Déterminer les abscisses de tous les points de la surface ayant une amplitude maximale les abscisses de tous les points de la surface ayant une amplitude nulle
+- evaluation_items: 1) Exemple d’Items a) Définir l’interférence b) Différencier les interférences constructives des interférences destructives 2) Situation similaire à traiter Amener les élèves à monter des dispositifs pour illustrer le phénomène d’interférence
+
+### MSP6.32 — Interférences lumineuses
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: interférences lumineuses 4e-HUM ; cours interférences lumineuses 4e année des Humanités (6e secondaire) RDC ; exercices interférences lumineuses 4e-HUM ; interfrange
+- savoirs_essentiels: Interfrange
+- competence: Traiter des situations faisant appel à : Interfrange.
+- exemple_situation: Pour illustrer les interférences lumineuses, l’enseignant de la 4e H.SC présente à ses élèves la figure ci-dessous et leur demande d’en déduire la différence de marche 𝛿 = d2 – d1, les franges (brillante et obscure) et l’interfrange i.
+- activites_eleve:
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Observer la figure
+  - Identifier les grandeurs a, D, d1, d2 et x
+  - Considérer le triangle rectangle S1A1M
+  - Déterminer 𝑑1 2
+  - Considérer le triangle rectangle S2A2M
+  - Déterminer 𝑑2 2
+  - Soustraire 𝑑2 2 de 𝑑1 2
+  - Transformer 𝑑2 2 - 𝑑1 2 en (d2 - d1) (d2 + d1)
+  - Tirer d2 - d1
+  - Poser 𝛿 = d2 – d1
+  - Déterminer la différence de marche 𝛿 = 𝑎𝑥 𝐷
+  - Choisir k comme un entier correspondant à l’ordre de la frange
+  - Déterminer l’abscisse x correspondant à la frange brillante x = 𝑘𝜆𝐷 𝑎 et à la frange obscure x= (𝑘 + l’interfrange i =
+  - Restituer la définition de la lumière la définition de la frange la définition de l’interfrange
+- evaluation_items: 1. Exemples d’items 1. Définir ces concepts : a) lumière b) frange c) interfrange 2. La frange obscure possède toujours une frange centrale. Vrai ou Faux ? Justifier. 3. Etablir la relation qui définit : a) l’abscisse de la frange brillante b) l’abscisse de la frange obscure c) l’interfrange 2. Situation similaire à traiter Fabriquer un dispositif pour réaliser une expérience des trous de Young. Protocole expérimental • Percer deux petits trous circulaires et , distants de a, de diamètre d, dans une plaque opaque. • Placer perpendiculairement une source au plan de la plaque. • Placer un écran blanc derrière la plaque, à une distance D de celle-ci • Diriger un faisceau de lumière vers la plaque • Dimensionner les paramètres a, d et D • Faire les observations • Etablir un rapport
+
+### MSP6.33 — Ondes stationnaires
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: ondes stationnaires 4e-HUM ; cours ondes stationnaires 4e année des Humanités (6e secondaire) RDC ; exercices ondes stationnaires 4e-HUM ; ondes stationnaires, ventres et nœuds de vibration
+- savoirs_essentiels: Ondes stationnaires, ventres et nœuds de vibration
+- competence: Traiter des situations faisant appel à : Ondes stationnaires, ventres et nœuds de vibration.
+- exemple_situation: C’est en observant jouer une petite fille Marthe Tshiela que l’élève Henri Mukanya de la 4eHSC a découvert le phénomène d’ondes stationnaires. Tshiela remuait le bout d’une corde attachée à un arbre. Les ondes incidentes provoquées par le mouvement de la main se propageaient le long de la corde et lorsqu’elles rencontraient les ondes réfléchies par l’arbre, il se formait une superposition d’ondes, créant ainsi un beau spectacle à voir, le spectacle d’ondes stationnaires, d’équation 𝑦 = 2𝑎 sin 2𝜋𝑥 𝜆 ⋅ sin ( 2𝜋𝑡 𝑇 + 𝜋 2). Le professeur demande aux élèves de : - visualiser les ondes stationnaires; - trouver les abscisses des ventres de vibration (ou ventres d’élongation); - trouver les abscisses des nœuds de vibration
+- activites_eleve:
+  - D1. Visualisation du phénomène d’ondes stationnaires
+  - Disposer d’une corde
+  - Attacher la corde à un obstacle (arbre, banc, etc.)
+  - Remuer l’autre bout de la corde
+  - Constater la distance entre deux ventres successifs la distance entre deux nœuds successifs
+  - D2. Détermination des abscisses des ventres de vibration
+  - Considérer l’amplitude 2aSin2
+  -  de l’onde résultante
+  - Déterminer l’angle θ pour lequel le sinus est maximal
+  - Égaliser θ et 2 𝒙 
+  - Déduire la différence de marche d1-d2
+  - (lieu des points où le mouvement est maximal)
+  - D3. Détermination des abscisses des nœuds de vibration
+  - Considérer l’amplitude 2aSin2 𝒙  de l’onde résultante
+  - Déterminer l’angle θ pour lequel le sinus est nul
+  - Égaliser θ et 2 𝒙 
+  - Déduire la différence de marche d1-d2
+  - (lieu des points où le mouvement est nul)
+- evaluation_items: 1) Exemple d’Items Faire une description distinctive entre une onde longitudinale et une onde transversale et trouver des exemples pratiques de ces deux types d’ondes. b) Cette figure renflée au centre et effilée aux extrémités représente un fuseau. On demande de calculer, pour une même longueur : a) la fréquence des ondes se propageant le long des trois cordes d’une guitare formant respectivement un fuseau, deux et trois fuseaux b) le rapport des longueurs d’onde 1 2 et 2 3 . 2) Situation similaire à traiter En vue de faire une étude pratique du phénomène d’ondes stationnaires, le professeur de la 4e année des humanités scientifiques du collège BONDOYI remet aux élèves un vibreur (diapason, etc.) de fréquence connue, une corde et une règle et leur demande de : a) monter leur matériel b) produire les ondes stationnaires c) mesurer la distance entre : - deux ventres de vibration - deux nœuds de vibration - un ventre et le nœud le plus proche d) appliquer le principe de répartition des ventres et des nœuds le long d’une corde pour retrouver la longueur réelle de la corde
+
+### MSP6.34 — Notions de base d’acoustique
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: notions de base d’acoustique 4e-HUM ; cours notions de base d’acoustique 4e année des Humanités (6e secondaire) RDC ; exercices notions de base d’acoustique 4e-HUM ; notions d’acoustique, son, bruit, intensité du son et vitesse du son
+- savoirs_essentiels: Notions d’acoustique, son, bruit, intensité du son et vitesse du son
+- competence: Traiter des situations faisant appel à : Notions d’acoustique, son, bruit, intensité du son et vitesse du son.
+- exemple_situation: Les sons et les bruits font partie du quotidien de notre environnement (trafic aérien ou routier, école, marché etc.) Pendant la leçon sur l’acoustique, l’enseignant de la 4e H.SC met à la disposition de ses élèves un poste de radio, une guitare, des sonomètres etc. ; il leur demande ensuite de produire le son avec ces appareils et d’en dégager les caractéristiques tout en mesurant l’intensité du son émis par chaque émetteur
+- activites_eleve:
+  - Installer les différents appareils
+  - Allumer la radio
+  - Mesurer le son émis par la radio avec un sonomètre
+  - Eteindre la radio
+  - Jouer la guitare
+  - Mesurer le son émis par la guitare avec un sonomètre
+  - Décrire les différents paramètres qui caractérisent le son
+  - Donner la formule qui définit l’intensité du son la formule qui définit la célérité du son dans les gaz
+  - Déterminer les limites des fréquences audibles par l’oreille humaine
+  - Définir l’acoustique le son le bruit
+- evaluation_items: 1. Exemples d’items 1) Tout bruit est nuisible à l’oreille. Vrai ou Faux ? 2) Choisir l’élément caractéristique du son qui permet de distinguer la voix de Monsieur Mihalo de celle de Monsieur Nguizani 3) Restituer la formule qui exprime la loi de Laplace. 4) Déterminer : a) la plage correspondant à l’audibilité de l’oreille humaine - la nature des sons : inférieurs à 20 Hz, supérieurs à 20 kHz. 2. Situation similaire à traiter Faire des recherches documentaires ou à l’internet pour ressortir les espèces animales qui utilisent les infrasons et les ultrasons pour leurs diverses fins.
+
+### MSP6.35 — Effet doppler
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: effet doppler 4e-HUM ; cours effet doppler 4e année des Humanités (6e secondaire) RDC ; exercices effet doppler 4e-HUM ; notion d’effet doppler, mouvement relatif de la source et de l’observa
+- savoirs_essentiels: Notion d’effet Doppler, mouvement relatif de la source et de l’observateur
+- competence: Traiter des situations faisant appel à : Notion d’effet Doppler, mouvement relatif de la source et de l’observateur.
+- exemple_situation: Marisa Musuamba, élève de la 4e HSC au Collège le Grain de Sénevé de Kinshasa, aperçoit de loin une ambulance acheminant, en klaxonnant, un malade à l’hôpital. Elle constate que, plus l’ambulance s’approche d’elle, plus le klaxon retentit fortement ; et une fois l’ambulance passée, le klaxon retentit faiblement. Le lendemain matin, elle présente cette réalité à son enseignant des sciences physiques et ce dernier demande des explications aux collègues de Marissa.
+- activites_eleve:
+  - Placer les élèves le long de la chaussée
+  - Observer le mouvement de l’ambulance
+  - Identifier la source sonore le récepteur du son
+  - Enregistrer le son à l’approche de l’ambulance à l’aide du téléphone le son à l’éloignement de l’ambulance à l’aide du téléphone
+  - Comparer les deux sons enregistrés
+  - Expliquer les différences observées
+- evaluation_items: 1. Exemples d’items 1. Comment appelle-t-on : a) l’objet qui produit le son ? b) l’objet qui reçoit le son ? 2. Nommer le son : a) à l’approche de l’ambulance b) à l’éloignement de l’ambulance 2. Situation similaire à traiter Lors d’une fête d’anniversaire à laquelle vous êtes invité, votre table est proche d’un baffle. N’étant pas en mesure de supporter cette musique, vous demandez au protocole de vous déplacer de cette table en vous éloignant. Comparer les effets ressentis à l’oreille avant et après votre déplacement, et puis expliquer.
+
+### MSP6.36 — Lois d’ohm en courant alternatif
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: lois d’ohm en courant alternatif 4e-HUM ; cours lois d’ohm en courant alternatif 4e année des Humanités (6e secondaire) RDC ; exercices lois d’ohm en courant alternatif 4e-HUM ; tensions, intensités et déphasages
+- savoirs_essentiels: Tensions, Intensités et Déphasages
+- competence: Traiter des situations faisant appel à : Tensions, Intensités et Déphasages.
+- exemple_situation: Monsieur Jacques NKUMU, professeur des sciences physiques en 4 HSC à l’Institut Frère Ilo de Mbandaka apporte les appareils suivants : une lampe torche rechargeable (CC 12 V), une lampe économique (AC 170- 265 V,50/60 Hz),une batterie de téléphone portable (CA 3,8 V) et un lecteur Bluetooth (DC 5V,1A). Il demande à ses élèves de donner la signification des indications se trouvant sur chacun des appareils.
+- activites_eleve:
+  - Etaler les appareils sur la table
+  - Noter les indications affichées sur chaque appareil
+  - Donner la signification de CC, AC, CA et DC
+  - Distinguer l’indication CA de l’indication CC
+  - Définir le courant alternatif
+- evaluation_items: 1. Exemples d’items a) Donner la grandeur pour chaque unité affichée sur les appareils b) Faire la différence entre un CA et un CC 2. Situation similaire à traiter Demander aux élèves de lire les indications sur les appareils électroménagers et les expliquer.
+
+### MSP6.37 — Lois d’ohm en courant alternatif
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: lois d’ohm en courant alternatif 4e-HUM ; cours lois d’ohm en courant alternatif 4e année des Humanités (6e secondaire) RDC ; exercices lois d’ohm en courant alternatif 4e-HUM ; circuits r, l, c, rl, rc série et rlc série
+- savoirs_essentiels: Circuits R, L, C, RL, RC série et RLC série
+- competence: Traiter des situations faisant appel à : Circuits R, L, C, RL, RC série et RLC série.
+- exemple_situation: Dans le laboratoire de l’Institut Muangu Maker de Tshikapa, les élèves de 4e HSC découvrent, parmi les matériels exposés, des résistances, des bobines, des condensateurs, des ampèremètres, des thermomètres, des chronomètres, des postes radio,….Monsieur Mubikay, enseignant des sciences physiques dans cette classe, demande à ses élèves de monter différents circuits en série avec les composants rencontrés pour traiter les signaux électriques.
+- activites_eleve:
+  - Choisir les matériels électriques
+  - Placer les matériels électriques sur la table
+  - Monter un circuit électrique simple
+  - Fermer le circuit électrique
+  - Lancer le courant électrique dans le circuit
+  - Observer l’aiguille de l’ampèremètre l’éclat de la lampe
+  - Décrire le phénomène observé
+  - Ouvrir le circuit électrique
+  - Définir la résistance pure, l’inductance, l’impédance, la capacitance, la réactance, le déphasage
+  - D2. Circuit résistif R
+  - Introduire la résistance dans le circuit électrique
+  - Fermer le circuit électrique
+  - Lancer le courant électrique dans le circuit
+  - Observer l’aiguille de l’ampèremètre l’éclat de la lampe
+  - Décrire le phénomène observé
+  - Déterminer le déphasage
+  - Déduire l’expression de l’impédance
+  - Ouvrir le circuit électrique
+  - Retirer la résistance pure du circuit électrique
+  - D3. Circuit inductif L
+  - Introduire la bobine dans le circuit électrique
+  - Fermer le circuit électrique
+  - Lancer le courant électrique dans le circuit
+  - Observer l’aiguille de l’ampèremètre l’éclat de la lampe
+  - Décrire le phénomène observé
+  - Déterminer le déphasage
+  - Déduire l’expression de l’impédance
+  - Ouvrir le circuit électrique
+  - Retirer la bobine du circuit électrique
+  - D4. Circuit capacitif C
+  - Introduire le condensateur dans le circuit électrique
+  - Fermer le circuit électrique
+  - Lancer le courant électrique dans le circuit
+  - Observer l’aiguille de l’ampèremètre l’éclat de la lampe
+  - Décrire le phénomène observé
+  - Déterminer le déphasage
+  - Déduire l’expression de l’impédance
+  - Ouvrir le circuit électrique
+  - Retirer le condensateur du circuit électrique
+  - D5. Circuit RL série
+  - Introduire la résistance et la bobine dans le circuit électrique
+  - Fermer le circuit électrique
+  - Lancer Le courant électrique dans le circuit
+  - Observer l’aiguille de l’ampèremètre l’éclat de la lampe
+  - Décrire le phénomène observé
+  - Déterminer le déphasage
+  - Déduire l’expression de l’impédance
+  - Ouvrir le circuit électrique
+  - Retirer la résistance et la bobine du circuit électrique
+  - D6. Circuit RC série
+  - Introduire la résistance et le condensateur dans le circuit électrique
+  - Fermer le circuit électrique
+  - Lancer le courant électrique dans le circuit
+  - Observer l’aiguille de l’ampèremètre l’éclat de la lampe
+  - Décrire le phénomène observé
+  - Déterminer le déphasage
+  - Déduire l’expression de l’impédance
+  - Ouvrir le circuit électrique
+  - Retirer la résistance et le condensateur du circuit électrique
+  - D7. Circuit RLC série
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Introduire la résistance, la bobine et le condensateur dans le circuit électrique
+  - Fermer le circuit électrique
+  - Lancer le courant dans le circuit électrique
+  - Observer l’aiguille de l’ampèremètre l’éclat de la lampe
+  - Décrire le phénomène observé
+  - Déterminer le déphasage
+  - Déduire l’expression de l’impédance
+  - Ouvrir le circuit électrique
+  - Retirer la résistance, la bobine et le condensateur du circuit électrique
+- evaluation_items: 1. Exemples d’items a) Donner l’expression du déphasage pour chaque circuit électrique b) Donner l’expression de l’impédance pour chaque circuit électrique c) Situer l’intensité du courant par rapport à la tension pour chaque circuit électrique 2. Situation similaire à traiter Visiter un atelier de réparation des postes radio et téléviseur, puis, procéder au montage des différents circuits et déterminer les paramètres de chaque circuit réalisé.
+
+### MSP6.38 — Puissance et transformateur
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: puissance et transformateur 4e-HUM ; cours puissance et transformateur 4e année des Humanités (6e secondaire) RDC ; exercices puissance et transformateur 4e-HUM ; puissance, transformateur et rendement
+- savoirs_essentiels: Puissance, transformateur et rendement
+- competence: Traiter des situations faisant appel à : Puissance, transformateur et rendement.
+- exemple_situation: Sur la route de l’école, l’élève Kisembo de la 4e HSC de l’Institut UJIO WA HERI à Bunia, voit la mention « Danger de mort-6600V) » sur la porte d’une cabine électrique.A son retour, il va voir son père qui travaille dans un atelier de soudure pour lui demander les frais afin d’exécuter un devoir. Sur le lieu, Kisembo constate que son père touche la baguette qui fait fondre les métaux sans être électrocuté. Le lendemain matin, il pose le problème à son enseignant des sciences physiques et ce dernier en profite pour organiser une visite guidée dans un atelier de montage de transformateur, en demandant à ses élèves d’identifier les matériels utilisés pour le montage ,et de déterminer les parties d’un transformateur ainsi que son rendement.
+- activites_eleve:
+  - Observer un transformateur
+  - Identifier les matériels utilisés
+  - Déterminer les parties d’un transformateur
+  - Compter les nombres des spires sur chaque bobine
+  - Comparer les nombres des spires des différentes bobines
+  - Brancher le transformateur à une source d’énergie
+  - Tester le fonctionnement du transformateur
+  - Mesurer l’intensité d’arrivée la tension d’arrivée la puissance d’arrivée l’intensité de sortie la tension de sortie la puissance de sortie
+  - Comparer les mesures prélevées
+  - Déterminer l’expression du rapport de transformation l’expression du rendement d’un transformateur
+- evaluation_items: 1) Exemple d’Items a) Définir un transformateur b) Citer les parties d’un transformateur c) Donner la relation du rapport des intensités, des tensions et de transformation 2) Situation similaire à traiter L’enseignant demande à ses élèves de monter un transfo sous-volteur. III.TECHNOLOGIES DE L’INFORMATION ET DE LA COMMUNICATION
+
+### MTIC6.1 — Les réseaux informatiques
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: les réseaux informatiques 4e-HUM ; cours les réseaux informatiques 4e année des Humanités (6e secondaire) RDC ; exercices les réseaux informatiques 4e-HUM ; généralités sur les réseaux informatiques.
+- savoirs_essentiels: Généralités sur les Réseaux informatiques.
+- competence: Traiter des situations faisant appel à : Généralités sur les réseaux informatiques.
+- exemple_situation: Afin de permettre les échanges entre les différentes ressources logicielles et matérielles du laboratoire informatique du Collège Sadisana à Kikwit, l’enseignant des TIC de la 4e année des humanités scientifiques demande à ses élèves de répertorier le matériel du laboratoire, d’envisager la possibilité de connecter les ordinateurs entre eux en vue d’utiliser, non seulement l’unique imprimante de la salle informatique, mais aussi partager les logiciels et les données provenant de différents utilisateurs. Les élèves sont ainsi appelés à rechercher sur Internet comment parvenir à la solution en listant le matériel et la procédure nécessaire, d’inventorier le matériel existant et de proposer un devis pour l’achat des équipements manquant et l’installation du réseau.
+- activites_eleve:
+  - Actions (de l’élève) Contenus (sur lesquels portent les actions)
+  - Restituer la définition des concepts : réseau informatique, réseau itinérant
+  - Lancer un navigateur Internet
+  - Rechercher « Réseaux informatiques » à partir d’un moteur de recherche
+  - Lister le matériel requis pour installer un réseau informatique
+  - Rechercher sur le Net les différentes couches des réseaux informatiques les différents modèles en couches des réseaux informatiques
+  - Donner l’importance (le rôle) de chaque matériel listé
+  - Identifier les types de réseaux
+  - Expliquer les différents types de liaison (Point à point et multipoints) les différentes topologies des réseaux (bus, étoile, anneau, etc.)
+  - Choisir un type de réseau à utiliser pour connecter les différents ordinateurs (réseau local)
+  - Lancer un moteur de recherche (Google par exemple)
+  - Inventorier le matériel existant (dans son milieu)
+  - Etablir un devis pour le matériel complémentaire
+  - Schématiser l’installation en utilisant un logiciel comme Paint ou Ms
+  - Publisher
+  - Utiliser la procédure appropriée pour connecter le matériel du laboratoire en réseau
+  - Tester/analyser le travail réalisé
+- evaluation_items: Items - Restituer les définitions des concepts : réseau informatique, routeur, Switch, Modem, concentrateur - Citer 3 types de réseaux informatiques - Énumérer le matériel de base pour installer un réseau local (LAN) - Différencier les différentes topologies des réseaux informatiques
+- evaluation_situation: Papa Smoon Kalambayi a un centre de langue moderne avec une médiathèque accompagnée du matériel informatique. Il veut y associer, pour encourager l’alphabétisation informatique des jeunes, un centre d’apprentissage informatique et un cybercafé. Il sollicite l’aide à son ami Michée qui lui présente le schéma et un devis pour l’installation du réseau et la configuration de son cybercafé. Sur le schéma et le devis, Papa Smoon constate qu’il y a un switch, un flybox de Orange (ou Vodacom) avec une prescription : 150 Gb le mois à 100 dollars USD ou connexion illimitée à 200 USD. Explique-lui : - pourquoi faut-il à la fois un switch et un flybox ? - pourquoi l’absence de routeur et de modem ?
+
+### MTIC6.2 — Réseau local filaire (lan)
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: réseau local filaire (lan) 4e-HUM ; cours réseau local filaire (lan) 4e année des Humanités (6e secondaire) RDC ; exercices réseau local filaire (lan) 4e-HUM ; réseau local filaire : concepts de base, équipements et rôles, configu
+- savoirs_essentiels: Réseau local filaire : concepts de base, équipements et rôles, configuration et paramétrage
+- competence: Traiter des situations faisant appel à : Réseau local filaire : concepts de base, équipements et rôles, configuration et paramétrage.
+- exemple_situation: L’école moderne de Kinshasa-Ngaliema a reçu une dotation en matériel informatique du Projet d’Éducation pour la Qualité et la Pertinence des Enseignements aux Niveaux Secondaire et Universitaire (PEQPESU). Ce matériel est installé au laboratoire, au secrétariat et dans la salle des professeurs. Certains enseignants n’étant pas initiés à l’utilisation des TIC, la direction de l’école sollicite l’implication du professeur des TIC pour une mise au point d’un système d’informations automatisé. Le professeur des TIC demande aux élèves de la 4e année des humanités scientifiques, répartis en sousgroupes, d’expliquer le rôle de chaque matériel, de configurer et paramétrer les composants ainsi installés en réseau local en vue de partager les fichiers et les informations à partir de différents bureaux.
+- activites_eleve:
+  - Restituer la définition des concepts : réseau local, serveur local, Ethernet, adresse IP
+  - Différencier un réseau local du réseau Internet
+  - Identifier le matériel (équipement) du réseau local (câbles, commutateur ou switch, ordinateur client, routeur...)
+  - Expliquer le rôle de chaque élément (équipement)
+  - Configurer le routeur
+  - Ouvrir/lancer le navigateur
+  - Saisir l’adresse IP du routeur
+  - Sélectionner la partie connexion sans fil des paramètres
+  - Modifier le nom du réseau dans le champ SSID
+  - Choisir WAP2-personnal
+  - Indiquer les deux modes de fonctionnement d’un réseau local
+  - Expliquer le fonctionnement de chaque mode
+  - Sélectionner un des modes de fonctionnement
+  - Relier les ordinateurs entre eux
+  - Tester le travail réalisé
+- evaluation_items: Items - Restituer les définitions des concepts : Adresse IP, Ethernet, ordinateur client - Distinguer les deux modes de fonctionnement d’un réseau local - Indiquer la procédure pour configurer un réseau local (LAN)
+- evaluation_situation: Monsieur Mutombo, directeur des études de l’institut Aurore, dispose d’un ordinateur portable, d’un ordinateur fixe, d’une télévision numérique avec option internet, d’un téléphone fixe IP et d’une imprimante, mais il lui reste la connexion internet. Tout ce matériel, à l’exception de l’ordinateur portable, est dépourvu de l’adaptateur WIFI mais muni des ports RJ45 et RJ11. Il demande conseil au professeur des TIC de la 4e année des humanités scientifiques sur l’utilisation partagée de ce matériel. Ce dernier confie la tâche à ses élèves répartis en sous-groupes et leur demande de réaliser une connexion de ce matériel. « Propose-lui un devis et un plan de connexion du matériel en réseau et à l’Internet qui minimise le coût ».
+
+### MTIC6.3 — Les réseaux sans fil
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: les réseaux sans fil 4e-HUM ; cours les réseaux sans fil 4e année des Humanités (6e secondaire) RDC ; exercices les réseaux sans fil 4e-HUM ; réseaux sans fil : concepts de base
+- savoirs_essentiels: Réseaux sans fil : concepts de base
+- competence: Traiter des situations faisant appel à : Réseaux sans fil : concepts de base.
+- exemple_situation: Monsieur Kabasu Milambu a quatre enfants qu’il a équipés d’un ordinateur et d’une tablette pour leurs devoirs. Il a aussi une imprimante connectée à son ordinateur portable. Mais chaque soir, les enfants se disputent son téléphone (qui est connecté à l’internet) pour faire des recherches. Il n’a pas assez d’argent pour payer une autre connexion pour les enfants. Alors, sa fille Dorcas Ntumba de la 4e année des HSC lui dit qu’il y a moyen de partager la connexion Internet de son téléphone avec l’ordinateur et la tablette des enfants. Ainsi, l’élève demande à son professeur des TIC comment procéder. En classe, le professeur des TIC demande à ses élèves de faire des recherches sur Internet afin de donner solution à leur condisciple.
+- activites_eleve:
+  - Restituer la définition des concepts : modem, carte réseau, carte réseau sans fil, WIFI, Access point (Point d’accès)
+  - Citer le matériel utilisé pour ce type de réseau
+  - Donner l’importance de chaque équipement
+  - Différencier les réseaux sans fil des réseaux filaires
+  - Rechercher sur Internet les informations sur les réseaux sans fil les types de réseau sans fil : WPAN (Wireless Personal
+  - Network) , WLAN, WWAN et leur technologie
+  - Dresser un schéma de partage de connexion
+  - Configurer ou activer le Point d’Access Wifi et le partage de connexion dans les paramètres du téléphone le nom du Point d’accès Wifi à partir du téléphone le mode de sécurité le mot de passe
+  - Cliquer sur la carte réseau sans fil (WIFI) de l’ordinateur portable de papa et la tablette des enfants
+  - Identifier le nom du point d’accès
+  - Saisir le mot de passe et suivre les instructions pour constater le partage effectif de la connexion
+  - Saisir le mot de passe dans les paramètres de la tablette et dans le
+  - WIFI pour partager la connexion
+  - Configurer le partage de l’imprimante de l’ordinateur de papa sur l’ordinateur et la tablette des enfants
+  - Observer le fonctionnement de ce réseau local sans fil
+  - Expliquer les avantages, les points forts et les limites de ce réseau
+- evaluation_items: Items - Restituer les définitions des concepts : Point d’accès wifi, routeur, - Citer 3 types de réseaux informatiques - Énumérer le matériel de base pour installer un réseau sans fil (WAN)
+- evaluation_situation: Monsieur Tito Mwanasamba, directeur des études à l’école Aurore, dispose d’un ordinateur portable, d’un ordinateur fixe, d’une télévision numérique avec option internet, d’un téléphone portable smart déjà connecté, mais il lui reste la connexion internet. Tout ce matériel est pourvu de l’adaptateur WIFI mais pas de port RJ45 ni RJ11. Il demande un conseil pour connecter ses différents équipements entre eux à l’internet et un devis qui minimise le coût. Propose-lui un devis et un plan de connexion du matériel en réseau et à l’Internet.
+
+### MTIC6.4 — Les systèmes clients-serveurs
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: les systèmes clients-serveurs 4e-HUM ; cours les systèmes clients-serveurs 4e année des Humanités (6e secondaire) RDC ; exercices les systèmes clients-serveurs 4e-HUM
+- savoirs_essentiels: Les systèmes clients-serveurs
+- competence: Traiter des situations faisant appel à : Les systèmes clients-serveurs.
+- exemple_situation: L’école moderne Dimanya de Tshikapa dispose d’un laboratoire informatique équipé de 20 ordinateurs, d’une grande imprimante, d’un flybox internet pour les enseignants et les élèves. Elle a en outre reçu un ordinateur serveur avec une bibliothèque numérique de 10.000 livres multidisciplinaires, l’encyclopédie Encarta et Wikipédia offline déjà installés. Pour tirer profit de cet équipement, le directeur confie la gestion au professeur des TIC et lui demande de trouver une stratégie optimale d’utilisation de ces ressources, qui minimise le coût de l’internet et de toutes les données de l’école afin que le personnel y accède facilement. Le professeur des TIC de la 4e année des humanités scientifiques associe ses élèves répartis en sous-groupes, à la recherche de la solution, et leur demande de passer au laboratoire informatique afin : • d’installer le Serveur des données NAS pour les données de l’école ; • de configurer un serveur d’impression, d’internet et de messagerie locale pour une gestion responsable de ces ressources; • de configurer un Serveur d’application pour le partage de la bibliothèque numérique et des encyclopédies Encarta et Wikipédia.
+- activites_eleve:
+  - Actions (de l’élève) Contenus (sur lesquels portent les actions)
+  - Restituer la définition des concepts : Mode Point à Point, Client-Serveur, serveur des données, serveur d’impression, serveur de messagerie et d’application
+  - Citer • deux marques d’ordinateurs serveurs et clients • deux exemples de système d’exploitation serveur et client
+  - Rechercher sur Internet les informations sur les différents serveurs et leurs rôles
+  - Différencier les réseaux à système Point à point et Client-Serveur
+  - Distinguer l’ordinateur (système d’exploitation) client de l’ordinateur
+  - (Système d’exploitation) serveur
+  - Donner les avantages et les inconvénients d’un réseau à système point à point et client-serveur
+  - Expliquer
+  - • le serveur DNS, DHCP,
+  - • les protocoles http, POP3, IMAP, SMTP
+  - • le processus d’installation et de configuration d’un serveur
+  - Mettre en place un protocole d’installation, de configuration et de paramétrage pour chaque serveur
+  - Installer/configurer le serveur des données et créer des comptes d’accès utilisateur pour le personnel de l’école le serveur d’internet et créer des comptes d’accès utilisateur pour le personnel (en bloquant l’accès aux réseaux sociaux, aux téléchargements des films et musique) le serveur de messagerie interne et créer des comptes d’accès utilisateurs pour le personnel (utiliser Outlook, Mozila
+  - Thunderbird, )
+  - Configurer le partage de la bibliothèque numérique et des encyclopédies
+  - Encarta et Wikipédia en faisant les paramétrages nécessaires sur le serveur
+  - Rédiger une notice explicative et d’utilisation d’une page pour chaque serveur et application
+  - Préparer une présentation pour chaque catégorie utilisateur au besoin sur Power Point
+  - Tester tous ces outils en relevant les points forts et les points faibles
+  - Produire un rapport final complet de l’installation de toutes les applications
+- evaluation_items: Items - Restituer les définitions des concepts : système client-serveur, protocole - Énumérer le matériel de base pour installer un système clientserveur - Différencier un système d’exploitation serveur d’un système d’exploitation client
+- evaluation_situation: Le centre nucléaire de l’énergie atomique à Kinshasa dispose d’une connexion internet pour le travail, la mise à jour des logiciels, la messagerie électronique et la recherche. Il arrive de fois que la gestion du réseau et de la bande passante pose problème parce que le personnel télécharge de temps en temps des vidéos, des images et la musique sur les réseaux sociaux comme sur YouTube, WhatsApp et Facebook. La messagerie électronique pose aussi le problème de la sécurité de communication avec les messages publicitaires et autres. Pour résoudre le problème, un expert en informatique leur conseille d’installer un serveur d’internet et de messagerie afin d’administrer le réseau et la bande passante. « Aide l’administrateur du réseau à découvrir ce qu’il doit faire pour gérer de manière responsable : - la bande passante - la communication (ou messagerie) au sein de l’organisme.
+
+### MTIC6.5 — Réseaux sociaux
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: réseaux sociaux 4e-HUM ; cours réseaux sociaux 4e année des Humanités (6e secondaire) RDC ; exercices réseaux sociaux 4e-HUM
+- savoirs_essentiels: Réseaux sociaux
+- competence: Traiter des situations faisant appel à : Réseaux sociaux.
+- exemple_situation: Au Centre Informatique du Lycée Mikembo à Masamuna, les professeurs constatent que les élèves qui y passent pour la recherche, sont plus distraits par les réseaux sociaux. Les parents qui partagent la connexion internet avec leurs enfants pour les devoirs à domicile et les recherches ont fait le même constat. Pire encore, le fils de Monsieur Musungayi est tombé sur un site où l’on fait l’apologie de la violence, du terrorisme, de la xénophobie, du hacking et cracking. Un autre élève tombe sur des réseaux de proxénètes qui recrutent les enfants naïfs pour les instrumentaliser. Alors, le Directeur demande au professeur des TIC de remédier à cette situation. A son tour, ce dernier demande à ses élèves de la 4e année des humanités scientifiques de rechercher sur Internet des informations sur : - les différents types de réseaux sociaux et leurs rôles, - les avantages et les méfaits des réseaux sociaux, - la création des groupes sur les réseaux pour les élèves de l’école, - la préparation d’un document sur l’éthique et la morale à observer sur l’internet et les réseaux sociaux, - la solution au problème posé par les parents.
+- activites_eleve:
+  - Actions (de l’élève) Contenus (sur lesquels portent les actions)
+  - Accéder à Internet
+  - Utiliser un moteur de recherche (Google par exemple) pour démarrer la recherche
+  - Rechercher la définition des concepts : réseaux sociaux, identité numérique, sécurité, confidentialité, etc.
+  - les différents types des réseaux sociaux et leur rôle les avantages des réseaux sociaux les inconvénients et les problèmes liés à la sécurité sur les réseaux sociaux et l’internet (confidentialité, harcèlement, menaces, géolocalisation, propagande et recrutement, piratage, cybercriminalité, proxénétisme), le marché électronique
+  - Identifier quelques réseaux sociaux utiles sur le plan scolaire, social, professionnel.
+  - Créer un groupe (plate-forme) pour les élèves de l’école sur ces réseaux sociaux
+  - Définir la charte du groupe (rôle, organisation, membres, activités, informations, etc.)
+  - Comparer les informations trouvées et les organiser
+  - Préparer un document, des dépliants qui résument l’essentiel des avantages, des inconvénients et des dangers liés à l’internet et aux réseaux sociaux un document sur l’éthique et la morale à adopter sur le Web et sur les réseaux sociaux une conférence de sensibilisation à l’intention des élèves, des parents et des responsables de l’école
+- evaluation_items: Items - Restituer les définitions des concepts réseaux sociaux, cybercriminalités, cyberattaques - Citer 3 réseaux sociaux parmi les plus connus de votre milieu - Donner et expliquer : 3 avantages et 3 inconvénients des réseaux sociaux
+- evaluation_situation: Dans le cadre du cours de dissertation, du Civisme et d’éducation à la citoyenneté, le professeur de Français a donné le sujet suivant aux élèves: « L’Internet apparaît aujourd’hui comme le principal vecteur de radicalisation virtuelle conduisant au terrorisme. Il est devenu l’instrument de propagande privilégié des organisations terroristes et le principal lieu de radicalisation des jeunes. Depuis les années 2010, les services de messagerie instantanée, les applications de rencontres, les sites de petites annonces et les réseaux sociaux sont devenus des vecteurs incontournables de la prostitution en ligne, du proxénétisme1 qui est devenu une « industrie en plein essor ». Alors, certains pays sont devenus de pires détracteurs de la liberté en ligne, bloquant l’accès aux réseaux sociaux et d’autres ne savent encore rien faire. Pendant l’analyse et les discussions, deux tendances se sont dégagées : pour les uns, l’internet et ses ramifications constituent le mal profond qu’il faut détruire et pour les autres, non. Le sujet est présenté au professeur des TIC qui, au cours de la séquence didactique sur les réseaux sociaux, demande aux élèves de la 4e année des humanités scientifiques à éclairer le sujet et trancher pour répondre à ces deux tendances. 1. L’Internet et les réseaux sociaux sont-ils la cause de tous ces maux ? 2. Faut-il carrément supprimer les réseaux sociaux comme le cas dans certains pays ? 3. Donner les avantages et désavantages de l’Internet 4. Comment remédier aux problèmes créés par Internet ? 1 En droit pénal, définit comme le fait "d'aider, d'assister ou de protéger", mais aussi de "tirer profit", de "la prostitution d'autrui", et ce "de quelque manière que ce soit"
+
+### MTIC6.6 — Sécurité informatique
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: sécurité informatique 4e-HUM ; cours sécurité informatique 4e année des Humanités (6e secondaire) RDC ; exercices sécurité informatique 4e-HUM ; sécurité des réseaux
+- savoirs_essentiels: Sécurité des réseaux
+- competence: Traiter des situations faisant appel à : Sécurité des réseaux.
+- exemple_situation: Au laboratoire Informatique du Lycée Mikembo à Masamuna, le professeur des TIC constate que le parc (infrastructure) informatique (les ordinateurs, la base des données de la bibliothèque numérique, la messagerie, le réseau informatique) connait des problèmes de tout genre : plantage, arrêt des logiciels de traitement de textes, perte de données et de fichiers, intrusions sur le réseau, menaces et messages publicitaires indécentes et incontrôlables. Il demande ainsi aux élèves de la 4ième année des humanités scientifiques de rechercher sur Internet les causes de ces menaces et de proposer une solution adéquate et complète. Répartis en sous-groupes, les élèves doivent retrouver les causes, télécharger les logiciels appropriés pour réparer et mettre à jour les applications menacées.
+- activites_eleve:
+  - Rechercher sur internet et expliquer les concepts suivants : Virus, Antivirus client, antivirus réseau, pare-feu, sécurité des réseaux, cybercriminalité, cyberattaque, cybersécurité, hacking, cracking, cryptographie classique, cryptographie moderne , cryptographie quantique
+  - « Virus informatiques », « attaques des réseaux », piratages informatiques, hackers, types ou sortes de virus les causes et les effets des virus informatiques sur les données, les fichiers, les logiciels et les réseaux informatiques les causes et les conséquences liées aux attaques des réseaux, à la cybercriminalité (aux piratages informatiques, aux attaques des hackers), à l’immoralité et le manque d’éthique sur internet
+  - Donner les objectifs de la sécurité informatique (confidentialité, authentification, intégrité, Non-répudiation)
+  - Comparer les effets trouvés à ceux constatés dans les ordinateurs de l’école
+  - Identifier les moyens pour combattre ces effets et les prévenir à la longue
+  - Télécharger quelques anti-virus clients et réseaux gratuits pour permettre la réparation des dégâts causés dans les ordinateurs
+  - Installer les anti-virus clients et réseaux dans les ordinateurs et un parefeu
+  - Scanner les ordinateurs
+  - Mettre à jour les programmes défectueux
+  - Restituer les causes et les effets pervers des virus sur le fonctionnement d’un ordinateur
+  - Donner
+  - 3 exemples de piratages (SPAM, le PISHING, Malware, etc)
+  - 3 exemples de cybercriminalité (cyberattaque, cybersécurité), vol de mots de passe, de comptes bancaires, diffusion de contenus illicites à caractère raciste, antisémite ou encore de nature pédopornographique, escroquerie sur sites de vente en ligne, contrefaçon des œuvres audiovisuelles ou de logiciels, intrusion visant le vol, contrôle ou destruction de systèmes des bases de données informatiques
+  - 3 moyens de prévention contre les attaques des réseaux, le piratage informatique, les attaques des hackers, la cybercriminalité, l’immoralité et le manque d’éthique sur internet les apports de l’IA dans la gestion de la cybersécurité et la protection des réseaux informatiques
+  - Expliquer l’impact et les apports de la cryptographie quantique dans la lutte contre la cybercriminalité
+- evaluation_items: Items - Restituer les définitions des concepts virus et anti-virus informatiques - Citer 3 types de virus - Énumérer 3 moyens de prévention contre les attaques réseaux
+- evaluation_situation: Un administrateur réseau est responsable d’un parc informatique comprenant six stations de travail, connectés à Internet à travers un pare-feu. Plusieurs utilisateurs signalent que leurs machines redémarrent de manière intempestive. Selon l’un des utilisateurs, ce problème est dû à un ver virulent qui exploite une faille du système d’exploitation. Pour se propager, le ver semble utiliser des connexions TCP vers d’autres machines, aussi bien dans le réseau local que vers l’extérieur du réseau. Le problème est posé aux élèves de la 4ième année des humanités scientifiques. « Aide l’administrateur à résoudre le problème au plus vite et décris pour cela : 1. les mesures d’urgence à appliquer afin d’enrayer la propagation du ver 2. les mesures à prendre pour restaurer l’ensemble du système.
+
+### MTIC6.7 — Big-data et objets connectés
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: big-data et objets connectés 4e-HUM ; cours big-data et objets connectés 4e année des Humanités (6e secondaire) RDC ; exercices big-data et objets connectés 4e-HUM
+- savoirs_essentiels: Big-data et Objets connectés
+- competence: Traiter des situations faisant appel à : Big-data et Objets connectés.
+- exemple_situation: L’année 2020 a été caractérisée par la pandémie mondiale de covid-19 (corona virus) et cela a eu comme impact la suspension de toutes les activités scolaires et autres pendant un bon moment dans le monde. Alors, les réouvertures des écoles ainsi que des autres activités ne se sont pas faites au même moment car tout dépendait de l’efficacité de chaque pays dans la gestion de la pandémie. L’élève Kalonji suit à la télévision que les pays qui ont été les plus efficaces dans la gestion de cette crise sont ceux qui ont utilisé suffisamment les technologies dotées de l’intelligence artificielle, le Big-data, les objets connectés (robots, drones, Smartphone, etc.) dans la prise de décision. On a cité le cas des pays du Sud-Est asiatique (Taiwan, Singapour, Chine et Corée du Sud) et d’Israël, où l’IA est utilisée à tous les niveaux dans la lutte contre l’épidémie, de la détection des foyers de contagion, à la recherche de traitements, en passant par le diagnostic médical pour finir par l’utilisation des robots et drones pour désinfecter les pièces et les lieux publics, communiquer avec des personnes isolées, livrer des médicaments, vaporiser du désinfectant et identifier les personnes qui se déplacent sans porter de masque, etc. Kalonji en fait part à son enseignant des TIC qui demande à tous ses condisciples de la classe de 4e année des humanités scientifiques, répartis par groupe de chercher sur internet et présenter un travail sur : - Les définitions et les explications des concepts et technologies liés au Big data, aux objets connectés et leur champ d’utilisation - les données liées à l’utilisation de l’IA, des big-Data, des objets connectés dans la gestion de la pandémie COVID-19
+- activites_eleve:
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Restituer la définition des concepts : intelligence artificielle, Apprentissage automatique (Machine Learning), Système d’information SI, Base des données, Big-Data, Data-Scientist, Data-mining, Base des données NoSQL,
+  - Data-Science, Objets connectés, le Cloud, système expert,
+  - Différencier les concepts : Base de données, Base de données NoSQL, Big-Data, Cloud le concept « donnée » et « information »
+  - Rechercher sur internet et expliquer : 3 domaines de la vie ou de la science qui utilise la robotique
+  - 3 exemples d’utilisation de l’IA dans la lutte contre le COVID-19
+  - 3 exemples d’utilisation des big-data et de la data-science dans le combat contre le COVID-19
+  - 5 exemples d’objets connectés : montres (smartwatch), voiture autonome
+  - (Google), caméra, bracelets, etc.
+  - 3 exemples d’utilisation des robots Intelligents dans la lutte contre le COVID- les plateformes qui utilisent l’IA et le Big-Data: GAFA et BATX (google,
+  - Amazon, Facebook, IBM, Microsoft, Baidu, Alibaba, Tensens, Xiaomi), etc.
+  - Expliquer les 3 caractéristiques (3V) ou 3 propriétés fondamentales du Big-data :
+  - Volume, Vélocité, Variétés
+  - Donner les 3 langages de programmation utilisés et adaptés pour la Data-Science les deux grandes composantes des réseaux objets connectés de l’IAoT
+  - (AIoT, Artificial Intelligence of Things) et leur rôle : IA et l’IoT l'IA apporte ses capacités d’apprentissage automatique aux objets, et l'IoT apporte à l'IA la connectivité, la signalisation et l'échange de données l’impact des réseaux IAoT dans la gestion des réseaux sociaux et la lutte contre la cybercriminalité
+  - Expliquer comment les moteurs de recherche, les réseaux sociaux arrivent à faire des suggestions aux utilisateurs par rapport à l’historique de leur navigation
+  - Écrire les dangers et inconvénients possibles de l’utilisation des big-data, objets connectés par rapport à la liberté individuelle et à la robotisation des utilisateurs
+- evaluation_items: Items - Restituer les définitions des concepts Big-data et objets connectés - Citer 3 craintes fondées, liées à l’utilisation non contrôlée des big-data et des objets connectés
+- evaluation_situation: L’élève Kifua de 4e année des HSc a suivi une émission à la Télévision déclarant : « qu’aujourd’hui, l’humanité est capable d’identifier la propagation d’un virus, dès son déclenchement. L’an dernier, le coronavirus avait été détecté par une intelligence artificielle de l’entreprise Bluedot, qui a identifié l’éclosion ainsi que la propagation du virus. Et ce, bien avant les autorités publiques et l’organisation mondiale de la santé. Mais ce type de scénario, très probable, ne sera possible que si les Etats du monde entier entrent intégralement dans l’ère de la prédiction par l’IA dans la gestion des politiques publiques ». Il en fait part à son enseignant des TIC qui demande à tous les élèves de la classe : - de rechercher sur Internet toutes les données sur cette prédiction et les analyser - d’expliquer comment par l’utilisation des algorithmes de l’IA cette entreprise arrive à prédire en avance les évènements.
+
+### MTIC6.8 — Algorithmes de recherche alpha-beta
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: algorithmes de recherche alpha-beta 4e-HUM ; cours algorithmes de recherche alpha-beta 4e année des Humanités (6e secondaire) RDC ; exercices algorithmes de recherche alpha-beta 4e-HUM ; algorithme de recherche alpha-bêta
+- savoirs_essentiels: Algorithme de recherche Alpha-bêta
+- competence: Traiter des situations faisant appel à : Algorithme de recherche Alphabêta.
+- exemple_situation: Papa Claude Kabeya offre à sa fille cadette Sepia une candela sur laquelle il y a plusieurs jeux dont celui de Morpion. L’enfant émerveillé, demande à papa de lui expliquer le jeu et de jouer avec lui. Celui-ci demande à son neveu Junior Kankuenda de 3ème année des humanités scientifiques du Collège Saint Georges de Kinshasa de l’aider. Ce dernier n’ayant jamais joué à ce jeu se trouve à son tour désemparé et bloqué. Alors voulant relever le défi, il décide de demander à son enseignant des TIC pour lui expliquer non seulement le jeu et son principe, mais de lui apprendre comment le programmer. L’enseignant des TIC voyant la passion et la détermination de l’élève, demande à tous les élèves de sa classe d’analyser le jeu pour le comprendre, d’en créer la maquette, l’algorithme et de le programmer en langage Python ou en C tout en leur remettant une brève explication du jeu ci-dessus. Jeu de morpion Le jeu se joue à deux. Le plateau de jeu est un carré de 9 cases, réparties en trois lignes et trois colonnes. A tour de rôle, chaque joueur pose un objet dans une case vide : un rond pour le premier joueur, une croix pour le second joueur. Le premier joueur qui parvient à poser trois objets alignés (verticalement, horizontalement ou en diagonale) a gagné. O X X X O X O X O X X O X X O O
+- activites_eleve:
+  - Actions de l’élève
+  - Contenus sur lesquels portent les actions
+  - Restituer la définition des concepts : algorithme, algorithmique, programme, programmation, fonction, procédure, Minimax, AlphaBéta
+  - Différencier les fonctions des procédures
+  - Choisir un éditeur de code C ou Python
+  - Identifier les différentes variables (tableau, case tableau, joueur, ) et fonctions
+  - Déclarer les différentes variables les différentes fonctions :
+  - ▪ Fait Jouer prend en entrée le numéro du joueur (1 ou 2) ainsi que le tableau représentant le plateau de jeu, demande au joueur concerné la case sur laquelle il veut jouer, et renvoie le numéro de case choisie.
+  - ▪ AffichePlateau prend en entrée le tableau représentant le plateau de jeu, ainsi qu’une variable d’entrée à Remplir qui affiche le tableau de jeu.
+  - ▪ AfficheLigne prend en entrée le tableau représentant le plateau de jeu, ainsi qu’une variable numLigne qui indique le numéro de ligne à afficher, et une variable à Remplir
+  - ▪ VerificationJeuEnCours prend en entrée le tableau représentant le plateau de jeu, et renvoie true si le jeu continue, et false sinon.
+  - ▪ CalScore, evalue, CallA, CalMin
+  - Écrire les algorithmes pour
+  - ▪ l’affichage du tableau, l’initialisé à 0, avec les « 0 » et « X » à aligner
+  - ▪ la saisie des coordonnées « X » et « Y » de la grille avec valeur allant de 1 à 3
+  - ▪ le contrôle de l’occupation de la grille « 0 » si la case de la grille est vide et « 1 » si la case est occupée
+  - ▪ gérer l’alternance des joueurs
+  - ▪ la fin du jeu si toutes les cases sont occupées ou si l’un des joueurs a gagné
+  - ▪ commenter chaque partie importante de l’algorithme
+  - Identifier les limites de ce type d’algorithme
+  - Analyser l’algorithme IA Alpha-Bêta pour pallier à ce problème
+  - Réécrire le même algorithme jeu en utilisant l’intelligence artificielle
+  - « Algorithme du Alpha-Bêta »
+  - Réécrire les fonctions (CalScore, evalue, CalIA, CalMin)
+  - Programmer le jeu en Python ou en C avec commentaires sur chaque partie importante du programme
+  - Compiler le code et observer et corriger les erreurs de syntaxe
+  - Tester le programme et corriger les erreurs de logique
+  - Expliquer le fonctionnement du jeu la logique et la quintessence de la programmation du jeu les contraintes et les grandes difficultés liées à la programmation de ce jeu
+  - Donner les limites liées à ce jeu et les perspectives ou possibles améliorations
+- evaluation_items: - Restituer la définition des concepts : variables simples, variables indicées - Donner l’importance des commentaires dans les lignes d’un programme - Énumérer quelques perspectives ou d’améliorations possibles
+- evaluation_situation: Soit à construire une interface de jeu du taquin permettant de ranger par ordre alphabétique, des lettres disposées dans n'importe quel ordre sur un damier 3 x 3 : A E C H GFDB ABCDEFGH
+
+### MTIC6.9 — Intelligence artificielle
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: intelligence artificielle 4e-HUM ; cours intelligence artificielle 4e année des Humanités (6e secondaire) RDC ; exercices intelligence artificielle 4e-HUM ; applications en math, svt et sptic en 8e année de l’eb
+- savoirs_essentiels: Applications en MATH, SVT et SPTIC en 8e année de l’EB
+- competence: Traiter des situations faisant appel à : Système expert : applications en MATH, SVT et SPTIC en 7ème année de l’EB.
+- exemple_situation: Le Collège Saint Cyprien de Kinshasa/Ngaliema dispose de trois laboratoires des MATH, SPTIC et SVT équipés d’un matériel diversifié. Pour assurer un meilleur suivi et archivage des manipulations de laboratoires d’année en année, l’enseignant des TIC de la 4e année des humanités scientifiques désire numériser les protocoles de différentes manipulations partant des notices et inscriptions portées sur chaque équipement. Il regroupe ses élèves en fonction de trois sous-domaines et leur demande de : - répertorier les différentes manipulations effectuées par les élèves de la 8e année de l’EB ainsi que leurs modes opératoires (5 manipulations pertinentes) - créer des algorithmes qui automatisent les protocoles et les modes opératoires de ces différentes manipulations.
+- activites_eleve:
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Restituer la définition des concepts : intelligence artificielle, système expert, entrainement, improvisation, anticipation, adaptabilité
+  - Identifier les domaines de la vie courante faisant appel à l’IA (synthèse vocale, reconnaissance des formes, traitement de signal et d’image, représentation de la perception, reproduction du vivant, traduction et interprétation, la reconnaissance vocale, la reconnaissance visuelle/faciale
+  - Citer
+  - - 3 exemples de systèmes experts en mathématique
+  - - 3 exemples de systèmes experts en physique
+  - - 3 exemples de systèmes experts en chimie
+  - - 3 exemples de systèmes experts en SVT
+  - - 3 exemples de jeux dotés d’un système intelligent
+  - - 3 exemples de films qui font la promotion de l’IA
+  - - 3 exemples d’appareils qui utilisent l’IA (Téléphones
+  - Androïde, Smartphone, IPhone, TV Samsung QLED, SONY
+  - OLED, voiture autonome Google)
+  - - 3 Exemples de plateformes qui utilisent l’IA, Google,
+  - Facebook, Amazone, ALIBABA
+  - - les langages de programmation pour l’IA
+  - Créer la base de données du matériel pour les laboratoires de SPTIC avec ses différents objets : tables, requêtes, formulaires, états
+  - Recenser les fiches de différentes manipulations de 8ème année de l’EB par discipline/ sous-domaine
+  - Dessiner l’ordinogramme traduisant le mode opératoire de chaque manipulation
+  - Ecrire les algorithmes qui traduisent le mode opératoire de chaque manipulation
+  - Programmer les différentes manipulations en Python ou en C
+  - Compiler le programme et corriger les erreurs de syntaxe
+  - Exécuter le programme et corriger les erreurs de logique
+- evaluation_items: - Citer un système expert dans les domaines ci-après : banque, médecine, industrie - Expliquer le concept d’apprentissage pour un algorithme, un programme ou une machine (ordinateur)
+- evaluation_situation: Créer un système expert permettant de reconnaître, résoudre et discuter une équation du 2e degré à une inconnue dans R et un système de deux équations du 1er degré à deux inconnues.
