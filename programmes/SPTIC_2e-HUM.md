@@ -1,0 +1,1227 @@
+---
+layout: default
+title: "Sciences physiques, technologie et TIC — 2e année des Humanités (4e secondaire) — Humanités scientifiques"
+description: "Programme officiel RDC : Sciences physiques, technologie et TIC — 2e année des Humanités (4e secondaire) — Humanités scientifiques. Matrices : savoirs essentiels, compétence, situation, activités, évaluation."
+titre: "Sciences physiques, technologie et TIC — 2e année des Humanités (4e secondaire) — Humanités scientifiques"
+matiere: Sciences physiques, technologie et TIC
+pays: RDC
+langue: fr
+niveau: 2e-HUM
+option: Humanités scientifiques
+type_contenu: "programme officiel (matrices : savoirs essentiels, compétence, situation, activités, évaluation)"
+base: programme_officiel
+source: "Programme éducatif officiel RDC (MEPST / DIPROMAD), mis en forme par ECOLIA — https://ecolia-course.pages.dev"
+nb_matrices: 47
+---
+
+# Sciences physiques, technologie et TIC — 2e année des Humanités (4e secondaire) — Humanités scientifiques
+
+Chaque bloc `###` est autonome : il correspond à une matrice du programme officiel (code officiel dans le titre).
+Contenu repris du programme ; aucune correction ni résolution n'y est ajoutée.
+
+## Index
+
+- `MSPC4.1` Structure des composes organiques
+- `MSPC4.3` Analyse élémentaire
+- `MSPC4.4` Hydrocarbures
+- `MSPC4.5` Hydrocarbures
+- `MSPC4.6` Hydrocarbures
+- `MSPC4.7` Fonctions chimiques organiques
+- `MSPC4.8` Fonctions chimiques organiques
+- `MSPC4.9` Fonctions chimiques organiques
+- `MSPC4.10` Fonctions chimiques organiques
+- `MSPC4.11` Fonctions chimiques organiques
+- `MSPC4.12` Réactions chimiques inorganiques
+- `MSPC4.13` Réactions chimiques inorganiques
+- `MSPC4.14` Application des réactions REDOX
+- `MSPC4.15` Préparation de l’eau de javel
+- `MSPC4.16` Préparation de l’eau de dakin
+- `MSPC4.17` Préparation du savon
+- `MSP4.1` Modes de transmission de la chaleur
+- `MSP4.2` Isolation thermique
+- `MSP4.3` Quelques échelles thermométriques
+- `MSP4.4` Quelques thermomètres usuels
+- `MSP4.5` Dilatation thermique des solides
+- `MSP4.6` Loi de variation du volume d’un liquide
+- `MSP4.7` Loi de Boyle-Mariotte
+- `MSP4.8` Loi de Gay-Lussac
+- `MSP4.9` Loi de charles
+- `MSP4.10` Sources de chaleur et relations calorimetriques
+- `MSP4.11` Principes de la calorimetrie
+- `MSP4.12` Le Calorimètre
+- `MSP4.13` Changement d’états
+- `MSP4.14` Sources de lumière et corps éclairés
+- `MSP4.15` Principe et vitesse de propagation de la lumière
+- `MSP4.17` Réflexion de la lumière
+- `MSP4.18` Miroirs et réflexion de la lumière
+- `MSP4.19` La réfraction de la lumière
+- `MSP4.21` Instruments d’optique
+- `MSP4.22` Instruments d’optique
+- `MTIC4.1` Fonctions trigonométriques avec MS Excel
+- `MTIC4.2` Fonctions statistiques
+- `MTIC4.3` Tableaux et Graphiques croises dynamiques
+- `MTIC4.4` Methode de consolidation des données avec MS
+- `MTIC4.5` Méthode de validation des données avec MS Excel
+- `MTIC4.6` Structures de contrôle mixtes
+- `MTIC4.7` Tableaux uni et bidimensionnel
+- `MTIC4.8` Algorithme de recherche simple
+- `MTIC4.9` Algorithme de tri des données dans un tableau
+- `MTIC4.10` Fonctions et Procédures
+- `MTIC4.11` Fichiers de données
+
+---
+### MSPC4.1 — Structure des composes organiques
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: structure des composes organiques 2e-HUM ; cours structure des composes organiques 2e année des Humanités (4e secondaire) RDC ; exercices structure des composes organiques 2e-HUM ; isomérie
+- savoirs_essentiels: Isomérie
+- competence: Traiter des situations faisant appel à : Isomérie.
+- exemple_situation: Pendant la leçon sur l’isomérie en 4e année scientifique au collège BOBOTO, monsieur NGOYI, enseignant des sciences physiques, amène ses élèves au laboratoire de chimie. Il les regroupe et leur donne un modèle moléculaire d’un composé organique hydrocarboné à six atomes de carbone. Il leur demande enfin de (d’) : • construire les configurations spatiales possibles de cette molécule • représenter sur un papier ces différentes configurations • écrire les différentes formules pour chaque composé.
+- activites_eleve:
+  - (1) Isomérie de constitution
+  - Observer le modèle moléculaire
+  - Monter d’autres modèles moléculaires à six atomes de carbone
+  - Restituer la définition de l’isomérie et des isomères
+  - Citer les deux types d’isoméries
+  - Restituer la définition de l’isomérie de constitution
+  - Énumérer les types d’isoméries de constitution
+  - (2) Isomérie stérique
+  - Restituer la définition de la stéréo-isomérie et des stéréo-isomères
+  - Citer les deux grands types de stéréo-isomérie
+  - Différencier
+  - Énumérer les types d’isomères de configuration les types d’isomères de conformation
+  - Caractériser les types d’isomères de configuration les types d’isomères de conformation
+- evaluation_items: • Définir les isomères • Citer les deux types de stéréo-isomères • Donner tous les isomères plans de la molécule : C5H12
+- evaluation_situation: Il est difficile de prédire la réactivité d’un composé organique à partir de sa formule brute uniquement si on ne connait pas la fonction organique à laquelle il appartient. Ainsi, pour que les élèves parviennent à identifier les différents isomères de fonction partant de la formule brute d’un composé, ils procèdent par l’écriture de différentes formules de structures possibles. Cette écriture tient compte de la tétra valence du carbone, de l’hétéroatome et de différentes fonctions chimiques organiques. A titre d’exemple, les isomères de fonction répondant à la formule brute C3H8O2 sont : a) CH3-O-CH2-CH3 (éther-oxyde) b) CH3-CH2-CH2OH (alcool). Question : Identifier les isomères de fonction correspondant à la formule brute : 1. C3H6O2 2. C3H6O
+
+### MSPC4.3 — Analyse élémentaire
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: analyse élémentaire 2e-HUM ; cours analyse élémentaire 2e année des Humanités (4e secondaire) RDC ; exercices analyse élémentaire 2e-HUM ; principes d’analyse chimique élémentaire
+- savoirs_essentiels: Principes d’analyse chimique élémentaire
+- competence: Traiter des situations faisant appel à : Principes d’analyse chimique élémentaire.
+- exemple_situation: Lors de la leçon sur l’analyse élémentaire d’une substance organique, madame Joëlle KABWANG, enseignante des sciences physiques en 2e scientifique au Lycée SAB à Lubumbashi, amène ses élèves au laboratoire de chimie pour une manipulation. Ils réalisent la combustion du butane contenu dans une éprouvette. L’enseignante leur demande d’interpréter les phénomènes observés et de déterminer les éléments chimiques(atomes) constitutifs du butane.
+- activites_eleve:
+  - (1) Combustion du butane
+  - Disposer du matériel et des réactifs
+  - Réaliser la manipulation
+  - Observer les phénomènes lors de la manipulation
+  - Expliquer les phénomènes observés
+  - Identifier les produits de la combustion
+  - Déterminer les éléments chimiques constitutifs du butane
+  - Élaborer le protocole de la manipulation suivant le canevas de laboratoire
+  - (2) Analyse élémentaire
+  - Restituer la définition de l’analyse élémentaire
+  - Citer les deux types d’analyse élémentaire
+  - Différencier l’analyse élémentaire qualitative de l’analyse élémentaire quantitative
+  - Illustrer quelques techniques d’identification des éléments chimiques dans un échantillon organique
+  - Calculer la masse molaire d’un composé organique
+  - Déterminer la formule brute d’un composé organique
+- evaluation_items: • Définir l’analyse élémentaire • Citer les deux types d’analyse élémentaire
+- evaluation_situation: Détermination qualitative des éléments chimiques qui constituent le glucose par chauffage d’une quantité de ce sucre dans une éprouvette.
+
+### MSPC4.4 — Hydrocarbures
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: hydrocarbures 2e-HUM ; cours hydrocarbures 2e année des Humanités (4e secondaire) RDC ; exercices hydrocarbures 2e-HUM ; hydrocarbures saturés
+- savoirs_essentiels: Hydrocarbures saturés
+- competence: Traiter des situations faisant appel à : Hydrocarbures saturés.
+- exemple_situation: Dans la ville de Moanda au Kongo Central en RD. Congo, on extrait du pétrole. Par curiosité l’élève Mputu de la 2e année des humanités scientifiques à l’institut de Moanda a lu sur internet que le gisement du pétrole provient de la décomposition anaérobique des déchets organiques (végétaux et animaux), il y a des millions d’années. Ayant partagé cette information avec son professeur des sciences physiques en classe, ce dernier en a profité pour répercuter l’information auprès de ses élèves et leur demander d’expliquer la nature et la composition du pétrole.
+- activites_eleve:
+  - (1) Les hydrocarbures saturés ou Alcanes
+  - Expliquer la nature et la composition du pétrole
+  - Restituer la définition des hydrocarbures
+  - Citer les types d’hydrocarbures
+  - Restituer la définition des alcanes
+  - Écrire la formule générale des alcanes
+  - Nommer les alcanes (à chaine ouverte et à chaine cyclique)
+  - Énumérer les propriétés chimiques, physiques et l’usage des alcanes
+- evaluation_items: Définir les termes suivants : a) hydrocarbure b) alcane Nommer les alcanes suivants : a) CH3-CH2-CH2-CH3 b) CH2-CH2-CH3 - CH3
+- evaluation_situation: Réaliser le montage d’une distillation simple au laboratoire et procéder à la distillation du pétrole pour obtenir de l’éther de pétrole
+
+### MSPC4.5 — Hydrocarbures
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: hydrocarbures 2e-HUM ; cours hydrocarbures 2e année des Humanités (4e secondaire) RDC ; exercices hydrocarbures 2e-HUM ; hydrocarbures non saturés
+- savoirs_essentiels: Hydrocarbures non saturés
+- competence: Traiter des situations faisant appel à : Hydrocarbures non saturés.
+- exemple_situation: L’enseignant Mulonda des sciences physiques de la 2e année des humanités scientifiques de l’institut scientifique de selembao à Kinshasa, présente à ses élèves les structures de But -1 ène et de 3- méthyl pent -1- diyne. Il leur demande de: - déterminer et caractériser les types d’insaturation possibles dans chaque chaine hydrocarbonée - expliquer la réactivité chimique des hydrocarbures insaturés
+- activites_eleve:
+  - (1) Les alcènes ou hydrocarbures éthyléniques
+  - Restituer la définition des alcènes
+  - Écrire la formule générale des alcènes
+  - Nommer les alcènes (à chaine ouverte et à chaine cyclique)
+  - Énumérer les propriétés chimiques, physiques et l’usage des alcènes.
+  - (2) Les alcynes ou hydrocarbures acétyléniques
+  - Restituer la définition des alcynes
+  - Écrire la formule générale des alcynes
+  - Nommer les alcynes (à chaine ouverte et à chaine cyclique)
+  - Énumérer les propriétés chimiques, physiques et l’usage des alcynes.
+- evaluation_items: • Définir les hydrocarbures suivants : a) alcènes b) alcynes • Nommer les composés ci-dessous : a) CH2 = CH − C ≡ CH b) CH3 − CH2 − CH2 − CH = CH2
+- evaluation_situation: En visite guidée au laboratoire de Sep - Congo, les élèves de la 2e année des humanités scientifiques du collège IMARA constatent que sur les étiquettes de certaines bouteilles contenant des hydrocarbures insaturés ne sont indiquées que des formules de structure. Par la suite, leur enseignant des sciences physiques leur demande de nommer tous ces produits en utilisant les règles de nomenclature selon l’UIPAC. Exemple : CH3−C≡C−C≡CH penta-1, 3-diyne Question : Partant de cette règle, nommez les hydrocarbures ci – dessous : 1. CH ≡ C − CH2 − CH2 − C ≡ C − CH2 − CH3 2. CH2 = CH − CH2 − CH2 − CH = CH2
+
+### MSPC4.6 — Hydrocarbures
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: hydrocarbures 2e-HUM ; cours hydrocarbures 2e année des Humanités (4e secondaire) RDC ; exercices hydrocarbures 2e-HUM ; hydrocarbures aromatiques
+- savoirs_essentiels: Hydrocarbures aromatiques
+- competence: Traiter des situations faisant appel à : Hydrocarbures aromatiques.
+- exemple_situation: Certains hydrocarbures appelés « hydrocarbures aromatiques » ont des caractéristiques particulières ; ils interviennent dans la préparation des teintures, parfums, médicaments, et explosifs. Présentant la formule de structure du benzène, prototype des composés aromatiques, monsieur Musa, enseignant des sciences physiques de la 2e année des humanités scientifiques au complexe scolaire Muinda, regroupe ses élèves, leur demande d’expliquer la structure, la préparation et les propriétés de cette molécule.
+- activites_eleve:
+  - Observer la structure du benzène
+  - Restituer la définition des hydrocarbures aromatiques
+  - Expliquer les différentes formules de structure du benzène
+  - Déterminer les modes de préparation du benzène
+  - Énumérer les propriétés du benzène
+  - Nommer les hydrocarbures aromatiques
+  - Citer quelques dérivés du benzène
+- evaluation_items: • Donner les différentes formules de structure du benzène • Établir la formule de structure de : a) Toluène b) Phénol c) Aniline
+- evaluation_situation: Expliquer l’usage du benzène comme solvant organique dans certaines substances telles que le caoutchouc, le corps gras et le soufre.
+
+### MSPC4.7 — Fonctions chimiques organiques
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: fonctions chimiques organiques 2e-HUM ; cours fonctions chimiques organiques 2e année des Humanités (4e secondaire) RDC ; exercices fonctions chimiques organiques 2e-HUM ; les halogénures d’alkyl
+- savoirs_essentiels: Les halogénures d’alkyl
+- competence: Traiter des situations faisant appel à : les halogénures d’alkyl.
+- exemple_situation: La réaction d’halogénation d’un alcane est une réaction de substitution au cours de laquelle l’hydrogène est remplacé par l’halogène. L’enseignant des sciences physiques au collège st Cyprien à Kinshasa/Ngaliema, Rodrigue LUTUMBA, réalise la réaction du méthane avec le dichlore au laboratoire avec ses élèves de la 2e année des humanités scientifiques. Il leur demande enfin de donner les produits possibles de cette réaction, de les nommer et de les caractériser.
+- activites_eleve:
+  - (1) Chloration du butane
+  - Citer les différents produits de réaction entre le butane et le dichlore
+  - Déceler les caractéristiques de ces composés
+  - Nommer ces composés
+  - Identifier la fonction organique à laquelle appartiennent ces composés
+  - (2) Les halogénures d’alkyl
+  - Restituer la définition des halogénures d’alkyl
+  - Citer les types d’halogénures d’alkyl et leurs formules générales respectives
+  - Nommer les halogénures d’alkyl
+  - Énumérer les propriétés physiques des halogénures d’alkyl les propriétés chimiques des halogénures d’alkyl
+  - Déterminer l’usage des halogénures d’alkyl
+- evaluation_items: • Définir un halogénure d’alkyl • Citer les types d’halogénures d’alkyl • Nommer les hydrocarbures halogénés suivants : a) CH3-CH2I b) CH3- CHF-CH2F
+- evaluation_situation: Donner les différentes réactions aboutissant à la synthèse du tétrachlorure de carbone(CCl4), utilisé comme extincteur d’incendie.
+
+### MSPC4.8 — Fonctions chimiques organiques
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: fonctions chimiques organiques 2e-HUM ; cours fonctions chimiques organiques 2e année des Humanités (4e secondaire) RDC ; exercices fonctions chimiques organiques 2e-HUM ; fonctions oxygénées et soufrées à carbone fonctionnel monovalent
+- savoirs_essentiels: Fonctions oxygénées et soufrées à carbone fonctionnel monovalent
+- competence: Traiter des situations faisant appel à : Fonctions oxygénées et soufrées à carbone fonctionnel monovalent.
+- exemple_situation: La laborantine Françoise Mputu, du collège St Laurent de Kisantu dans le Kongo-Central ne parvient pas à préparer certaines solutions par manque de certains solvants organiques. Elle recourt à l’enseignant des sciences physiques de la 2e année des humanités scientifiques, qui à son tour regroupe ses élèves en leur présentant des isomères des différents solvants à fonctions oxygénées à carbone fonctionnel monovalent et leur demande de (d’) : • identifier le carbone fonctionnel dans chaque isomère et sa valence; • préciser la fonction chimique à laquelle appartient chaque isomère; • écrire les formules semi-développées des isomères de fonction; • choisir ceux qui servent de solvant dans la préparation des solutions au laboratoire.
+- activites_eleve:
+  - (1) Identification des isomères de fonction
+  - Établir les différentes formules semi-développées partant des formules brutes
+  - Identifier le carbone fonctionnel dans chaque isomère
+  - Préciser la fonction chimique à laquelle appartient chacun des isomères
+  - Déterminer la valence du carbone fonctionnel dans chaque isomère
+  - (2) Les Alcools
+  - Restituer la définition d’un alcool
+  - Établir la formule générale des alcools
+  - Énumérer les types d’alcools
+  - Nommer les alcools
+  - Énumérer les propriétés physiques des alcools les propriétés chimiques des alcools
+  - Déterminer l’usage des alcools
+  - (3) Les thiols
+  - Restituer la définition d’un thiol
+  - Établir la formule générale des thiols
+  - Nommer les thiols
+  - Énumérer les propriétés physiques des thiols les propriétés chimiques des thiols
+  - Déterminer l’usage des thiols
+  - (4) Les Éthers-oxydes
+  - Restituer la définition d’un éther-oxyde
+  - Établir la formule générale des éthers-oxydes
+  - Citer les types d’éthers
+  - Nommer les éthers
+  - Énumérer les propriétés physiques des éthers les propriétés chimiques des éthers
+  - Déterminer l’usage des éthers
+- evaluation_items: • Définir : a) un alcool b) un éther-oxyde • Citer les types d’éthers • Nommer les composés organiques suivants : • CH3-CH2OH ; • CH3-CH2-CH2SH • CH3-O-CH3
+- evaluation_situation: Le laboratoire de chimie du collège St Alphonse vient d’être approvisionné en produits organiques contenus dans des bouteilles. Ces dernières portent des étiquettes indiquant le nom de chaque produit. Pour faciliter l’utilisation desdits produits, les élèves doivent ajouter la formule brute à chaque étiquette. Toutefois, l’établissement de la formule brute passe par l’écriture de la formule de structure, en respectant la tétravalence du carbone. C’est le cas de l’éthanol dont la formule de structure est CH3-CH2OH et la formule brute C2H6O Questions : 1. La formule brute de l’isobutanol est : a) C4H8O b) C4H10O c) C3H8O d) C3H6O 2. La formule brute de dipropyléther est : a) C3H8O b) C5H12O c) C6H12O d) C6H14O
+
+### MSPC4.9 — Fonctions chimiques organiques
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: fonctions chimiques organiques 2e-HUM ; cours fonctions chimiques organiques 2e année des Humanités (4e secondaire) RDC ; exercices fonctions chimiques organiques 2e-HUM ; fonctions oxygénées à carbone fonctionnel bivalent
+- savoirs_essentiels: Fonctions oxygénées à carbone fonctionnel bivalent
+- competence: Traiter des situations faisant appel à : Fonctions oxygénées à carbone fonctionnel bivalent.
+- exemple_situation: Lors d’une visite guidée au laboratoire d’une usine de fabrication des produits cosmétiques à Kinshasa, les laborantins de cette usine éprouvent des difficultés pour oxyder l’éthanol et l’isopropanol. Ils se réfèrent à M. Pungwe, l’enseignant des sciences physiques du Groupe Scolaire Lubuye. Ce dernier regroupe ses élèves de la 2e année des humanités scientifiques, leur remet deux éprouvettes contenant respectivement l’éthanol et l’isopropanol. A partir du mode opératoire, les élèves procèdent à oxyder les deux alcools par le bichromate de potassium en présence de l’acide sulfurique. Par la suite, ils doivent expliquer la démarche scientifique suivie, les phénomènes observés et identifier les produits des réactions dans les deux éprouvettes.
+- activites_eleve:
+  - (1) Oxydation de l’éthanol et de l’isopropanol
+  - Ajouter une quantité de dichromate de Potassium et quelques gouttes d’acide sulfurique dans les deux tubes contenant des alcools
+  - Secouer les mélanges pour rendre la solution homogène
+  - Chauffer les deux tubes
+  - Observer et expliquer les réactions dans les deux tubes
+  - Identifier les produits des réactions.
+  - (2) Les aldéhydes
+  - Restituer la définition d’un aldéhyde
+  - Établir la formule générale des aldéhydes
+  - Nommer les aldéhydes
+  - Énumérer les propriétés physiques des aldéhydes les propriétés chimiques des aldéhydes
+  - Déterminer l’usage des aldéhydes.
+  - (3) Les cétones
+  - Restituer la définition d’une cétone
+  - Établir la formule générale des cétones
+  - Nommer les cétones
+  - Énumérer les propriétés physiques des cétones les propriétés chimiques des cétones
+  - Déterminer l’usage des cétones.
+- evaluation_items: - Définir un aldéhyde - Donner la formule générale des cétones - Nommer les composés organiques suivants : a) CH3-CHO b) CH3-CH2-CO-CH3
+- evaluation_situation: Préparer le formol au laboratoire pour la conservation des insectes capturés en vue d’une étude ultérieure en SVT.
+
+### MSPC4.10 — Fonctions chimiques organiques
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: fonctions chimiques organiques 2e-HUM ; cours fonctions chimiques organiques 2e année des Humanités (4e secondaire) RDC ; exercices fonctions chimiques organiques 2e-HUM ; fonctions oxygénées à carbone fonctionnel trivalent
+- savoirs_essentiels: Fonctions oxygénées à carbone fonctionnel trivalent
+- competence: Traiter des situations faisant appel à : Fonctions oxygénées à carbone fonctionnel trivalent.
+- exemple_situation: Le lycée Tuendelee de Lubumbashi vient de réceptionner un lot de produits chimiques. Ces derniers portent des étiquettes des formules chimiques des composés organiques oxygénés à carbone fonctionnel trivalent. Pour les classer au laboratoire, M. Jean Tshimanga enseignant des Sciences Physiques place ses élèves de la 2e année des humanités scientifiques en sous-groupe, leur demande d’identifier la fonction chimique de chacun de ces composés, la valence du carbone fonctionnel, les similitudes et les différences entre ces composés.
+- activites_eleve:
+  - (1) Identification des fonctions
+  - Indiquer la fonction chimique à laquelle appartient chaque composé
+  - Identifier le carbone fonctionnel
+  - Déterminer la valence du carbone fonctionnel
+  - Déceler les similitudes et les différences entre les quatre composés
+  - (2) Les acides carboxyliques
+  - Restituer la définition d’un acide carboxylique
+  - Établir la formule générale des acides carboxyliques
+  - Citer les types d’acides carboxyliques
+  - Nommer les acides carboxyliques
+  - Énumérer les propriétés physiques des acides carboxyliques les propriétés chimiques des acides carboxyliques
+  - Déterminer l’usage des acides carboxyliques
+  - (3) Les esters
+  - Restituer la définition d’un ester
+  - Établir la formule générale des esters
+  - Nommer les esters
+  - Donner les propriétés physiques des esters les propriétés chimiques des esters
+  - Déterminer l’usage des esters
+  - (4) Les chlorures d’acides
+  - Restituer la définition d’un chlorure d’acide
+  - Établir la formule générale des chlorures d’acides
+  - Nommer les chlorures d’acides
+  - Énumérer les propriétés physiques des chlorures d’acides les propriétés chimiques des chlorures d’acides
+  - Déterminer l’usage des chlorures d’acides
+  - (5) Les anhydrides d’acides
+  - Restituer la définition d’un anhydride d’acide
+  - Établir la formule générale des anhydrides d’acides
+  - Citer les types des anhydrides d’acides
+  - Nommer les anhydrides d’acides
+  - Énumérer les propriétés physiques des anhydrides d’acides les propriétés chimiques des anhydrides d’acides
+  - Déterminer l’usage des anhydrides d’acides
+- evaluation_items: • Définir un acide carboxylique et un ester • Donner la formule générale des chlorures d’acides • Nommer les composés organiques suivants : • CH3-COOH • CH3-CH2-COO-CH3
+- evaluation_situation: Préparer du savon respectivement avec de l’huile de palme, l’huile d’arachide, l’huile palmiste et opérer enfin le choix d’une bonne huile à utiliser dans la saponification.
+
+### MSPC4.11 — Fonctions chimiques organiques
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: fonctions chimiques organiques 2e-HUM ; cours fonctions chimiques organiques 2e année des Humanités (4e secondaire) RDC ; exercices fonctions chimiques organiques 2e-HUM ; fonctions azotées
+- savoirs_essentiels: Fonctions azotées
+- competence: Traiter des situations faisant appel à : Fonctions azotées.
+- activites_eleve:
+  - (1) Les amines
+  - Restituer la définition d’une amine
+  - Établir la formule générale des amines
+  - Citer les types d’amines
+  - Nommer les amines
+  - Énumérer les propriétés physiques des amines les propriétés chimiques des amines
+  - Déterminer l’usage des amines
+  - (2) Les amides
+  - Pendant la séquence didactique de SVT en 2e année des humanités scientifiques au collège
+  - Mater Dei de Kinshasa, les élèves ont appris que l’Urée utilisé dans le potager de l’école contient de l’Azote dans sa formule de structure. Curieux, ils abordent leur enseignant de sciences physiques, pour en connaitre d’autres produits organiques contenant de l’azote. L’enseignant leur présente des amines (produits de la fermentation des matières organiques azotées), les nitriles et les amides. Partant des formules de structure de ces composés azotés, l’enseignant demande à ses élèves d’identifier pour chaque fonction, le carbone fonctionnel et sa valence, la structure détaillée ainsi que les propriétés.
+  - H2N- C – NH2
+  - Restituer la définition d’un amide
+  - Établir la formule générale des amides
+  - Nommer les amides
+  - Énumérer les propriétés physiques des amides les propriétés chimiques des amides
+  - Déterminer l’usage des amides
+  - (3) Les nitriles
+  - Restituer la définition d’un nitrile
+  - Établir la formule générale des nitriles
+  - Nommer les nitriles
+  - Énumérer les propriétés physiques des nitriles les propriétés chimiques des nitriles
+  - Déterminer l’usage des nitriles
+- evaluation_items: • Définir une amine • Donner la formule générale des nitriles • Nommer les composés organiques suivants : CH3-CONH2 ; CH3-CH2-CH2NH2 ; CH3-CN
+- evaluation_situation: Expliquer le caractère basique des amines en solution aqueuse à partir du groupement NH2 qu’ils contiennent.
+
+### MSPC4.12 — Réactions chimiques inorganiques
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: réactions chimiques inorganiques 2e-HUM ; cours réactions chimiques inorganiques 2e année des Humanités (4e secondaire) RDC ; exercices réactions chimiques inorganiques 2e-HUM ; réactions ioniques
+- savoirs_essentiels: Réactions ioniques
+- competence: Traiter des situations faisant appel à : Réactions ioniques.
+- exemple_situation: L’enseignante Ngalula des sciences physiques à l’Institut Rwakading à Kinshasa amène ses élèves de la 2e année des humanités scientifiques au laboratoire de chimie pour une manipulation. Pour attirer la curiosité des élèves, elle effectue un mélange d’une solution de chlorure de baryum (BaCl2) et d’acide sulfurique (H2SO4) et obtient un précipité blanc de sulfate de baryum. Par la suite, elle demande à ses élèves d’effectuer d’une part le mélange d’une solution de nitrate d’argent (AgNO3) et d’une solution de chlorure de sodium (NaCl) et d’autre part le mélange d’une solution de carbonate de calcium (CaCO3) et d’une solution d’acide chlorhydrique (HCl). Enfin, les élèves devront observer, interpréter les réactions qui se déroulent et en identifier les produits.
+- activites_eleve:
+  - (1) Manipulation
+  - Observer les solutions avant le mélange
+  - Mélanger les solutions
+  - Observer le déroulement des réactions
+  - Distinguer les produits des réactions.
+  - Interpréter
+  - (2) Réaction ionique
+  - Restituer la définition d’une réaction ionique
+  - Écrire l’équation de dissociation d’un composé une équation ionique
+  - Citer les types de réactions ioniques
+  - Expliquer la réaction de précipitation, la volatilisation et la réaction acide-base
+  - Énoncer la règle de Berthollet
+- evaluation_items: Exemple d’Items • Citer les types de réactions ioniques • Énoncer la règle de Berthollet
+- evaluation_situation: Les élèves de la 2e année des humanités scientifiques doivent expliquer et interpréter les réactions ioniques (acide-base) qu’ils réalisent au laboratoire lors de diverses manipulations ou dans leur milieu de vie. Pour donner les produits de ces réactions, il suffit de dissocier chaque composé (électrolyte) intervenant dans la réaction, de faire la recombinaison des ions pour former des composés selon la loi d’attraction électrostatique en tenant compte de la valence de chaque ion. Exemple : Question : Donner les produits des réactions suivantes : NaOH + HCl Na+ + OH- + H+ + Cl- NaCl + H2O 1. HCl + KOH 2. Ca(OH)2 + H2SO4
+
+### MSPC4.13 — Réactions chimiques inorganiques
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: réactions chimiques inorganiques 2e-HUM ; cours réactions chimiques inorganiques 2e année des Humanités (4e secondaire) RDC ; exercices réactions chimiques inorganiques 2e-HUM ; réactions d’oxydo-réduction
+- savoirs_essentiels: Réactions d’oxydo-réduction
+- competence: Traiter des situations faisant appel à : Réactions d’oxydo-réduction.
+- exemple_situation: Lors d’une expérience au laboratoire de chimie au Complexe scolaire La borne de Kinshasa, l’enseignant Kabasele de la 2e année des humanités scientifiques présente à ses élèves deux béchers, l’un contenant une solution de sulfate de cuivre et l’autre une solution de sulfate de zinc, une lame de zinc décapée et une lame de cuivre. Il leur demande de réaliser, d’interpréter l’expérience et expliquer le phénomène d’oxydation et de réduction.
+- activites_eleve:
+  - Plonger la lame de zinc décapé dans la solution de sulfate de cuivre la lame de cuivre dans la solution de sulfate de zinc
+  - Observer les réactions
+  - Établir les équations d’oxydation, de réduction et redox
+  - Restituer la définition de réaction d’oxydation et de réduction la définition de l’étage d’oxydation et d’une réaction d’oxydoréduction
+  - Énoncer les règles pour assigner les nombres d'oxydation
+  - Calculer le nombre d'oxydation des éléments
+  - Différencier un oxydant d’un réducteur
+  - Équilibrer les équations redox par la méthode des nombres d’oxydation et par la méthode des demi- équations rédox
+- evaluation_items: • Calculer l’étage d’oxydation de : a) Mn dans MnO4- b) I dans IO-3 c) P dans Mg3(PO4)2 • Indiquer l’oxydant et le réducteur dans l’équation suivante: Fe2O3 + 3CO 2Fe + 3CO2
+- evaluation_situation: Utilisation de l’acide sulfurique en bijouterie pour tester la pureté des bijoux en or
+
+### MSPC4.14 — Application des réactions REDOX
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: application des réactions redox 2e-HUM ; cours application des réactions redox 2e année des Humanités (4e secondaire) RDC ; exercices application des réactions redox 2e-HUM ; électrolyse
+- savoirs_essentiels: Électrolyse
+- competence: Traiter des situations faisant appel à : Électrolyse.
+- exemple_situation: Lors d’une manipulation au laboratoire des sciences physiques au collège Boboto, l’enseignant Muadi organise ses élèves de la 2e année des humanités scientifiques en sous-groupes, leur remet le matériel, les réactifs nécessaires et leur demande de réaliser l’électrolyse de chlorure de cuivre en milieu aqueux suivant le schéma ci-contre. Les élèves doivent écrire les équations chimiques au niveau des électrodes, donner le bilan de l’électrolyse et expliquer la démarche scientifique suivie.
+- activites_eleve:
+  - (1) Électrolyse du chlorure de cuivre
+  - Rassembler le matériel et les produits à utiliser
+  - Remplir le vase de Berlin d’une solution diluée de chlorure de cuivre
+  - Plonger deux électrodes en graphite dans la solution
+  - Raccorder les électrodes aux bornes d’un générateur de courant continu
+  - Observer les phénomènes qui se déroulent au niveau de chaque électrode
+  - Noter les observations
+  - (2) Électrolyse
+  - Restituer la définition de l’électrolyse, électrolyte, électrolyseur
+  - Décrire un électrolyseur
+  - Expliquer le principe de l’électrolyse
+  - Écrire les demi-équations redox et le bilan de l’électrolyse
+  - Énoncer les lois de Faraday
+  - Établir la formule des lois de Faraday
+  - Effectuer les calculs de l’intensité du courant ou des masses déposées lors d’une électrolyse
+  - Différencier l’électrolyse ignée de l’électrolyse en solution aqueuse
+- evaluation_items: Exemple d’Items • Définir l’électrolyse • Décrire un électrolyseur • Quels sont les produits de l’électrolyse du chlorure de cuivre
+- evaluation_situation: Préparer de l’eau de javel à partir l’électrolyse de chlorure de sodium en solution aqueuse, comme produit de nettoyage des linges sales dans les ménages.
+
+### MSPC4.15 — Préparation de l’eau de javel
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: préparation de l’eau de javel 2e-HUM ; cours préparation de l’eau de javel 2e année des Humanités (4e secondaire) RDC ; exercices préparation de l’eau de javel 2e-HUM ; produits de nettoyage et de désinfection
+- savoirs_essentiels: Produits de nettoyage et de désinfection
+- competence: Traiter des situations faisant appel à : Produits de nettoyage et de désinfection.
+- exemple_situation: A l’institut de Kindu dans la province du Maniema, les chemises blanches (uniformes) des élèves du cycle terminal de l’EB ont perdu leur éclat. En préparation des épreuves du cycle terminal de l’EB, le préfet de cette école fait recourt à l’enseignant des sciences physiques pour trouver solution au blanchissement de ces uniformes. L’enseignant saisit l’occasion, remet le mode opératoire à ses élèves de la 2e année des humanités scientifiques et leur demande de préparer l’eau de javel pour le nettoyage de ces uniformes.
+- activites_eleve:
+  - Restituer la définition de l’eau de Javel
+  - Rassembler le matériel et les produits à utiliser
+  - Préparer une solution de soude (NaOH) à 20 % dans un ballon
+  - Dissoudre le chlore (Cl2) dans la solution aqueuse de NaOH à 20%
+  - Fermer hermétiquement le ballon contenant l’eau de javel
+  - Étiqueter le ballon contenant le produit
+  - Utiliser le produit obtenu
+- evaluation_items: • Reproduire le protocole de préparation de l’eau de javel. • Énumérer les produits utilisés dans la préparation de l’eau de javel
+- evaluation_situation: Les cuves de toilettes de l’école sont très sales. Pour les blanchir, l’enseignant des sciences physiques remet à ses élèves de 2e année des humanités scientifiques, le protocole de préparation de l’esprit de sel. Ces derniers doivent préparer ce produit et le remettre au nettoyeur des toilettes.
+
+### MSPC4.16 — Préparation de l’eau de dakin
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: préparation de l’eau de dakin 2e-HUM ; cours préparation de l’eau de dakin 2e année des Humanités (4e secondaire) RDC ; exercices préparation de l’eau de dakin 2e-HUM ; produits de nettoyage et de désinfection
+- savoirs_essentiels: Produits de nettoyage et de désinfection
+- competence: Traiter des situations faisant appel à : Produits de nettoyage et de désinfection.
+- exemple_situation: Lors d’un championnat interclasses de football à l’institut de Butembo dans le Nord-Kivu, l’élève Kambale de la 2e année des humanités scientifiques s’est blessé à la jambe gauche. Ses collègues l’amènent au dispensaire de l’école pour le traitement. Au dispensaire, l’infirmier constate que l’eau de dakin qu’il utilisait comme antiseptique est quasiment terminée. Après traitement de l’élève, le lendemain, l’infirmier recourt à l’enseignant de sciences physiques pour refaire le stock. Au laboratoire de chimie, ce dernier remet à ses élèves le mode opératoire, le matériel, les réactifs et leur demande de préparer le produit.
+- activites_eleve:
+  - Restituer la définition de l’eau de Dakin
+  - Énumérer les produits et matériel à utiliser dans la préparation du Dakin
+  - Verser l’eau distillée dans un ballon jaugé
+  - Ajouter le bicarbonate et le Javel du commerce à l’eau distillée
+  - Agiter le ballon pour homogénéiser la solution
+  - Colorer très légèrement avec le permanganate de potassium
+  - Compléter l’eau distillée jusqu’au trait de jauge
+  - Fermer hermétiquement le ballon contenant le produit obtenu
+  - Étiqueter le ballon contenant le produit
+  - Utiliser le produit obtenu
+- evaluation_items: • Énumérer les réactifs et matériel utilisés dans la préparation du Dakin. • Reproduire le protocole de préparation du Dakin.
+- evaluation_situation: A l’institut MOBOMA, beaucoup d’élèves se blessent pendant la récréation suite à des jeux violents. Comme l’école ne dispose pas de dispensaire, l’ enseignant des sciences physiques demande à ses élèves de 2e année des humanités scientifiques de préparer le mercurochrome qui servira à la désinfection des plaies; il leur remet un protocole de travail à cet effet.
+
+### MSPC4.17 — Préparation du savon
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: préparation du savon 2e-HUM ; cours préparation du savon 2e année des Humanités (4e secondaire) RDC ; exercices préparation du savon 2e-HUM ; produits de nettoyage et de désinfection
+- savoirs_essentiels: Produits de nettoyage et de désinfection
+- competence: Traiter des situations faisant appel à : Produits de nettoyage et de désinfection.
+- activites_eleve:
+  - (1) Blanchissement de l’huile de palme
+  - Restituer la définition du savon
+  - Rassembler le matériel et les produits nécessaires à la fabrication du savon
+  - Blanchir l’huile de palme
+  - Laisser reposer l’huile chauffée
+  - La buanderie de l’internat de l’institut Chololo de Kisangani dans la province de la Tshopo connait une rupture de stock en savon de lessive. Le directeur de l’internat consulte monsieur Sébastien Mbayo, enseignant des sciences physiques dudit institut pour une solution à ce problème. Le lendemain, au cours de la séquence des sciences physiques, monsieur Mbayo, place ses élèves de la 2e année des humanités scientifiques en sous-groupes au laboratoire de chimie, et leur demande de préparer du savon dur tout en leur remettant le mode opératoire.
+  - La buanderie de l’internat de l’institut Chololo de Kisangani dans la province de la Tshopo connait une rupture de stock en savon de lessive. Le directeur de l’internat consulte monsieur Sébastien Mbayo, enseignant des sciences physiques dudit institut pour une solution à ce problème. Le lendemain, au cours de la séquence des sciences physiques, monsieur Mbayo, place ses élèves de la 2e année des humanités scientifiques en sous-groupes au laboratoire de chimie, et leur demande de préparer chacun du savon dur tout en leur remettant le mode opératoire.
+  - (2) Préparation de la solution de soude et saponification
+  - Verser l’eau dans un seau en plastique
+  - Ajouter lentement la soude à l’eau
+  - Agiter pour dissoudre complètement la soude
+  - Reposer la solution pendant quelque temps
+  - Verser progressivement la solution de soude dans l’huile de palme
+  - Agiter régulièrement dans un même sens jusqu’à la formation de la pâte savonneuse
+  - Ajouter une solution de sel de cuisine à la pâte savonneuse
+  - Couler la pâte obtenue dans des moules
+  - Sécher la pâte à l’air libre
+  - Couper le savon
+  - Utiliser
+- evaluation_items: • Citer les produits chimiques et matériels utilisés dans la préparation du savon. • Restituer le mode opératoire de préparation de solution de soude.
+- evaluation_situation: Dans le but de trouver solution à la rareté du savon dur (savon sodique) dans leur contrée, les élèves de 2e année des humanités scientifiques au lycée Bima, devront préparer du savon mou (savon potassique) en suivant le protocole leur remit par leur enseignant des sciences physiques. 2. SCIENCES PHYSIQUES / PHYSIQUE
+
+### MSP4.1 — Modes de transmission de la chaleur
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: modes de transmission de la chaleur 2e-HUM ; cours modes de transmission de la chaleur 2e année des Humanités (4e secondaire) RDC ; exercices modes de transmission de la chaleur 2e-HUM ; conduction-convection – rayonnement de la chaleur
+- savoirs_essentiels: Conduction-convection – rayonnement de la chaleur
+- competence: Traiter des situations faisant appel à : conduction –convection –rayonnement de la chaleur.
+- exemple_situation: Les élèves Mutombo et Mbombo de la 2ème année des humanités scientifiques du collège Saint Mukasa doivent traverser la voie ferrée, dans la commune de Matete, à Kinshasa. Ils en profitent pour apprécier la température du rail en le touchant. Le rail est très froid. A leur retour de l‘école, ils remarquent avec surprise que la main brûle littéralement en touchant le même rail. Ils en parlent à leur prof Mihalo. Pour aider ses élèves à bien comprendre ce phénomène, le professeur leur présente la série de manipulations ci-dessous à réaliser : ➢ Manipulation 1 : mettre au feu une barre de fer et tenir en main l’autre bout de 5 à 10 minutes ; ➢ Manipulation 2 : mettre au feu une casserole à manches en bois contenant de l’eau dans laquelle on a ajouté un peu de sciure de bois ➢ Manipulation 3 : se mettre autour du feu à une distance convenable pour se réchauffer. L’enseignant demande aux élèves de noter et interpréter les phénomènes observés.
+- activites_eleve:
+  - 1 : Transfert thermique par conduction
+  - Saisir le bout de la barre de fer non en contact avec le feu
+  - Constater la transmission de la chaleur à travers la barre de fer au cours du temps
+  - Tenir à mains nues pendant l’ébullition de l’eau :
+  - • les bords de la casserole
+  - • les manches de la casserole
+  - Constater la transmission de la chaleur à travers les manches et les bords de la casserole
+  - Restituer la définition de la conduction
+  - Activité 2 : Transfert thermique par convection et par rayonnement
+  - Verser de l’eau dans la casserole
+  - Ajouter un peu de sciure de bois dans l’eau contenue dans la casserole
+  - Placer la casserole et son contenu sur le foyer
+  - Observer le mouvement de la sciure de bois jusqu’à l’ébullition de l’eau
+  - S’approcher du foyer à une distance convenable de manière à sentir la chaleur
+  - Restituer la définition du rayonnement et celle de la convection
+- evaluation_items: 1. Définir : a) la conduction thermique b) la convection thermique c) le rayonnement thermique 2. Différencier le rayonnement thermique de la conduction et de la convection thermiques
+- evaluation_situation: Rechercher dans votre environnement les applications pratiques de mode de transfert de la chaleur.
+
+### MSP4.2 — Isolation thermique
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: isolation thermique 2e-HUM ; cours isolation thermique 2e année des Humanités (4e secondaire) RDC ; exercices isolation thermique 2e-HUM ; le thermos
+- savoirs_essentiels: Le thermos
+- competence: Traiter des situations faisant appel à : le thermos.
+- exemple_situation: L’enseignant de 2ème des humanités scientifiques présente à ses élèves un thermos. Il leur demande : - d’énoncer le principe de fonctionnement du thermos, - d’identifier et de schématiser ses différentes parties.
+- activites_eleve:
+  - Disposer de la bouteille isotherme appelée thermos
+  - Démonter la bouteille
+  - Indiquer ses différentes parties
+  - Monter la bouteille
+  - Expliquer son principe de fonctionnement
+- evaluation_items: a. Citer les facteurs qui favorisent la dissipation de la chaleur dans une bouteille thermique. b. Schématiser le thermos et indiquer ses différentes parties
+- evaluation_situation: Conserver un liquide chaud ou froid dans un thermos pendant une durée donnée pour déterminer la variation de la température.
+
+### MSP4.3 — Quelques échelles thermométriques
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: quelques échelles thermométriques 2e-HUM ; cours quelques échelles thermométriques 2e année des Humanités (4e secondaire) RDC ; exercices quelques échelles thermométriques 2e-HUM ; échelles celsius – kelvin (absolue) – fahrenheit.
+- savoirs_essentiels: Échelles Celsius – Kelvin (Absolue) – Fahrenheit.
+- competence: Traiter des situations faisant appel à : Échelles Celsius – Kelvin (Absolue) - Fahrenheit.
+- exemple_situation: En visite guidée dans un hôpital, les élèves de 2e année des humanités scientifiques découvrent un thermomètre médical à double échelle dont les repères fixes portent les mentions 36°C / 96,8° F et 42°C/107,6°F .Simultanément, l’infirmier communique à un malade que sa température est de 37 degrés sans toutefois préciser s’il s’agit de °C ou °F. L’enseignant demande à ses élèves de préciser à l’aide du même thermomètre s’il s’agit de 37°C ou de 37°F. De retour en classe, il leur demande de compléter le tableau suivant et de faire la correspondance entre différentes échelles qui y figurent. ECHELLES REPERES FIXES GRADUATION GLACE VAPEUR D’EAU CELSIUS 0°C 100°C 100 KELVIN 273 K 373 K 100 FAHRENHEIT 32°F 212°F 180 REAUMUR 0°R 80°R 80
+- activites_eleve:
+  - Restituer • la définition de la thermométrie
+  - • la définition de la température d’un corps
+  - Préciser à l’aide du thermomètre à double échelle, la température du malade sur l’échelle :
+  - • Celsius
+  - • Fahrenheit
+  - Déterminer la division de chaque échelle du thermomètre médical à double échelle
+  - Comparer les deux divisions
+  - Compléter le tableau
+  - Établir
+  - • la correspondance entre différentes échelles thermométriques du tableau
+  - • la relation générale de correspondance entre les quatres échelles thermométriques du tableau
+- evaluation_items: 1. Citer les deux corps de référence qui servent à établir une échelle thermométrique. 2. Donner le point commun pour les échelles Celsius et Kelvin. 3. Indiquer le type d’échelle utilisée dans les pays : a) Francophones b) Anglophones
+- evaluation_situation: Quatre élèves malades de la 2e année des humanités scientifiques : Mpunga Jonathan, Tshiela Déborah, Muamba Maranatha et Musuamba Délic sont reçus au dispensaire par deux infirmières disposant des thermomètres d’échelles différentes, l‘un à échelle Celsius et l’autre à échelle Fahrenheit. Voici un tableau indiquant les températures corporelles prélevées de ces quatre patients: PATIENT VALEUR THERMOMÉTRIQUE PRÉLERVÉE Jonathan 36 °C Déborah 102,2 °F Maranatha 98,6 °F Délic 38°C QUESTION Le classement croissant correct des patients selon leurs températures est : 1. Jonathan - Maranatha - Délic - Déborah 2. Maranatha -Jonathan - Délic - Déborah 3. Délic - Déborah- Jonathan - Maranatha 4. Déborah – Maranatha- Délic – Jonathan.
+
+### MSP4.4 — Quelques thermomètres usuels
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: quelques thermomètres usuels 2e-HUM ; cours quelques thermomètres usuels 2e année des Humanités (4e secondaire) RDC ; exercices quelques thermomètres usuels 2e-HUM ; thermomètres à mercure.
+- savoirs_essentiels: Thermomètres à mercure.
+- competence: Traiter des situations faisant appel à : Thermomètres à mercure.
+- exemple_situation: En prévision de la leçon sur le thermomètre, les élèves de la 2ème année des humanités scientifiques apportent différents thermomètres à mercure en classe pour des activités d’observation et de manipulation. L’enseignant soumet ces élèves à une série d’activités qui vont de l’identification de l’instrument, du prélèvement de la température à la différenciation de types de thermomètres.
+- activites_eleve:
+  - 1. Thermomètre à mercure
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Observer les différents thermomètres apportés en classe
+  - Identifier les différentes parties d’un thermomètre à mercure les liquides contenus dans le thermomètre
+  - Disponibiliser • les récipients simples : pots en verre ou en plastique
+  - • les moyens de chauffage
+  - • les glaçons
+  - Chauffer l’eau
+  - Immerger le réservoir du thermomètre ou la partie sensible dans l’eau chaude
+  - Prélever la température de (l’eau qui bout) indiquée par les graduations
+  - Refaire l’expérience avec l’eau glacée ou la glace qui fond
+  - Lire la température indiquée par les graduations
+  - 2. Thermomètre médical
+  - Observer le thermomètre médical
+  - Identifier le liquide à l’intérieur du réservoir
+  - Décrire le fonctionnement du thermomètre médical
+  - Énumérer les différentes places où l’on peut poser le thermomètre
+  - Déterminer la plage d’utilisation du thermomètre médical
+  - Prélever la température des corps de quelques élèves
+  - Schématiser un thermomètre médical
+- evaluation_items: 1.Schématiser un thermomètre médical et indiquer ses différentes parties. 2.Expliquer pourquoi on doit secouer le thermomètre médical à mercure après chaque usage. 3.Justifier la présence de l’étranglement qui se trouve au-dessus du réservoir du thermomètre médical à mercure.
+- evaluation_situation: L’enseignant MUYEMBE demande à ses élèves de faire une recherche documentaire (bibliothèque ou l’Internet) pour identifier les types de thermomètres médicaux tout en indiquant leurs applications sur le corps humain et d’autres thermomètres utilisés dans certains domaines en indiquant leur plage d’utilisation.
+
+### MSP4.5 — Dilatation thermique des solides
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: dilatation thermique des solides 2e-HUM ; cours dilatation thermique des solides 2e année des Humanités (4e secondaire) RDC ; exercices dilatation thermique des solides 2e-HUM ; dilatation linéaire, superficielle et cubique des solides
+- savoirs_essentiels: Dilatation linéaire, superficielle et cubique des solides
+- competence: Traiter des situations faisant appel à : Dilatation linéaire, superficielle et cubique des solides.
+- exemple_situation: Sur la route menant à l‘école, les élèves Mesu et Tshinguta de la 2e année des humanités scientifiques du collège ABC traversent la voie ferrée, dans la commune de Matete, à Kinshasa. Ils en profitent pour faire passer une courte tige métallique dans l’espace séparant deux barres voisines du rail. A leur retour de l‘école, il fait très chaud,les deux élèves remarquent avec surprise que la tige n’entre plus dans le même espace du rail. Ils en parlent à leur enseignant KALAMBAYI. Pour aider ses élèves à bien comprendre ce phénomène, le professeur leur présente le matériel ci-dessous : • un braisier allumé • un fil en cuivre de 30 cm de longueur et de 2 mm de diamètre tendu horizontalement à ses extrémités sur deux tiges en bois piquées au sol ; • un petit cadre métallique rectangulaire contenant dans sa rainure et une petite plaque métallique de faible épaisseur, facilement détachable ; • un anneau métallique à travers lequel passe facilement une boule métallique suspendue à un fil métallique. Il leur demande ensuite de chauffer le matériel et interpréter le phénomène observé.
+- activites_eleve:
+  - 1. Dilatation linéaire
+  - Restituer la définition de la dilatation
+  - Repérer la température du fil en cuivre non chauffé
+  - Mesurer la longueur (Lo) du fil non chauffé
+  - Chauffer le fil métallique
+  - Repérer la température du fil chauffé
+  - Mesurer la longueur L du fil chauffé
+  - Observer la forme du fil
+  - Déterminer l’allongement ∆L du fil de cuivre
+  - Restituer la définition de la dilatation linéaire
+  - Établir les paramètres dont dépend la dilatation linéaire d’un corps la formule de dilatation liée à ces paramètres
+  - 2. Dilatation surfacique
+  - Mesurer les dimensions (longueur Lo et largeur lo) de la plaque métallique non chauffée
+  - Calculer la surface So de la plaque métallique non chauffée
+  - Chauffer la plaque
+  - Mesurer les dimensions (L et l) de la plaque métallique chauffée
+  - Restituer la définition de la dilatation surfacique
+  - Calculer la surface S de la plaque métallique chauffée l’accroissement de la surface ∆𝑆 de la plaque
+  - 3. Dilatation volumique
+  - Mesurer le rayon intérieur de l’anneau non chauffé le rayon Ro de la boule non chauffée
+  - Calculer le volume Vo de la boule non chauffée
+  - Introduire la boule non chauffée dans l’anneau
+  - Chauffer fortement la boule
+  - Mesurer le rayon R de la boule chauffée
+  - Calculer le volume V de la boule chauffée
+  - Introduire la boule chauffée à travers l’anneau
+  - Observer le phénomène
+  - Expliquer pourquoi la boule chauffée ne passe pas à travers l’anneau
+  - Restituer la définition de la dilatation volumique
+  - Déterminer l’accroissement du volume
+- evaluation_items: 1. Définir les concepts : a) dilatation d’un corps b) contraction d’un corps 2. Établir la différence entre dilatation et contraction d’un corps 3. Donner la signification physique de Lo , L , 𝜆 , 𝜃 et 𝜃𝑜 contenus dans la formule : ∆L = L – Lo = 𝜆.Lo. ∆𝜃 ; avec ∆𝜃 = 𝜃 - 𝜃𝑜 4. Expliquer pourquoi les tôles d’une toiture craquent lorsqu’il fait très chaud.
+- evaluation_situation: Pour concrétiser le phénomène de dilatation des solides, le professeur de la 2ème année des humanités scientifiques du Collège DIBUA DIA BUAKANE de MBUJI-MAYI, demande à ses élèves de fabriquer le dilatomètre en exploitant le croquis ci-dessous et de faire une étude approfondie de ce phénomène, en variant progressivement la longueur, la nature de la tige à chauffer ainsi que la température de chauffage. Il leur présente le tableau ci-dessous de coefficients de dilatation linéaire de quelques corps solides : CORPS Coefficient de dilatation (  ) Invar (Alliage de fer à 36 % de nickel) 1,00.10-6 Fer 1,22.10-5 Cuivre 1,70.10-5 Laiton 1,85.10-5 Aluminium 2,33.10-5 Zinc 2,90.10-5 Plomb 2,95.10-5 Pyrex 3,00.10-6 Quartz 5,50.10-7 Verre 7,00.10-6 Les élèves devront pour cela : - coller un cadran (au pointeur et sur la tige horizontale en rotation) avec ses chiffres croissant dans le sens (de l’horloge) de la flèche indiquée - placer une tige (courte, longue, en fer, en cuivre) à travers la/les flamme(s) d’une ou plusieurs bougies allumées - prélever le nombre 1 de divisions du cadran atteint par le pointeur (dans sa rotation), au cours de la première étape de l’expérience - placer une autre tige (courte ou longue, en fer ou en cuivre) à travers la/les flamme(s) d’une ou plusieurs bougies allumées - prélever le nombre 2 de divisions du cadran atteint par le pointeur (dans sa rotation), au cours de la deuxième (finale) étape de l’expérience - comparer 1 et 2 - déterminer L en fonction de L0 (longueur initiale, de  (coefficient caractéristique de la nature du solide chauffé) et de la température de chauffage QUESTION Cette expérience nous permet de vérifier que : A. l’allongement de la tige courte est supérieur à celui de la tige longue. B. l’allongement de la tige en cuivre est supérieur à celui de la tige en fer. C. l’allongement de la tige chauffée par une seule bougie est supérieur à celui de la tige chauffée par plusieurs bougies. D. l’allongement est nul dans tous les cas.
+
+### MSP4.6 — Loi de variation du volume d’un liquide
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: loi de variation du volume d’un liquide 2e-HUM ; cours loi de variation du volume d’un liquide 2e année des Humanités (4e secondaire) RDC ; exercices loi de variation du volume d’un liquide 2e-HUM ; dilatation des liquides
+- savoirs_essentiels: Dilatation des liquides
+- competence: Traiter des situations faisant appel à : Dilatation des liquides.
+- exemple_situation: Bassin d’eau Chaude Pour mettre en garde contre le danger d’explosion, souvent mortel, occasionné par l'expansion du volume d’un liquide par suite de son réchauffement, le professeur de la 2ème année des humanités scientifiques de l’Institut Tungunukayi de Mwene-Ditu dans la province de Lomami demande à ses élèves d’étudier le phénomène de dilatation des liquides à partir de deux récipients transparents et gradués contenant de l’huile.
+- activites_eleve:
+  - Verser l‘huile à la même hauteur dans deux récipients transparents, gradués et ouverts
+  - Prélever le niveau d’huile (le même) dans les deux récipients le niveau atteint par l’huile dans le récipient plongé dans l’eau chaude après environ 5 minutes
+  - Comparer la variation observée du volume
+  - Reprendre l’expérience avec 2 récipients plus gros, avec l’huile ou un autre liquide au même niveau que dans la première expérience
+  - Déterminer les 3 facteurs dont dépend la variation de volume
+  - Établir l’expression mathématique du volume à n’importe quelle température, en partant de l‘opération précédente.
+- evaluation_items: . Exemples d’items Partir de la dilatation de l’huile d’un récipient pour exprimer graphiquement la variation de volume en fonction : a) du volume initial du liquide b) de la nature du liquide c) de la température du liquide .
+- evaluation_situation: L’enseignant de la 2e année des humanités scientifiques demande à ses élèves de trouver expérimentalement l’expression mathématique du volume d’un liquide en dilatation, en fonction de la température. Il leur propose l’ordre suivant d’actions à mener : ORDRE D’ACTIONS Actions (de l’élève) Contenus (sur lesquels portent les actions) A Verser de l‘huile à la même hauteur dans les deux récipients B Prélever le niveau atteint par l’huile dans le récipient plongé dans l’eau chaude C Graduer les deux récipients D Prélever le niveau initial de l’huile dans les deux récipients E Placer le deuxième récipient dans l’eau chaude F Déterminer les 3 facteurs dont dépend la variation de volume en partant du résultat de l‘expérience. G Établir l’expression mathématique du volume à n’importe quelle température, en partant du résultat de l‘expérience. QUESTION : Encercle le chiffre qui correspond à l’ordre strict des actions pouvant mener au résultat efficace : 1. ACBDEFG 2. DEFABCGHIJ 3.EDACFGHI 4. CADEBFG
+
+### MSP4.7 — Loi de Boyle-Mariotte
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: loi de boyle-mariotte 2e-HUM ; cours loi de boyle-mariotte 2e année des Humanités (4e secondaire) RDC ; exercices loi de boyle-mariotte 2e-HUM ; dilatation des gaz à température constante
+- savoirs_essentiels: Dilatation des gaz à température constante
+- competence: Traiter des situations faisant appel à : Dilatation des gaz à température constante.
+- exemple_situation: En vue de mettre en évidence la dilatation d’un gaz sous une température constante, l’enseignant de la 2e année des humanités scientifiques du Lycée Lotsing’esengo de Basankusu demande à ses élèves de chercher une pompe à vélo et d’étudier la relation entre le volume à l’intérieur de la pompe et la pression qu’il subit, sans que la température ne varie
+- activites_eleve:
+  - Disposer d’une pompe à vélo
+  - Aspirer l’air en tirant le piston
+  - Boucher l’orifice de la pompe avec un doigt
+  - Pousser le piston vers le fond de la pompe
+  - Décrire les variations du volume et de la pression qu’on ressent
+  - Exprimer mathématiquement le résultat obtenu
+- evaluation_items: Partir de la dilatation d’un gaz à température constante et exprimer graphiquement le volume en fonction de la pression exercée sur le gaz
+- evaluation_situation: Rechercher la relation entre le volume et la pression exercée sur un gaz en se servant d’une seringue ou d’une poire.
+
+### MSP4.8 — Loi de Gay-Lussac
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: loi de gay-lussac 2e-HUM ; cours loi de gay-lussac 2e année des Humanités (4e secondaire) RDC ; exercices loi de gay-lussac 2e-HUM ; dilatation des gaz à pression constante
+- savoirs_essentiels: Dilatation des gaz à pression constante
+- competence: Traiter des situations faisant appel à : Dilatation des gaz sous une pression constante.
+- exemple_situation: En vue de mettre en évidence la dilatation d’un gaz sous une pression constante, Jean-Léon Elenga, professeur de la 2e HSC de l’Institut Bongunda demande à ses élèves d’exposer un ballon au soleil, de prouver sa dilatation et de ressortir la relation entre le volume à l’intérieur du ballon et la température.
+- activites_eleve:
+  - Action »s (de l’élève) Contenus (sur lesquels portent les actions)
+  - Disposer d’un ballon
+  - Remplir un ballon de l’air
+  - Passer le ballon à travers un anneau de fil de fer ajustable
+  - Exposer le ballon au soleil
+  - Passer de nouveau le ballon à travers le même anneau
+  - Décrire le phénomène observé
+  - Exprimer mathématiquement le résultat obtenu
+- evaluation_items: Partir de la dilatation des gaz à pression constante pour exprimer graphiquement le volume en fonction de la température.
+- evaluation_situation: Rechercher la relation entre le volume et la température en observant le mouvement d’un couvercle de la marmite contenant un liquide en ébullition.
+
+### MSP4.9 — Loi de charles
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: loi de charles 2e-HUM ; cours loi de charles 2e année des Humanités (4e secondaire) RDC ; exercices loi de charles 2e-HUM ; dilatation des gaz à volume constant.
+- savoirs_essentiels: Dilatation des gaz à volume constant.
+- competence: Traiter des situations faisant appel à : Dilatation des gaz à volume constant.
+- exemple_situation: Pour mettre en évidence l’augmentation de la pression sous l‘effet de la température, l’enseignant de la 2ème année des humanités scientifiques du groupe Scolaire du Mont Amba demande à ses élèves d’exposer un récipient en aluminium rempli d’air au soleil, de ressortir l’effet de la température sur la pression et d’en déduire la relation entre le volume et la température.
+- activites_eleve:
+  - Disponibiliser un récipient en aluminium et une pompe à vélo
+  - Remplir le récipient d’air
+  - Exposer le récipient au soleil
+  - Ressortir l’effet de la température sur la pression
+  - Établir la relation mathématique entre la pression et la température
+- evaluation_items: - Tracer le graphique de la dilatation des gaz à volume constant, - Établir la relation mathématique entre la pression et la température.
+- evaluation_situation: Un ajusteur expose au soleil une bombonne métallique de 10 litres remplie du gaz méthane. Le volume restant constant, les variations de la pression et de la température sont indiquées dans le tableau cidessous : Pression en bar 1,00 1,20 1,40 1,60 1,80 2,00 Température en °C 25 26 27 28 29 30 Tracer le graphique : a) de la pression en fonction du volume b) de la température en fonction du volume c) de la pression en fonction de la température
+
+### MSP4.10 — Sources de chaleur et relations calorimetriques
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: sources de chaleur et relations calorimetriques 2e-HUM ; cours sources de chaleur et relations calorimetriques 2e année des Humanités (4e secondaire) RDC ; exercices sources de chaleur et relations calorimetriques 2e-HUM ; sources de chaleur, chaleur massique, capacité calorifique et quantité
+- savoirs_essentiels: Sources de chaleur, chaleur massique, capacité calorifique et quantité de chaleur
+- competence: Traiter des situations faisant appel à : Sources de chaleur, chaleur massique, capacité et quantité de chaleur.
+- exemple_situation: L’enseignant de sciences physiques affirme ce qui suit à l’intention de ses élèves de 2e année des humanités scientifiques : « L’homme a besoin de la chaleur pour cuire les aliments, les sécher pour les conserver et aussi fondre des matériaux. ».Il leur demande de : • donner les différentes sources de chaleur et le sens des concepts « chaleur massique notée c et capacité calorifique notée 𝜇 » • décrire la relation fondamentale de la calorimétrie
+- activites_eleve:
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Énumérer les différentes sources de chaleur
+  - Restituer les définitions de:
+  - - la calorimétrie,
+  - - la capacité calorifique ou thermique,
+  - - la chaleur massique ou spécifique.
+  - Écrire les symboles et les unités de mesure :
+  - - de la quantité de chaleur,
+  - - de la capacité calorifique,
+  - - et de la chaleur massique.
+  - Établir la relation fondamentale de la calorimétrie la correspondance entre la kilocalorie (kcal) et la calorie (cal) ;
+  - la thermie (th) et la kcal ; la frigorie (fg) et la kcal
+- evaluation_items: 1. Définir la calorimétrie 2 .Donner les différentes unités de mesure de la quantité de chaleur 3. Différencier la chaleur spécifique de la capacité calorifique 4. Donner l’unité de la quantité de chaleur utilisée dans les industries frigorifiques
+- evaluation_situation: Le pouvoir calorifique ou chaleur de combustion (noté H, en anglais Heating Value) d'une matière combustible est l'énergie dégagée sous forme de chaleur par la réaction de combustion de dioxygène (autrement dit la quantité de chaleur). Le pouvoir calorifique peut être déterminé à l’aide d’une bombe calorimétrique (appareillage permettant de mesurer le dégagement de chaleur au cours d’une réaction effectuée à volume constant). Bombe calorimétrique Les aliments sont considérés comme les combustibles du corps humain, et on a pour les trois groupes d’aliments : • lipide : environ 9 kcal/g • glucide : environ 4 kcal/g • protéine : environ 4 kcal/g Question 1 : Écrire le groupe des lettres correspondantes aux propositions correctes : a) La bombe calorimétrique se trouve au sein d’un calorimètre b) La bombe calorimétrique est constituée de la substance à étudier, du dioxyde et du dispositif à feu c) On peut déterminer le pouvoir calorifique d’un combustible au moyen de la bombe calorimétrique d) Les glucides et les protéines n’ont pas le même pouvoir calorifique Question 2 : Sachant que 1 kcal = 4 180 J, convertis en J/g le pouvoir calorifique S de trois groupes alimentaires de base pour le corps humain. .
+
+### MSP4.11 — Principes de la calorimetrie
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: principes de la calorimetrie 2e-HUM ; cours principes de la calorimetrie 2e année des Humanités (4e secondaire) RDC ; exercices principes de la calorimetrie 2e-HUM ; principe des échanges – principe des transformations inverses
+- savoirs_essentiels: Principe des échanges – Principe des transformations inverses
+- competence: Traiter des situations faisant appel à : Principe des échanges – Principe des transformations inverses.
+- exemple_situation: S’étant brûlé au doigt avec le fer à repasser, l’élève KABEYA de la 2e année des humanités scientifiques de l’institut Espoir des Sourds de KISANGANI, saisit le doigt brûlé avec les trois doigts de l’autre main et constate que la quantité de chaleur perdue (cédée) par le doigt brûlé s’est transmise aux autres doigts, qui l’ont effectivement absorbée (gagnée). Il demande l‘explication de ce phénomène à son enseignant des sciences physiques. Celui-ci lui explique qu’il s’agit de l’un des principes généraux sur lesquels repose la calorimétrie. Il ajoute que lorsqu’un corps reçoit une quantité de chaleur lors d’une certaine transformation, il cède la même quantité de chaleur au cours de la transformation inverse. Pour vérifier alors ces principes, l’enseignant demande à ses élèves de prendre 150 ml d’eau (1ml d’eau a une masse de 1 g), les porter de 30° C à 50° C, de calculer la quantité de chaleur absorbée (en calories) ainsi que celle restituée en passant de 50° C à 30° C, puis de comparer les deux quantités de chaleur.
+- activites_eleve:
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Prendre 150 ml d’eau
+  - Porter les 150 ml d’eau de 30° C à 50° C
+  - Calculer en calories la quantité de chaleur absorbée
+  - Ramener les 150 ml d’eau de 50° C à 30° C
+  - Calculer en calories la quantité de chaleur restituée
+  - Comparer les deux quantités de chaleur obtenues
+  - Énoncer les deux principes généraux de la calorimétrie
+- evaluation_items: Exemple d’item Énoncer les deux principes généraux de la calorimétrie
+- evaluation_situation: Un mineur descend dans un tunnel vertical, muni d’un bidon contenant 5 litres d’eau à 25° C et atteint une couche de graviers qui se trouve à une profondeur de 25 mètres. Le degré géothermique est de 1° C pour 33 mètres .La chaleur massique de l’eau est de 1 et on sait que 1 l = 1 kg. Question : Entoure la lettre qui correspond à la bonne réponse La quantité de chaleur que les 5 l d’eau reçoivent de la terre vaut : A. 120,5 kcal B. 129,5 kcal C. - 120,5 kcal D. - 129,5 kcal
+
+### MSP4.12 — Le Calorimètre
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: le calorimètre 2e-HUM ; cours le calorimètre 2e année des Humanités (4e secondaire) RDC ; exercices le calorimètre 2e-HUM ; calorimètre à eau – équation calorimétrique
+- savoirs_essentiels: Calorimètre à eau – Équation calorimétrique
+- competence: Traiter des situations faisant appel à : Calorimètre à eau – Équation calorimétrique.
+- exemple_situation: Lors d’une leçon des sciences physiques en 2e année des humanités scientifiques, l’enseignant met à la disposition de ses élèves un calorimètre à eau, une substance solide de masse M grammes, une masse m grammes d’eau et un protocole ayant pour mode opératoire : - Chauffer à la température 𝜃1 la masse M de la substance ; - Repérer la température 𝜃2 du calorimètre de valeur en eau 𝜇 (capacité calorifique) et son contenu m grammes d’eau ; - Verser M grammes de substance, agiter le mélange et repérer la température d’équilibre 𝜃e. Il leur demande de (d’) : • décrire le calorimètre • appliquer le principe des échanges et de déterminer l’équation calorimétrique.
+- activites_eleve:
+  - Disponibiliser une masse M, un récipient à double parois,un calorimètre et une quantité m grammes d’eau
+  - Démonter le calorimètre
+  - Décrire le calorimètre
+  - Chauffer à la température 1 la masse M de la substance
+  - Repérer la température 2 du calorimètre et son contenu
+  - Verser M grammes de substance dans le récipient
+  - Agiter le mélange
+  - Repérer la température d’équilibre e
+  - Déterminer la quantité de chaleur cédée par la substance de 𝜃1 à 𝜃e la quantité de chaleur absorbée par le calorimètre et son contenu passant de 𝜃2 à 𝜃e
+  - Appliquer le principe des échanges : Qc = Qa
+  - Établir l’équation calorimétrique
+- evaluation_items: 1. Citer les parties essentielles et accessoires d’un calorimètre. 2. Établir l’équation calorimétrique. 3. Schématiser le calorimètre.
+- evaluation_situation: Utiliser les ressources locales pour fabriquer un calorimètre et déterminer sa valeur en eau.
+
+### MSP4.13 — Changement d’états
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: changement d’états 2e-HUM ; cours changement d’états 2e année des Humanités (4e secondaire) RDC ; exercices changement d’états 2e-HUM ; changement d’états, lois et chaleur latente.
+- savoirs_essentiels: Changement d’états, lois et chaleur latente.
+- competence: Traiter des situations faisant appel à : Changement d’états, lois et chaleur latente.
+- exemple_situation: Dans une série de manipulations, les élèves de la 2e année des humanités scientifiques se trouvent confrontés à une situation qu’ils cherchent à comprendre : Un thermomètre planté à l’intérieur de la glace affiche une température inférieure à 0 °C, une fois la glace chauffée, la température augmente et atteint 0 °C, et à cet instant, la température ne bouge pas aussi pendant que la glace continue à fondre. L’enseignant demande aux élèves de chercher à • mettre en évidence le changement d’état physique de la matière ainsi que les principes de transition solide-liquide, • déterminer les différents facteurs de ce changement d’états
+- activites_eleve:
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Disponibiliser le matériel (glace, thermomètre, réchaud électrique et récipient, réfrigérateur)
+  - Planter le thermomètre dans la glace
+  - Lire la température affichée
+  - Chauffer la glace
+  - Prélever la température du mélange eau-glace
+  - Observer le changement d’état physique de la glace en eau
+  - Refroidir le liquide obtenu
+  - Lire la température affichée
+  - Déterminer les facteurs intervenus dans ces phénomènes
+  - Formuler les lois du changement d’états
+- evaluation_items: a) Définir : • la fusion • la solidification • la sublimation • la vaporisation • la liquéfaction • la chaleur latente b) Énoncer les lois du changement d’états
+- evaluation_situation: Par un exemple pratique, montrer que la chaleur latente d’un changement d’état est l’opposé de la chaleur latente du changement d’état inverse tel que L (fusion) = - L (solidification).
+
+### MSP4.14 — Sources de lumière et corps éclairés
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: sources de lumière et corps éclairés 2e-HUM ; cours sources de lumière et corps éclairés 2e année des Humanités (4e secondaire) RDC ; exercices sources de lumière et corps éclairés 2e-HUM ; sources primaires (directes) et secondaires (indirectes) de lumière
+- savoirs_essentiels: Sources primaires (directes) et Secondaires (indirectes) de lumière
+- competence: Traiter des situations faisant appel à : Sources primaires (directes) et Secondaires (indirectes) de lumière.
+- exemple_situation: Pour voir un objet, il faut recevoir dans ses yeux de la lumière provenant de cet objet. Tout objet qui émet la lumière est une source primaire ou directe mais celui qui diffuse une partie de la lumière qu’il reçoit d’un objet est une source secondaire ou indirecte. L’enseignant des sciences physiques demande à ses élèves de dresser un tableau et de classer les objets suivants : la lune, le soleil, la terre, la flamme de l’allumette, la lampe à incandescence, les étoiles, le projecteur, les vitres claires, un drap blanc, le miroir de toilette, le tableau noir; en sources primaires ou secondaires de lumière ; en corps éclairés (sources secondaires), opaques, transparents et translucides, en corps opaques réfléchissants et absorbants.
+- activites_eleve:
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Restituer la définition de : l’optique, l’optique géométrique, corps opaque, corps transparents, corps translucides, corps réfléchissant et corps absorbant
+  - Dresser un tableau ayant pour rubriques sources primaires et sources secondaires un tableau ayant pour rubriques corps transparents, opaques et translucides un tableau ayant pour rubriques corps opaques réfléchissants et absorbants
+- evaluation_items: 1. Définir l’optique. 2. Citer deux sources lumineuses secondaires et deux autres primaires 3. Classer les objets ci-dessous en corps opaques, transparents et translucides : a) miroir de toilette, b) tableau noir, c) feuille de papier duplicateur, d) vitre fumée.
+- evaluation_situation: Dans votre environnement, il existe des sources lumineuses incandescentes et les sources lumineuses luminescentes. Les premières émettent de la lumière sous une température élevée et les secondes émettent de la lumière à froid ou sans élévation appréciable de la température ; on les appelle alors des sources froides. L’élève Kangoma donne la liste ci-dessous des sources artificielles : 1. Flamme d’une bougie 2. Ecran d’un poste de télévision 3. Filament d’une ampoule électrique 4. Flamme d’une lampe tempête 5.Tubes fluorescents de lumière blanche. Question En se référant au texte ci-dessus, compléter le tableau suivant : Sources incandescentes Sources luminescentes
+
+### MSP4.15 — Principe et vitesse de propagation de la lumière
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: principe et vitesse de propagation de la lumière 2e-HUM ; cours principe et vitesse de propagation de la lumière 2e année des Humanités (4e secondaire) RDC ; exercices principe et vitesse de propagation de la lumière 2e-HUM ; principe fondamental de l’optique géométrique - vitesse de propagation
+- savoirs_essentiels: Principe fondamental de l’optique géométrique - vitesse de propagation de la lumière. Ombre et pénombre, phases de la lune et éclipses
+- competence: Traiter des situations faisant appel à : Principe fondamental de l’optique géométrique - vitesse de propagation de la lumière.
+- exemple_situation: Dans un milieu donné, la lumière se propage avec une vitesse dite « célérité »; la lumière émise par le soleil se propage dans le vide et dans l’air, du Soleil jusqu’à la Terre à la vitesse de 299 792 458 m/s (environ 300 000 km/s). On dispose d’une source de lumière (lampe d’un téléphone portatif), de trois plaques en carton percées chacune d’un petit trou en son milieu, d’un fil de nylon et d’une plaque de carton non percée d’aucun trou qui sert d’écran. L’enseignant de sciences physiques de 2e année des humanités scientifiques demande à ses élèves de monter un dispositif en plaçant verticalement les trois plaques en carton entre la lampe allumée et l’écran, de faire passer le fil de la lampe aux trois cartons percés et de noter leurs observations lorsque : • le fil n’est pas tendu ; • le fil est tendu, et schématiser le trajet suivi par la lumière de la source à l’écran. L’enseignant des sciences physiques de 2e année des humanités scientifiques met à la disposition de ses élèves : - une table ou un pupitre - une source de lumière punctiforme (ponctuelle) - une source lumineuse étendue - une boule suspendue à un support - un écran (par exemple un mur blanc) - le schéma suivant Figure 1 : cas d’une source ponctuelle Figure 2 : Cas d’une source étendue Figure 3 Figures 4 et 5 L’enseignant demande aux élèves : - de placer la boule entre : • la source ponctuelle et l’écran (figure 1) • la source étendue et l’écran (figure 2) - de compléter les schémas selon le cas par ombre, ombre portée et pénombre. - d’expliquer les différents aspects de la lune (figure 3) - d’expliquer et préciser les types d’éclipses (figures 4 et 5)
+- activites_eleve:
+  - Monter le dispositif comprenant dans l’ordre : la lampe, trois plaques de cartons percées et l’écran (chaque élément étant disposé verticalement)
+  - Passer par les trous des plaques de carton, le fil :
+  - • non tendu
+  - • tendu
+  - Noter les observations dans chaque cas
+  - Schématiser le cas où le fil est tendu (une droite munie d’une flèche qui indique le sens de propagation de la lumière)
+  - Établir le principe de propagation de la lumière à partir du schéma réalisé
+  - Activité 1 : Formation des ombres et pénombres à petite échelle
+  - 1 Utilisation de la source ponctuelle
+  - Placer la table sur un endroit convenable
+  - Interposer la boule entre la source ponctuelle et l’écran
+  - Localiser les régions éclairées et obscures sur :
+  - • la boule
+  - • l’écran
+  - Observer la partie située derrière la boule
+  - Schématiser le dispositif et les phénomènes observés
+  - 2. Utilisation de la source étendue
+  - Placer la table sur un endroit convenable
+  - Interposer la boule entre la source étendue et l’écran
+  - Localiser les régions éclairées et obscures sur :
+  - • la boule
+  - • l’écran
+  - Observer la partie située derrière la boule
+  - Schématiser • le dispositif
+  - • les phénomènes observés
+  - Activité 3 : Ombre et pénombre à grande échelle : Phases de la Lune et
+  - Éclipses
+  - Observer la figure 3
+  - Distinguer les différentes formes prises par la lune Nommer
+  - Schématiser ces différentes formes
+  - Observer les figures 4 et 5
+  - Expliquer le mécanisme d’éclipses de la Lune et du Soleil
+- evaluation_items: 1. Énoncer le principe fondamental de propagation de la lumière. 2. L’année-lumière ou année de lumière (al) est la distance que la lumière (solaire) parcourt pendant une année (365 j 6 h) ; calculer sa valeur en utilisant la formule d= c.t
+- evaluation_situation: Sachant que 1 al = 9, 461.1015 m (al est appelée année-lumière ou année de lumière),les autres étoiles de notre galaxie sont très éloignées de la Terre, mais la plus proche d’entre elles est Proxima du Centaure. Sa lumière met 4,243 années pour nous parvenir. L’enseignant des sciences physiques demande à ses élèves de calculer la distance (en années-lumière, en km et en m) de cette étoile à la Terre. MSP 4. 16 Applications pratiques de la propagation de la lumière 1. Exemples d’Items a) Nommer la zone non éclairée de la boule et de l’écran lorsqu’on utilise une source ponctuelle b) Répondre par vrai(V) ou faux (F) aux affirmations suivantes : Affirmations Vrai Faux La nouvelle Lune est visible depuis la Terre Les changements de la Lune sont dus à l’ombre propre Les éclipses sont dues à l’ombre portée Le dernier quartier de la Lune est visible en fin de nuit Le dernier quartier croissant s’observe au jour levant 2. Situation similaire à traiter Distinguer les types d’éclipses et des phases de la lune au regard des positions (1), (2), (3) et (4) de la figure cicontre.
+
+### MSP4.17 — Réflexion de la lumière
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: réflexion de la lumière 2e-HUM ; cours réflexion de la lumière 2e année des Humanités (4e secondaire) RDC ; exercices réflexion de la lumière 2e-HUM ; phénomène de réflexion et lois de réflexion de la lumière
+- savoirs_essentiels: Phénomène de réflexion et lois de réflexion de la lumière
+- competence: Traiter des situations faisant appel à : Phénomène de la réflexion et lois de la réflexion de la lumière.
+- exemple_situation: L’enseignant des sciences physiques de la 2e année des humanités scientifiques met à la disposition de ses élèves un miroir, une lampe torche, un rapporteur et leur demande de mener des actions successives pour visualiser les phénomènes de réflexion et en établir les lois.
+- activites_eleve:
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Apprêter le matériel (miroir, lampe torche et rapporteur)
+  - Placer horizontalement le miroir sur la table, la face argentée tournée vers le haut
+  - Fixer perpendiculairement le rapporteur
+  - Envoyer successivement suivant trois angles différents un rayon lumineux sur un miroir
+  - Mesurer chaque fois l’angle de réflexion de la lumière par rapport à la normale
+  - Observer les phénomènes de la réflexion de la lumière
+  - Établir les lois de la réflexion de la lumière
+- evaluation_items: Exemples d’Items - Définir la réflexion de la lumière - Énoncer les lois de la réflexion de la lumière 2. Situation similaire à traiter similaire Sachant que la lumière réfléchie dépend de l’angle î formé par le rayon incident et la normale, compléter le tableau ci-dessous : I 0° 10° 20° 40° 50° 60° 80° 𝑖′̂ 30° 70°
+
+### MSP4.18 — Miroirs et réflexion de la lumière
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: miroirs et réflexion de la lumière 2e-HUM ; cours miroirs et réflexion de la lumière 2e année des Humanités (4e secondaire) RDC ; exercices miroirs et réflexion de la lumière 2e-HUM
+- savoirs_essentiels: Miroirs et réflexion de la lumière
+- competence: Traiter des situations faisant appel à : Miroirs et réflexion de la lumière.
+- exemple_situation: L’enseignant des sciences physiques de la 2e année des humanités scientifiques remet à ses élèves une vitre mince et propre, quelques objets pesants pour maintenir la vitre verticale, une table, deux bougies (de la figure ci-contre), une boîte d’allumettes et un miroir plan et leur demande de mener des actions successives pour distinguer l’image réelle de l’image virtuelle d’un objet.
+- activites_eleve:
+  - Disponibiliser le matériel
+  - Placer une bougie A allumée à 20 cm d’un côté de la vitre la bougie B de l’autre côté de la vitre à égale distance de la première par rapport au miroir
+  - Observer la bougie B
+  - Énoncer les lois de réflexion de la lumière
+  - Placer verticalement le miroir plan
+  - Soulever le bras gauche puis le bras droit
+  - Observer les phénomènes
+  - Distinguer
+- evaluation_items: Exemples d’Items 1. Définir un miroir 2. Nommer la région où l’image d’un objet est visible dans un miroir.
+- evaluation_situation: Lire et Justifier la manière d’écrire la mention que porte ce véhicule
+
+### MSP4.19 — La réfraction de la lumière
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: la réfraction de la lumière 2e-HUM ; cours la réfraction de la lumière 2e année des Humanités (4e secondaire) RDC ; exercices la réfraction de la lumière 2e-HUM ; décomposition de la lumière et le phénomène d’arc-en-ciel la réfractio
+- savoirs_essentiels: Décomposition de la lumière et le phénomène d’arc-en-ciel La réfraction et la réflexion totale
+- competence: Traiter des situations faisant appel à : Décomposition de la lumière et le phénomène d’arc-en-ciel.
+- exemple_situation: Figure 1 : Prismes (à angle droit, Figure2 : arc-en-ciel Figure 3 : Lumière blanche 60° et 30°) décomposée par un prisme Figure 4 : section d’un prisme La figure 4 représente un prisme d'indice n composé de deux dioptres plans faisant un angle A. Un rayon lumineux entre par la face 1 sous l'incidence i et sort par la face 2 sous l'incidence i', les angles de réfraction correspondants dans le prisme sont r et r', D est la déviation du rayon provoquée par le prisme. L’enseignant de la 2e année des humanités scientifiques demande aux élèves de se servir des figures (1, 2 et 3 ci-dessus) pour identifier le prisme à l’angle droit, à 30° et à 60°; de se servir du prisme ou d’un autre rayon pour décomposer la lumière blanche, de déterminer l’indice de réfraction et enfin d’expliquer le mécanisme de l’arc-enciel. L’enseignant des sciences physiques de la 2e année des humanités scientifiques remet à ses élèves un verre, un bâton, une quantité d’eau, du lait et un morceau de carton de forme rectangulaire. Il leur demande de mener des actions successives pour observer et décrire les différents phénomènes produits par les rayons lumineux sur les objets afin d’établir les lois de la réfraction lumineuse.
+- activites_eleve:
+  - Activité de l’élève Contenu (sur lequel porte les actions)
+  - Restituer la définition d’un prisme
+  - Observer les figures 1, 2 et 3
+  - Identifier le prisme à :
+  - • angle droit
+  - • 60°
+  - • 30°
+  - Décomposer la lumière blanche en utilisant l’un des prismes
+  - Observer les couleurs issues de cette décomposition
+  - Exploiter la figure 4
+  - Déterminer l’indice de réfraction du prisme à la face 1 et à la face 2 l’angle :
+  - • A
+  - • D
+  - Expliquer le mécanisme de l’arc-en-ciel
+  - Activité (de l’élève) Contenus (sur lesquels portent les actions)
+  - Restituer les définitions de la réfraction et la réflexion totale
+  - Verser une quantité d’eau dans un verre
+  - Plonger obliquement le bâton dans le verre d’eau
+  - Observer le phénomène
+  - Percer un petit trou sur un morceau du carton expérimental
+  - Verser quelques gouttes de lait dans l’eau
+  - Tenir le verre en plein soleil ou devant une source de lumière
+  - Placer le morceau du carton de manière à ce que le trou soit juste en dessous de la surface de l’eau
+  - Lever le morceau du carton jusqu’à ce que le rayon lumineux frappe la surface de l’eau
+  - Observer la direction de ce rayon lumineux
+  - Énoncer les deux lois de la réfraction de la lumière
+  - Envoyer un rayon lumineux sous un angle supérieur à l’angle d’incidence critique
+  - Noter les observations.
+- evaluation_items: Exemple d’Items : 1. Définir un prisme 2. Donner l’importance d’un prisme 3. Citer les différentes couleurs d’un arc-en-ciel.
+- evaluation_situation: Expliquer le phénomène de l’arc-en-ciel en réalisant l’expérience de la réfraction de la lumière avec un verre d’eau, une lampe torche et un papier blanc. MSP4. 20 La réflexion et la réfraction de la lumière (1) Exemples d’Items : 1. Définir la réfraction de la lumière et le dioptre 2. Énoncer les deux lois de la réfraction de la lumière (2) Situation similaire à traiter : Se servir de la calculette scientifique et compléter le tableau suivant dans lequel on a déjà prélevé les valeurs de l’angle d’incidence pour le dioptre air/verre dont l’indice de réfraction n est voisin de 1,5 ; faire le constat pour la dernière rubrique et tirer la conclusion. 𝑖̂ 𝑟̂ sin𝑖̂ sin𝑟̂ n= sin𝑖̂ sin𝑟̂ 30° 19° 0 ,5 40° 26° 0,64 50° 31° 0,77 60° 35° 0,87 70° 39° 0,94 80° 41° 0,98
+
+### MSP4.21 — Instruments d’optique
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: instruments d’optique 2e-HUM ; cours instruments d’optique 2e année des Humanités (4e secondaire) RDC ; exercices instruments d’optique 2e-HUM ; la réfraction à travers les lentilles optiques
+- savoirs_essentiels: La réfraction à travers les lentilles optiques
+- competence: Traiter des situations faisant appel à : La réfraction à travers les lentilles optiques.
+- exemple_situation: Figure 1 : Vues de profil d’une lentille biconvexe Figure 2 : Différents types de lentilles On considère un objet AB dont l’image A'B' est formée grâce à une lentille de distance focale f, comme l'indique le schéma ci-dessous (dans le cas d’une lentille convergente et d’un objet réel). Figure 3 Connaissant la distance p de l’objet à la lentille, on est capable de déterminer l'endroit où va se former l’image grâce à la relation suivante dite « relation de conjugaison » des lentilles minces sphériques : 𝟏 𝒑 +𝟏𝒒 =𝟏𝒇 ( 1 ) Après avoir calculé la distance q de la lentille à l’image, il faut savoir calculer la taille de cette image. Cette taille est reliée à la taille de l’objet par l'intermédiaire de la formule de grandissement : 𝜸 = 𝒒 𝒑 = 𝑯𝒊 𝑯𝒐 ( 2 ). Où Hi et Ho désignent respectivement la taille de l’image et celle de l’objet. L’enseignant de la 2ème année des humanités scientifiques demande aux élèves de (d’) : - décrire les différentes lentilles - expliquer le schéma ci-dessus sachant que F et F’ désignent respectivement le foyer objet et le foyer image, O le centre optique ou sommet de la lentille.
+- activites_eleve:
+  - Observer la figure 2
+  - Décrire les différentes lentilles
+  - Examiner la figure 3
+  - Expliquer la marche des différents rayons lumineux traversant la lentille
+  - Dégager les deux formules des lentilles minces sphériques
+  - Expliquer les différents paramètres contenus dans les deux formules
+- evaluation_items: 1. Donner les symboles des lentilles optiques. 2. Nommer les lentilles dont la partie centrale est : a) mince b) plus épaisse. 3. Donner la formule de position d’une lentille.
+- evaluation_situation: En optique, la grandeur C= 1 𝑓 s’appelle vergence (puissance de verre ou des lentilles) et s’exprime en dioptrie notée 𝛿 (delta minuscule) et f, distance focale en mètre. Sur une fiche médicale, l’ophtalmologiste indique si le problème d’amétropie (troubles de vue) concerne la Vision de Loin (VL) ou la Vision de Près (VP), ainsi que l’œil concerné, soit Œil Droit (OD), Œil Gauche (OG) ou Œil Droit et Gauche (ODG). Puis, il précise la nature du défaut visuel rencontré, suivi de sa correction qu’il indique sur la fiche médicale en dioptries « δ » : - La myopie (vision floue de loin) se traduit par un signe (-) suivie de la correction; - L’hypermétropie ou la presbytie (vision floue de près), selon le cas se traduit par un signe (+) suivie de correction, la presbytie seule se traduit par « Add » suivie de la correction et peut s’ajouter aux défauts oculaires déjà existants en vision de loin; - L’astigmatisme (vision brouillée et déformée des lignes verticales et horizontales) s’ajoute aux défauts précédents et se traduit par la valeur de l’astigmatisme entre parenthèse précédée d’un signe (+) ou (-), puis le degré d’orientation de la correction. Question 1 : Expliquer l’ordonnance d’un malade qui porte les mentions suivantes : Ordonnance VL ODG : -1,00 δ (+0,50 δ) 90° Question2 : Expliquer la fiche médicale qui porte les mentions ci-dessous : Ordonnance Presbytie OD : -0,75 δ (-0,25 δ) 75° OG : +0,50 δ ADD : +2,00 δ
+
+### MSP4.22 — Instruments d’optique
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: instruments d’optique 2e-HUM ; cours instruments d’optique 2e année des Humanités (4e secondaire) RDC ; exercices instruments d’optique 2e-HUM ; œil humain, loupe et microscope.
+- savoirs_essentiels: Œil humain, loupe et microscope.
+- competence: Traiter des situations faisant appel à : Œil humain, loupe et microscope.
+- exemple_situation: L’élève Hugmie de la 2e année des H.SC. au lycée de Kingasani 2 à Kinshasa pose cette question à ses collègues : pourquoi trois de leurs collègues portent les verres correcteurs pendant les cours? Le lendemain pendant la séquence didactique sur les instruments d’optique, elle revient avec sa préoccupation. L’enseignant amène tous les élèves au labo de physique et leur demande de sélectionner quelques instruments d’optique et de donner le rôle de chacun d’eux.
+- activites_eleve:
+  - Observer les matériels de laboratoire
+  - Sélectionner les instruments d’optique
+  - Nommer chaque instrument sélectionné Définir
+  - Décrire
+  - Déterminer le role de chaque instrument sélectionné
+- evaluation_items: 1. Définir chaque instrument d’optique vu 2. Décrire chaque instrument d’optique vu 3. Déterminer le rôle de chaque instrument d’optique vu.
+- evaluation_situation: L’enseignant demande aux élèves de chercher d’autres instruments d’optique sur internet, les nommer, les définir et les décrire. 3. TECHNOLOGIES DE L’INFORMATION ET DE LA COMMUNICATION
+
+### MTIC4.1 — Fonctions trigonométriques avec MS Excel
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: fonctions trigonométriques avec ms excel 2e-HUM ; cours fonctions trigonométriques avec ms excel 2e année des Humanités (4e secondaire) RDC ; exercices fonctions trigonométriques avec ms excel 2e-HUM ; les fonctions trigonométriques avec ms excel.
+- savoirs_essentiels: Les fonctions trigonométriques avec MS Excel.
+- competence: Traiter des situations faisant appel à : Les fonctions trigonométriques avec MS Excel.
+- exemple_situation: Le Complexe scolaire Kibembu a connu une attaque des bandits pendant les fêtes de fin d’année et a perdu toute la documentation de sa bibliothèque. Pour reconstituer les tables des nombres trigonométriques, l’enseignante des Mathématiques de la 2e année des humanités scientifiques sollicite auprès de son collègue des TIC une solution informatique. Ce dernier demande à ses élèves de 2e année des humanités scientifiques de reconstruire la table des nombres trigonométriques des angles remarquables (sinus, cosinus, tangente, cotangente, sécante, cosécante, ...) en utilisant le tableur Ms Excel.
+- activites_eleve:
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Démarrer l’ordinateur
+  - Ouvrir le tableur MS Excel
+  - Créer un tableau comme indiqué sur la figure ci-dessus
+  - Saisir les valeurs numériques des angles remarquables en degrés
+  - Convertir les angles en radians
+  - Cliquer sur le menu « Insertion »
+  - Choisir la commande « Fonction » de la barre de formule sélectionner la catégorie « fonctions Math & Trigo » une fonction trigonométrique
+  - Noter le résultat
+  - Reconstituer la table des nombres trigonométriques
+  - Enregistrer le fichier
+  - Imprimer la table des nombres trigonométriques
+- evaluation_items: Exemple d’item - Produire les valeurs trigonométriques des angles suivants : 45°, 60°, 180° en utilisant le tableur Excel.
+- evaluation_situation: Kanu, élève de la 2e année des humanités scientifiques de l’Institut Bimwala à Kinshasa, éprouve d’énormes difficultés pour calculer les valeurs des nombres trigonométriques et se confie à son enseignante de TIC. Cette dernière, profitant de la leçon sur les fonctions Mathématiques et trigonométriques avec Ms Excel, demande aux élèves de reconstituer la table des valeurs des nombres trigonométriques des angles de 0° à 360° dans une feuille de calcul Ms Excel et de: 1) calculer le sinus et le cosinus des angles 35° et 140°; 2) déterminer l’arc dont la tangente vaut 0,97622 et la cosécante – 0,26387.
+
+### MTIC4.2 — Fonctions statistiques
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: fonctions statistiques 2e-HUM ; cours fonctions statistiques 2e année des Humanités (4e secondaire) RDC ; exercices fonctions statistiques 2e-HUM ; fonctions statistiques : fréquence, mode, variance, écart-type, moyenn
+- savoirs_essentiels: Fonctions statistiques : Fréquence, Mode, Variance, Écart-type, Moyennes harmonique et géométrique, etc.
+- competence: Traiter des situations faisant appel à : Fonctions statistiques : Fréquence, mode, variance, Écarttype, moyennes harmonique et géométrique, etc.
+- exemple_situation: Après avoir entendu que Madame Espérance est décédée suite à une maladie hémorragique à virus Ebola à l’Hôpital Général de Référence de Tchomia, le Ministère de la santé de la province de l’Ituri a très vite dépêché une équipe de « riposte contre Ebola » pour mener une enquête dans les localités environnantes. Le travail de cette équipe a consisté à tester, par localité, 50 personnes au hasard. Les enquêtes faites ont donné les résultats comme indiqués dans le tableau ci-dessous : Suite à ces résultats, une campagne de vaccination « anti-Ebola » est vite organisée pour prévenir et stopper cette épidémie dans cette contrée. En classe, lors de l’enseignement du cours des TIC, l’enseignant de la 2e année des humanités scientifiques de l’Institut Udjio Wa Heri demande à ses élèves de répondre aux questions ciaprès : - Citer la localité la plus touchée par l’épidémie - Calculer les moyennes géométriques et harmonique, le mode, la médiane, la variance, l’écart-type et la fréquence en utilisant MS EXCEL.
+- activites_eleve:
+  - Identifier la population à vacciner
+  - Restituer la définition de concepts : écart type, médiane, variance, mode, moyenne harmonique, moyenne géométrique et fréquence
+  - Déterminer le nombre total des personnes testées le nombre total des personnes présentant les symptômes le nombre total des personnes saines la localité la plus affectée
+  - Calculer le nombre des personnes infectées par localité en pourcentage l’écart type, la médiane, la variance, le mode, les moyennes harmonique et géométrique en utilisant le tableur Ms Excel
+- evaluation_items: • Définir : a) la fonction Max de Ms Excel b) la Fonction Min de Ms Excel • Indiquer la procédure pour calculer le mode et la fréquence d’une population en Ms Excel
+- evaluation_situation: A la fin des examens du 1er semestre, l’enseignant des TIC de la 2e année des humanités scientifiques veut analyser les résultats de sa classe et demande à ses élèves de déterminer le mode, la médiane, l’écart-type, la moyenne géométrique et la variance afin d’évaluer l’efficacité desdits résultats.
+
+### MTIC4.3 — Tableaux et Graphiques croises dynamiques
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: tableaux et graphiques croises dynamiques 2e-HUM ; cours tableaux et graphiques croises dynamiques 2e année des Humanités (4e secondaire) RDC ; exercices tableaux et graphiques croises dynamiques 2e-HUM ; tableaux et graphiques croisés dynamiques
+- savoirs_essentiels: Tableaux et graphiques croisés dynamiques
+- competence: Traiter des situations faisant appel à : Tableaux et graphiques croisés dynamiques.
+- exemple_situation: La Fédération des Entreprises du Congo (FEC) a reçu les bilans annuels de quelques entreprises nationales et étrangères opérant en RDC, sous forme des tableaux linéaires. Le Directeur Général de la FEC désire avoir une synthèse dans un tableau unique pour lui permettre l’analyse. Ainsi, il se confie à sa fille LIVE, élève en 2e année des humanités scientifiques au collège Boboto à Kinshasa, de l’aider avec une solution informatique. L’élève LIVE se confie à son enseignant des TIC qui, au cours de sa leçon sur les tableaux et graphiques croisés, remet ces différents bilans à ses élèves. Il leur demande de trouver une présentation optimale avec les synthèses suivant les années et les entreprises dans un tableau unique et un graphique en histogramme selon les modèles ci-dessous. A. Activités 0 2000000 4000000 6000000 2014 2015
+- activites_eleve:
+  - Démarrer l’ordinateur
+  - Lancer le tableur MS Excel
+  - Créer un tableau ayant pour rubriques : N°, Sociétés, catégorie, année, recettes en FC et en $
+  - Saisir les données dans le tableau
+  - Sélectionner la cellule du début du tableau croisé
+  - Cliquer sur le menu « Insertion » sur la commande « TblCroiséDynamique »
+  - (« GphCroiséDynamique ») sur la zone de texte : « tableau/plage » de la boîte de dialogue qui s’affiche
+  - Sélectionner le tableau des données choisies l’emplacement du tableau croisé dynamique (graphique croisé dynamique)
+  - Cliquer sur le bouton « Ok » de la boîte de dialogue, une nouvelle fenêtre : « liste de champs de tableau croisé dynamique » s’affiche
+  - Placer par glissement les différents champs dans les zones appropriées
+  - Tester le filtre par année et catégorie sur le tableau croisé dynamique
+  - (graphique croisé dynamique)
+  - Enregistrer le fichier sur une clé USB
+  - Imprimer le classeur
+  - Arrêter l’ordinateur
+  - F. Évaluation
+  - (1) Exemples d’Items a) Monter l’importance d’un tableau croisé dynamique b) Différencier un tableau croisé d’un tableau croisé dynamique.
+  - (2) Situation similaire à traiter
+  - La maman de Georges, élève en 2e année des humanités scientifiques au Collège Udjio Wa Heri de Bunia, éprouve de difficultés lors des inventaires annuels de sa boutique. Elle décide d’informatiser la gestion de son stock et se confie à son fils en lui remettant la liste des marchandises en stock. Georges se confie à son enseignante des TIC qui, au cours de la leçon sur les tableaux croisés dynamiques, demande aux élèves d’organiser ces marchandises en catégories et types dans des tableaux Excel afin d’en faciliter la recherche et la gestion.
+
+### MTIC4.4 — Methode de consolidation des données avec MS
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: methode de consolidation des données avec ms 2e-HUM ; cours methode de consolidation des données avec ms 2e année des Humanités (4e secondaire) RDC ; exercices methode de consolidation des données avec ms 2e-HUM ; méthode de consolidation des données avec ms excel
+- savoirs_essentiels: Méthode de consolidation des données avec MS EXCEL
+- competence: Traiter des situations faisant appel à : Méthode de consolidation des données avec MS EXCEL.
+- exemple_situation: La Fédération des Entreprises du Congo (FEC) a reçu les bilans annuels de quelques entreprises nationales et étrangères opérant en RDC sous forme des tableaux linéaires. Le Directeur Général de la FEC désire avoir une synthèse dans un tableau unique pour lui permettre l’analyse. Ainsi, il se confie à sa fille LIVE, élève en 2e année des humanités scientifiques au collège Boboto à Kinshasa, de l’aider avec une solution informatique. L’élève Live se confie à son enseignant de TIC qui, profitant de sa leçon sur la consolidation des données, remet ces différents bilans à ses élèves de 2e année des humanités scientifiques et leur demande d’utiliser le Tableur Excel pour consolider ces données pour les cinq années, d’enregistrer le fichier sur une clé USB et la remettre à l’élève Live comme solution au problème posé par son père en se référant au modèle du tableau ci-dessous.
+- activites_eleve:
+  - Démarrer l’ordinateur
+  - Ouvrir le tableur MS Excel
+  - Créer un tableau ayant pour rubriques : N°, Sociétés, catégorie, année, recettes en FC et en $.
+  - Insérer deux nouvelles feuilles
+  - Créer un groupe de travail pour les données communes à toutes les années
+  - Saisir les données dans les 5 feuilles du classeur
+  - Renommer les 5 feuilles suivant les 5 années sous examen
+  - Ajouter une nouvelle feuille pour la synthèse de 5 années
+  - Positionner le curseur dans la première cellule de la feuille synthèse
+  - Cliquer sur le menu « Données », commande « consolidation » pour afficher la boîte de dialogue « consolider »
+  - Sélectionner dans la boîte de dialogue qui s’affiche, la fonction de consolidation : « Somme » la première référence : les données de la première année (ici
+  - 2014)
+  - Cliquer sur le bouton « ajouter » de la boîte de dialogue « consolider » pour ajouter la référence des données dans la zone de texte
+  - « toutes les références »
+  - Répéter l’opération pour les autres années (2015, 2016, 2017 et 2018)
+  - Cocher les cases « ligne d’en haut, colonne de gauche et lier aux données sources » dans la boite de dialogue
+  - Cliquer sur « Ok » pour visualiser le résultat
+  - Enregistrer le fichier dans une clé USB
+  - Imprimer le fichier
+  - Arrêter l’ordinateur
+- evaluation_items: Exemples d’Items a) Montrer l’utilité de la consolidation des données b) Énumérer les grandes étapes de la consolidation des données.
+- evaluation_situation: Le préfet de l’Institut Kola au Kongo Central, désire avoir les synthèses semestrielles et annuelles des résultats scolaires à partir des données périodiques de son école et se confie à son enseignant des TIC de la 2e année des humanités scientifiques à qui il remet ces données manuelles. En classe, l’enseignant remet les données aux élèves et leur demande de les consolider en utilisant le tableur Ms Excel suivant le modèle du tableau ci-dessous.
+
+### MTIC4.5 — Méthode de validation des données avec MS Excel
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: méthode de validation des données avec ms excel 2e-HUM ; cours méthode de validation des données avec ms excel 2e année des Humanités (4e secondaire) RDC ; exercices méthode de validation des données avec ms excel 2e-HUM ; méthode de validation des données avec ms excel.
+- savoirs_essentiels: Méthode de validation des données avec MS EXCEL.
+- competence: Traiter des situations faisant appel à : Méthode de validation des données avec MS EXCEL.
+- exemple_situation: Après la publication des résultats des élèves du 1er semestre, l’Institut Bibwa à Kinshasa reçoit beaucoup de réclamations des parents sur les erreurs commises sur les fiches centralisatrices des résultats de leurs enfants (68/60 en Français). Le préfet de l’Institut demande à son enseignant des TIC de lui proposer une solution informatique permettant aux opérateurs de saisie d’éviter des erreurs lors du traitement des points scolaires. L’enseignant des TIC, profitant de sa leçon sur la validation des données en 2e année des humanités scientifiques, demande à ses élèves de préparer une maquette de bulletin et de protéger toutes les cellules devant recevoir les cotes en se servant du modèle ci-dessous.
+- activites_eleve:
+  - Démarrer l’ordinateur
+  - Ouvrir le tableur MS Excel
+  - Créer un tableau ayant pour rubriques : Nom, Disciplines et maxima
+  - Sélectionner les cellules ayant le même maxima (60 par exemple)
+  - Cliquer sur le menu « données » et la commande « validation des données » pour afficher la boîte de dialogue sur l’onglet « options » (type de données, plage de valeur
+  - « supérieur à » « ou inférieur à ») sur l’onglet « message de saisie » sur l’onglet « message d’erreurs »
+  - Tester les données validées définies dans la maquette des bulletins
+  - Enregistrer le fichier dans une clé USB
+  - Quitter le tableur
+  - Arrêter l’ordinateur
+- evaluation_items: Exemples d’Items a) Montrer l’importance de la validation des données b) Citer les différentes étapes de la validation des données
+- evaluation_situation: Le chef du personnel de l’Institut Academia constate qu’il y a régulièrement des erreurs de transcription des données dans le bulletin de paie par l’opérateur de saisie. Il sollicite le concours de l’enseignant des TIC de la 2e année des humanités scientifiques qui, en classe, demande à ses élèves de trouver une solution informatique afin de fiabiliser le bulletin de paie en utilisant le tableur Excel suivant le modèle ci-dessous
+
+### MTIC4.6 — Structures de contrôle mixtes
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: structures de contrôle mixtes 2e-HUM ; cours structures de contrôle mixtes 2e année des Humanités (4e secondaire) RDC ; exercices structures de contrôle mixtes 2e-HUM
+- savoirs_essentiels: Structures de contrôle mixtes
+- competence: Traiter des situations faisant appel à : Structures de contrôle mixtes.
+- exemple_situation: Une rumeur selon laquelle les garçons seraient plus forts en Math et physique que les filles, circule à Kinshasa. Après la publication des résultats du 1er semestre, l’Institut mixte de Bibwa à Kinshasa reçoit des visiteurs dans le cadre des enquêtes sur le genre. Ces derniers veulent connaître les performances des filles par rapport aux garçons en français, anglais, mathématiques et en physique afin de dissiper les préjugés sur le genre. Le préfet de l’Institut demande à son enseignant des TIC de lui proposer une solution informatique permettant de calculer automatiquement la moyenne des notes et le nombre d’échecs obtenus par les uns et les autres pour les classes de 3e et 4e année des Humanités Scientifiques. L’enseignant des TIC demande à ses élèves de créer un programme qui répond à ce besoin.
+- activites_eleve:
+  - Activité 1: Concepts
+  - Restituer la définition des concepts : boucle imbriquée la définition des concepts : alternative imbriquée et alternative composée la définition d’une structure complexe (mixte)
+  - Activité 2 : Algorithme
+  - Déclarer les variables qui entrent dans les calculs des moyennes des notes et du nombre d’échecs des deux genres des trois disciplines
+  - Écrire l’algorithme qui calcule la moyenne par genre pour chaque discipline et couple de discipline pour chaque classe l’algorithme qui calcule la moyenne par genre du nombre d’échecs pour chaque couple de discipline dans chaque classe
+  - Tirer une conclusion par rapport à ce préjugé sur le genre
+  - Activité 3 : Programme
+  - Choisir un éditeur de code (NotePad et un langage de programmation (Python ou C)
+  - Écrire le programme qui calcule la moyenne par genre pour chaque discipline et couple de discipline pour chaque classe le programme qui calcule la moyenne par genre du nombre d’échecs pour chaque couple de discipline chaque classe
+  - Exécuter le programme
+  - Corriger les erreurs de syntaxe
+  - Tester le programme
+  - Corriger les erreurs de logique
+  - Quitter le programme
+  - Arrêter l’ordinateur
+- evaluation_items: Exemples d’Items a) Restituer la définition d’une structure complexe b) Différencier une boucle imbriquée d’une alternative imbriquée
+- evaluation_situation: Une rumeur circule selon laquelle il y a une discrimination dans les entreprises privées en ce qui concerne les salaires des hommes et des femmes à Kinshasa. Pour comprendre le phénomène, les élèves de 2e année des humanités scientifiques sont appelés à faire les enquêtes dans cinq entreprises de Kinshasa pour les six derniers mois à partir des bulletins de paie de dix femmes et dix hommes en fonction des grades. L’enseignant des TIC leur demande de créer un programme qui calcule le salaire de base moyen pour les deux catégories par grade, par entreprise et pour les cinq entreprises. Les rubriques à prendre en compte pour le calcul du salaire sont : salaire de base, prime et transport mensuel.
+
+### MTIC4.7 — Tableaux uni et bidimensionnel
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: tableaux uni et bidimensionnel 2e-HUM ; cours tableaux uni et bidimensionnel 2e année des Humanités (4e secondaire) RDC ; exercices tableaux uni et bidimensionnel 2e-HUM ; tableaux uni et bidimensionnel.
+- savoirs_essentiels: Tableaux uni et bidimensionnel.
+- competence: Traiter des situations faisant appel à : Tableaux uni et bidimensionnel.
+- exemple_situation: L’enseignant Mubenga des sciences physiques au Lycée Tuendelee de Lubumbashi présente à ses élèves de la 2e année des humanités scientifiques, quatre formules chimiques des composés organiques suivants : CH3 – CH2 – COOH ; CH3 – COOCH3 ; CH3 – CH2 – COCl et CH3- COO - COCH3. Il les organise en sous-groupes et sollicite le concours de son collègue des TIC qui demande aux élèves d’écrire un programme qui affiche dans un tableau, la formule générale, la nomenclature, les propriétés physiques et chimiques des fonctions organiques auxquelles appartiennent chacun de ces composés suivant le modèle du masque ci-dessous : Fonction Formule générale Nomenclature Propriétés chimiques Propriétés physiques Acide carboxylique Ester Chlorure d’acide Anhydride
+- activites_eleve:
+  - (1) Algorithmique
+  - Restituer la définition des concepts : indice, variable scalaire, dimension, tableau (variable indicée)
+  - Différencier le tableau du point de vue dimension et structure un tableau statique d’un tableau dynamique
+  - Déclarer la variable « tableau » en spécifiant le type de données, la taille et le nom
+  - Accéder aux éléments en fonction de leurs indices T[1], T[2], …
+  - Afficher les éléments du tableau en utilisant les boucles et les alternatives
+  - Rechercher les éléments dans le tableau en utilisant les indices, les boucles et les alternatives
+  - (2) Programmation
+  - Restituer la définition des concepts : compilateur des codes et interpréteur des codes
+  - Choisir un éditeur des codes (Notepad) un langage de programmation (Python, ou C)
+  - Créer le masque de saisie
+  - Déclarer la variable « tableau » en spécifiant le type de données, la taille et le nom
+  - Accéder aux éléments en fonction de leurs indices T[1], T[2], …
+  - Afficher les éléments du tableau en utilisant les boucles et les alternatives
+  - Rechercher les éléments dans le tableau en utilisant les indices, les boucles et les alternatives
+  - Exécuter le programme
+  - Corriger les erreurs de syntaxe
+  - Tester le programme avec quelques données
+  - Corriger les erreurs de logique
+  - Enregistrer le programme
+  - Quitter le programme
+  - Arrêter l’ordinateur
+- evaluation_items: a) Énumérer les deux manières pour déclarer un tableau en algorithmique et en programmation b) Différencier T1[4,3] ; T2[n,2] ; T3[3,n]
+- evaluation_situation: L’élève Koy de la 2e année des humanités scientifiques du Lycée Mikembo dans la province du Kwilu, éprouve des difficultés à identifier les nouvelles provinces de la République Démocratique du Congo après le découpage territorial de 11 à 26 provinces. Il se confie à son enseignant des TIC qui, en classe, demande aux élèves de faire la recherche sur le Net et d’utiliser les données recueillies dans un programme qui affiche le nom de la province, son chef-lieu et sa superficie (en Python ou C).
+
+### MTIC4.8 — Algorithme de recherche simple
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: algorithme de recherche simple 2e-HUM ; cours algorithme de recherche simple 2e année des Humanités (4e secondaire) RDC ; exercices algorithme de recherche simple 2e-HUM
+- savoirs_essentiels: Algorithme de recherche simple
+- competence: Traiter des situations faisant appel à : Algorithme de recherche simple.
+- exemple_situation: Une catastrophe survient dans un village situé au sommet d’une colline où les habitants ont leurs champs sur un versant gauche au bord d’un ruisseau. La nuit, une pluie diluvienne accompagnée d’une forte tempête s’abat sur le village. Le matin, le constat est le suivant : toute la végétation des champs, sable, argile, limon, sol, dépôt caillouteux sont enlevés et déposés dans le ruisseau. Une excavation d’environ 50 m de profondeur s’est installée. Quelques cases ont perdu les toitures. L’enseignant des TIC de la 2e année des humanités scientifiques de l’unique école du village, demande à ses élèves de rechercher sur le NET les agents causaux des érosions, d’identifier leurs types, d’indiquer celles qu’on retrouve dans leurs milieux, l’année de leur apparition (3 dernières années) et écrire un programme en python ou en C qui présente les informations recueillies dans un tableau (modèle ci-dessous) pour aider le chef du village dans la gestion de ces types de catastrophes . Érosions Année apparition Causes Sites
+- activites_eleve:
+  - (1) Concepts de base
+  - Restituer la définition des concepts : langage de programmation à interpréteur des commandes, langages de programmation à compilateur, boucle principale, instruction de sortie de boucle
+  - Énoncer le principe de la recherche dichotomique
+  - Différencier la recherche séquentielle de la recherche dichotomique
+  - Rappeler l’importance d’une instruction de fin de boucle
+  - Rechercher sur le Net les agents causaux et les types d’érosions
+  - Indiquer les types d’érosions trouvées sur Internet et/ou dans son milieu
+  - Présenter les informations recueillies dans un tableau suivant le modèle indiqué
+  - (2) Algorithme (Recherche séquentielle ou simple)
+  - Déclarer le tableau « Erosion2017_2019» la structure du tableau : Érosion (type chaine de caractère),
+  - Sites (type chaine de caractère), Année (type numérique),
+  - Causes (type chaine de caractères), la variable « x » (l’élément recherché)
+  - Enregistrer les données dans le tableau
+  - Nommer une fonction qui fait la recherche séquentielle
+  - Créer une boucle qui parcourt le tableau jusqu’à l’élément recherché
+  - Écrire l’instruction de sortie de la boucle
+  - (3) Programme
+  - Choisir un éditeur des codes (Notepad/Bloc note) un langage de programmation (Python ou C)
+  - Énumérer quelques langages de programmation à interpréteur des commandes quelques langages de programmation à compilateur
+  - Créer le masque de saisie
+  - Déclarer le tableau « Erosion2017_2019» la structure du tableau : « Érosion » (type chaine de caractère),
+  - « Sites » (type chaine de caractère, « Année » (type numérique),
+  - « Causes » (type chaine de caractères), la variable « Inf » (borne inférieure du tableau), la variable « Sup » (borne supérieure du tableau), la variable « Mid »(milieu du tableau), la variable « x »
+  - (l’élément recherché)
+  - Enregistrer les données dans le tableau
+  - Nommer une instruction qui fait la recherche séquentielle
+  - Créer une boucle qui parcourt le tableau jusqu’à l’élément recherché
+  - Écrire l’instruction de sortie de la boucle
+  - Exécuter le programme
+  - Corriger les erreurs de syntaxe
+  - Tester le programme avec quelques éléments
+  - Corriger les erreurs de logique
+  - Quitter le programme
+  - Arrêter le programme.
+- evaluation_items: a) Différencier les recherches séquentielle et dichotomique. b) Montrer l’importance d’une instruction de fin de boucle dans un algorithme de recherche.
+- evaluation_situation: Visiter une décharge publique, identifier les objets périssables et non périssables, présenter les données recueillies dans un tableau suivant le modèle ci-dessous et faire une recherche dichotomique des objets transformables. Objets Provenance État physique Transformables (5 objets) Non transformables (5 objets) Périssables Non périssables Dangereux
+
+### MTIC4.9 — Algorithme de tri des données dans un tableau
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: algorithme de tri des données dans un tableau 2e-HUM ; cours algorithme de tri des données dans un tableau 2e année des Humanités (4e secondaire) RDC ; exercices algorithme de tri des données dans un tableau 2e-HUM ; algorithme de tri dans un tableau.
+- savoirs_essentiels: Algorithme de tri dans un tableau.
+- competence: Traiter des situations faisant appel à : Algorithme de tri des données dans un tableau.
+- exemple_situation: L’enseignant des TIC de 2e année des humanités scientifiques du Lycée de Kingasani 2 à Kinshasa, donne un devoir à domicile aux élèves : suivre le bulletin météo diffusé par la RTNC, représenter dans un tableau toutes les températures en degré Celsius dans les villes de Goma, Kolwezi, Mbuji-Mayi, Gemena, Bunia, Matadi et Kinshasa. Voici le travail présenté par l’élève Ngoie : Kinshasa (32°C), Matadi (33°C), Bunia (26°C), Gemena (28°C), Mbuji-Mayi (30°C), Kolwezi (13°C), Goma (18°C) et Butembo (19°C). En classe, l’enseignant demande aux élèves d’écrire un algorithme qui ordonne les températures suivant l’ordre de grandeur croissant en se référant au travail de Ngoie.
+- activites_eleve:
+  - (1)Algorithme
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Créer un tableau de données
+  - Enregistrer les données du tableau
+  - Différencier le tri par sélection du tri à bulles
+  - Donner les principes de tri par sélection et à bulles
+  - Déclarer la variable « Tableau » les variables « ville » et « température » la variable « i » qui identifie le plus petit élément « i »
+  - Identifier le plus petit élément dans la rubrique « température »
+  - Écrire un algorithme qui recherche le plus petit élément et le placer à la position voulue (tri par sélection)
+  - Placer l’élément trouvé à la position voulue (tri par sélection)
+  - Écrire la boucle principale qui identifie le point de départ du premier élément, puis le second jusqu’à l’avant dernier la boucle secondaire qui, à partir du point de départ mouvant, recherche quel est le plus petit élément jusqu’à la fin du tableau un algorithme qui permute deux éléments consécutifs (tri à bulles)
+  - Attribuer la valeur « Vrai » à la variable « i » dès qu’une seule permutation est faite
+  - Remettre à « Faux » à chaque tour de la boucle principale
+  - Relancer la boucle principale,
+  - Attribuer la valeur « Vrai » à chaque départ de l’algorithme à la variable « i »
+  - (2)Programme
+  - Choisir un éditeur de codes un langage de programmation (Python ou C)
+  - Créer le masque de saisie
+  - Déclarer la variable « Tableau » les variables « ville » et « température » la variable qui identifie le plus petit élément « i »
+  - Identifier le plus petit élément dans la rubrique « température »
+  - Écrire des instructions qui recherchent le plus petit élément et le place à la position voulue (tri par sélection)
+  - Écrire la boucle principale qui identifie le point de départ du premier élément, puis le second jusqu’à l’avant dernier la boucle secondaire qui, à partir du point de départ mouvant, recherche quel est le plus petit élément jusqu’à la fin du tableau des instructions qui permuttent deux éléments consécutifs (tri à bulles)
+  - Attribuer la valeur « Vrai » à la variable « i » dès qu’une seule permutation est faite
+  - Remettre à « Faux » à chaque tour de la boucle principale
+  - Relancer la boucle principale, et pour cela donner la valeur «Vrai » au tout départ de l’algorithme à la variable « i »
+  - Exécuter le programme
+  - Corriger les erreurs de syntaxe
+  - Tester le programme avec quelques éléments
+  - Corriger les erreurs de logique
+  - Quitter le programme
+- evaluation_items: Exemples d’Items a) Différencier le tri par sélection du tri à bulles. b) Montrer l’importance de la boucle principale
+- evaluation_situation: dans un algorithme de recherche Des bruits courent selon lesquels les habitants du village Kayi ont beaucoup d’enfants par famille. Dans le souci de vérifier et de planifier les naissances, une enquête a été diligentée dans 7 familles du village, dont voici les résultats dans le diagramme ci-après : Si on sait que les 6 familles qui ont chacune 3 enfants représentent 90° sur le diagramme ci-contre : 1. Représenter les données dans un tableau d’effectifs 2. Écrire un algorithme qui trie en ordre de grandeur croissante les données du tableau
+
+### MTIC4.10 — Fonctions et Procédures
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: fonctions et procédures 2e-HUM ; cours fonctions et procédures 2e année des Humanités (4e secondaire) RDC ; exercices fonctions et procédures 2e-HUM ; fonctions et procédures.
+- savoirs_essentiels: Fonctions et procédures.
+- competence: Traiter des situations faisant appel à : Fonctions et procédures.
+- exemple_situation: Les ouvriers de l’institut de la Gombe doivent labourer 432 m² du jardin scolaire de manière égale, mais quatre ouvriers sont absents. L’enseignant de mathématiques de la 2e année des humanités scientifiques de l’école demande à ses élèves de trouver : a) le nombre d’ouvriers commis à ce travail, sachant que suite à ces quatre absences chacun d’eux devra labourer 9m² en plus. b) deux nombres dont la somme est 4 et le produit -192 et d’en déduire le nombre d’ouvriers. Les élèves sollicitent le concours de leur enseignant des TIC de 2e année des humanités scientifiques pour automatiser la procédure de résolution de cette équation. En classe, l’enseignant des TIC leur demande d’écrire une fonction qui retourne les racines d’une équation du second degré et qui donne la somme et le produit des racines automatiquement et qui détermine le nombre d’ouvriers commis à ce travail.
+- activites_eleve:
+  - (1) Algorithmique
+  - Restituer la définition des concepts : procédure, programme appelant, fonction, argument, paramètre la forme générale de l’équation du second degré la formule du discriminant Δ et des racines x1, x2 la formule qui détermine la somme et le produit des racines
+  - Nommer la procédure les fonctions racines « RX1, RX2, RX » la fonction « Delta » la fonction « SommeRacines » la fonction « ProduitRacines »
+  - Déclarer les variables a, b, c, x1, x2, S, P, Δ
+  - Écrire la fonction qui calcule la valeur de Δ
+  - Afficher la valeur de Δ
+  - Écrire la fonction qui calcule les valeurs des racines x1, x2
+  - Appeler la fonction « Delta » la fonction qui calcule les racines x1 et x2
+  - Afficher les valeurs des racines x1, x2
+  - Écrire la fonction « SommeRacines » la fonction « ProduitRacines »
+  - Appeler la fonction « SommeRacines » la fonction « PorduitRacines »
+  - Afficher les valeurs de S et P
+  - (2) Programme
+  - Choisir un éditeur des codes (Notepad et / ou Bloc Note) un langage de programmation (Python ou C)
+  - Créer le masque de saisie
+  - Nommer la procédure la fonction « RESFonctionseconddegré » la fonction « Delta » la fonction « SommeRacines », qui calcule la somme S des racines la fonction « ProduitRacines », qui calcule le produit P des racines
+  - Déclarer les variables a, b, c, x1, x2, S, P, Δ
+  - Écrire la fonction qui calcule la valeur de Δ
+  - Afficher la valeur de Δ
+  - Écrire la fonction qui calcule les valeurs des racines x1, x2
+  - Appeler la fonction « Delta » la fonction qui calcule les racines x1 et x2
+  - Afficher les valeurs des racines x1, x2
+  - Écrire la fonction « SommeRacines » la fonction « ProduitRacines »
+  - Appeler la fonction « SommeRacines » la fonction « ProduitRacines »
+  - Afficher les valeurs de S et P
+  - Exécuter le programme
+  - Corriger les erreurs de syntaxe
+  - Tester le programme avec quelques données
+  - Corriger les erreurs de logique
+  - Quitter le programme
+  - Arrêter l’ordinateur
+- evaluation_items: a) Définir une procédure. b) Différencier une procédure d’une fonction.
+- evaluation_situation: Pour mieux faire comprendre à ses élèves les relations entre les nombres trigonométriques d’angles associés, l’enseignant TUMI de la 2e année des humanités scientifiques leur fait observer le cercle trigonométrique ci-contre. Sachant que deux angles sont associés si leur somme ou leur différence vaut 0°, 90° ou 180°. L’enseignant demande à ses élèves d’écrire un algorithme qui exprime le sinus et le cosinus de chacun de ces angles en fonction du sinus ou du cosinus de AÔE.;
+
+### MTIC4.11 — Fichiers de données
+- type: matrice_programme | niveau: 2e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: fichiers de données 2e-HUM ; cours fichiers de données 2e année des Humanités (4e secondaire) RDC ; exercices fichiers de données 2e-HUM
+- savoirs_essentiels: Fichiers de données
+- competence: Traiter des situations faisant appel à : Fichiers de données.
+- exemple_situation: Le préfet du Collège Cyprien à Kinshasa éprouve d’énormes difficultés à gérer son carnet d’adresses du personnel et sa mise à jour chaque fois qu’un membre du personnel change des coordonnées. Pour résoudre ce problème, il sollicite l’enseignant des TIC de la 2e année des humanités scientifiques pour une solution informatique. Ce dernier, profitant de sa leçon sur les fichiers de données, demande à ses élèves d’écrire un programme qui gère un carnet d’adresses.
+- activites_eleve:
+  - Restituer la définition des concepts : fichiers, périphériques à mémoire de masse, enregistrements, fichier texte, fichier binaire, structure, accès séquentiel, accès direct, accès indexé
+  - Énumérer les deux types de fichiers
+  - Différencier un fichier texte d’un fichier binaire
+  - Indiquer l’importance d’un fichier de données
+  - Déclarer le nom du fichier « CarnetAdresse » la structure du fichier : nom (chaine de caractère), prénom
+  - (chaine de caractères), Numéro téléphone (numérique), E-mail
+  - (chaine de caractères : alphanumérique)
+  - Écrire le fichier sur disque
+  - Ouvrir le fichier en écriture
+  - Enregistrer les données dans le fichier
+  - Tester la fin du fichier
+  - Fermer le fichier
+  - Ouvrir le fichier en lecture
+  - Lire les données
+  - Tester la fin du fichier
+  - Fermer le fichier
+- evaluation_items: a) Citer les deux types de fichiers. b) Différencier l’accès séquentiel de l’accès direct. c) Montrer l’importance d’un fichier de données.
+- evaluation_situation: Pour permettre à l’Institut Lokolanza de Pweto dans le Haut-Lomami d’automatiser la gestion des « Palmares » de son école, l’enseignant des TIC de la 2e année des humanités scientifiques demande à ses élèves d’écrire un programme qui crée et recherche les données dans un fichier, les résultats scolaires des élèves pour les cinq dernières années. Il met à leur disposition les données manuelles des fiches centralisatrices des résultats des années 2014 à 2018, présentées dans le tableau suivant le modèle ci-dessous : Noms Année Classe Pourcentage Mention KENZEK KAMBEMBO 2014 2014 3ie H.Sc. 3ie H.Sc. 65% 48% Passe Double
