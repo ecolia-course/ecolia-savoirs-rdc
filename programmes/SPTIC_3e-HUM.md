@@ -1,0 +1,1213 @@
+---
+layout: default
+title: "Sciences physiques, technologie et TIC — 3e année des Humanités (5e secondaire) — Humanités scientifiques"
+description: "Programme officiel RDC : Sciences physiques, technologie et TIC — 3e année des Humanités (5e secondaire) — Humanités scientifiques. Matrices : savoirs essentiels, compétence, situation, activités, évaluation."
+titre: "Sciences physiques, technologie et TIC — 3e année des Humanités (5e secondaire) — Humanités scientifiques"
+matiere: Sciences physiques, technologie et TIC
+pays: RDC
+langue: fr
+niveau: 3e-HUM
+option: Humanités scientifiques
+type_contenu: "programme officiel (matrices : savoirs essentiels, compétence, situation, activités, évaluation)"
+base: programme_officiel
+source: "Programme éducatif officiel RDC (MEPST / DIPROMAD), mis en forme par ECOLIA — https://ecolia-course.pages.dev"
+nb_matrices: 40
+---
+
+# Sciences physiques, technologie et TIC — 3e année des Humanités (5e secondaire) — Humanités scientifiques
+
+Chaque bloc `###` est autonome : il correspond à une matrice du programme officiel (code officiel dans le titre).
+Contenu repris du programme ; aucune correction ni résolution n'y est ajoutée.
+
+## Index
+
+- `MSPC5.1` Concentration d’une solution
+- `MSPC5.2` Préparation des solutions titrees
+- `MSPC5.3` Préparation des solutions titrees
+- `MSPC5.4` Théorie sur les acides et les bases
+- `MPC5.5` Hydrolyse
+- `MSPC5.6` pH DES SOLUTIONS D’ELECTROLYTES
+- `MSPC5.7` pH DES SOLUTIONS D’ELECTROLYTES
+- `MSPC5.8` Solubilité et produit de solubilité
+- `MSPC5.9` Métallurgie
+- `MSPC5.10` Minerais et alliages
+- `MSPC5.11` Minerais et alliages
+- `MSPC5.13` Substances naturelles
+- `MSPC5.14` Stéréochimie
+- `MSP5.1` Interactions entre corps electrises
+- `MSP5.2` Champ électrique
+- `MSP5.3` Différence de potentiel, énergie et puissance électriques
+- `MSP5.4` Condensateurs électriques
+- `MSP5.5` Notion de courant électrique et de quantité d’électricité
+- `MSP5.6` Résistance électrique
+- `MSP5.7` Loi d’ohm et loi de joule
+- `MSP5.8` Quelques appareils de mesure électrique
+- `MSP5.9` Couplages des résistances électriques
+- `MSP5.10` Générateurs et récepteurs électriques
+- `MSP5.11` Loi d’ohm généralisée et loi de pouillet
+- `MSP5.12` Groupement des générateurs identiques
+- `MSP5.14` Aimants
+- `MSP5.15` Champ magnétique terrestre
+- `MSP5.16` Champ magnétique produit par un courant
+- `MSP5.17` Loi de laplace
+- `MSP5.18` Action d’un courant sur un courant
+- `MSP5.19` Force électromotrice d’induction
+- `MSP5.20` Passage du courant dans les gaz
+- `MTIC5.1` Généralités sur les bases de données
+- `MTIC5.2` Les requêtes
+- `MTIC5.3` Les formulaires
+- `MTIC5.4` Les états
+- `MTIC5.5` Intelligence artificielle
+- `MTIC5.6` Apprentissage automatique
+- `MTIC5.7` ALGORITHME DE RECHERCHE MinMax
+- `MTIC5.8` Algorithmes appliqués en math, svt et spttic
+
+---
+### MSPC5.1 — Concentration d’une solution
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: concentration d’une solution 3e-HUM ; cours concentration d’une solution 3e année des Humanités (5e secondaire) RDC ; exercices concentration d’une solution 3e-HUM ; modes d’expressions de la concentration
+- savoirs_essentiels: Modes d’expressions de la concentration
+- competence: Traiter des situations faisant appel à : Modes d’expressions de la concentration.
+- exemple_situation: Lors des préparatifs du concours scolaire de chimie dans la ville Province de Kinshasa, l’enseignant John Kayembe de l’EDAP/UPN, présente à ses élèves de la 3e scientifique cinq produits identifiés ci- dessous : Humex, Neo-Codéon, Troprec, Dexir et Clarix. Sur les étiquettes de ces produits, il est inscrit la concentration du sucre présent dans chaque sirop. Sachant qu’une cuillerée à café contient environ 5 ml de liquide, l’’enseignant demande à ses élèves de déterminer le sirop le plus sucré (concentré) et la quantité de sucre contenu dans deux cuillerées à café de chaque produit.
+- activites_eleve:
+  - (1) Concentration d’une gamme de sirop
+  - Observer les étiquettes de différents produits
+  - Ressortir les données notées sur chaque étiquette
+  - Comparer ces différentes concentrations
+  - Déterminer le sirop le plus sucré
+  - Calculer La quantité de sucre contenu dans deux cuillerées à café de chaque produit
+  - (2) Concentration d’une solution
+  - Restituer la définition d’une solution
+  - Énumérer les constituants d’une solution
+  - Citer et expliquer les types de solution
+  - Restituer la définition de la concentration
+  - Citer les différents modes d’expression d’une concentration expliquer
+  - Établir les relations mathématiques entre certains modes d’expressions de la concentration
+- evaluation_items: • Définir : a) une solution b) un soluté c) un solvant • Etablir les relations qui existent entre différents modes d’expression de la concentration
+- evaluation_situation: Détermination de la teneur du sel dans quelques aliments vendus à Kinshasa
+
+### MSPC5.2 — Préparation des solutions titrees
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: préparation des solutions titrees 3e-HUM ; cours préparation des solutions titrees 3e année des Humanités (5e secondaire) RDC ; exercices préparation des solutions titrees 3e-HUM ; préparation d’une solution titrée par dilution
+- savoirs_essentiels: Préparation d’une solution titrée par dilution
+- competence: Traiter des situations faisant appel à : Préparation d’une solution titrée par dilution.
+- exemple_situation: Le laboratoire du collège St Cyprien vient de réceptionner un lot de produits chimiques parmi lequel on trouve l’acide sulfurique commercial (98% et d=1.96). A cette concentration, ce produit est dangereux. C’est ainsi qu’en prévision des manipulations ultérieures, l’enseignant des sciences physiques, M. Rodrigue Lutumba, amène ses élèves de la 3e année des humanités scientifiques au laboratoire de chimie, les regroupe et leur demande de préparer 500ml de la solution d’acide sulfurique décinormale partant de la solution commerciale. Ils devront aussi décrire la démarche scientifique suivie.
+- activites_eleve:
+  - (1) Préparation de la solution de H2SO4 décinormale
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions)
+  - Réunir le matériel et les produits
+  - Calculer la concentration de l’acide sulfurique commercial le volume précis d’acide sulfurique commercial à prélever
+  - Prélever le volume précis d’acide sulfurique commercial
+  - Verser une quantité d’eau dans un ballon jaugé de 500 ml
+  - (la moitié du ballon)
+  - Ajouter la quantité d’acide sulfurique prélevé dans le ballon jaugé contenant de l’eau
+  - Secouer le mélange
+  - Ajouter de l’eau dans le ballon jaugé jusqu’au trait de jauge
+  - Fermer hermétiquement le ballon à l’aide d’un bouchon
+  - Étiqueter la solution
+  - (2) Dilution
+  - Restituer la définition de la dilution
+  - Schématiser une dilution
+  - Élaborer les formules relatives à la dilution
+  - Expliquer le cas de mélange des solutions de même nature et en donner les formules le cas de mélange des solutions antagonistes et en donner les formules
+- evaluation_items: • Définir la dilution • Schématiser la dilution • A 20 ml d’une solution de H2SO4 0.2 M, on ajoute 80 ml d’eau distillée. Calculer la normalité de la solution obtenue.
+- evaluation_situation: Préparation d’une solution de HCl 0.1 M En prévision des manipulations sur les titrages volumétriques, l’enseignant des sciences physiques de l’institut Ebenga, demande à ses élèves de 3e année des humanités scientifiques de préparer un litre d’acide chlorhydrique déci molaire à partir d’une solution commerciale de HCl (37% et d=1.19).
+
+### MSPC5.3 — Préparation des solutions titrees
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: préparation des solutions titrees 3e-HUM ; cours préparation des solutions titrees 3e année des Humanités (5e secondaire) RDC ; exercices préparation des solutions titrees 3e-HUM ; préparation d’une solution titrée par pesée (solides)
+- savoirs_essentiels: Préparation d’une solution titrée par pesée (Solides)
+- competence: Traiter des situations faisant appel à : Préparation d’une solution titrée par pesée.
+- exemple_situation: Le laboratoire de l’Institut Bobokoli de Kinshasa / Binza s’approvisionne chaque trimestre en produits chimiques. Pour ce 1er trimestre, la majorité des produits réceptionnés était des solides (cas de NaOH…). En prévision des utilisations ultérieures, l’enseignant des sciences physiques de la 3e scientifique regroupe ses élèves au laboratoire et leur demande de préparer une solution titrée de soude caustique. Ils doivent aussi décrire la démarche scientifique suivie.
+- activites_eleve:
+  - Rassembler le matériel et les produits nécessaires
+  - Déterminer par calcul.la quantité de NaOH en utilisant la formule m = M x Mm x v(L) où m = masse de soluté (g)
+  - M = Molarité (mol.L-1)
+  - Mm = masse moléculaire de
+  - NaOH
+  - V = Volume du solvant (L)
+  - Peser la quantité de NaOH déterminée en se servant d’un verre de montre.
+  - verser de l’eau distillée dans un ballon jaugé jusqu’au 1/3 (tiers) de son volume
+  - Placer un entonnoir au goulot du ballon jaugé
+  - Déverser la quantité de NaOH pesé dans l’entonnoir
+  - Asperger de l’eau sur le NaOH qui se trouve sur le verre de montre et dans l’entonnoir, il se dissout et entre dans le ballon jaugé Secouer le ballon jaugé pour homogénéiser la solution
+  - Ajouter de l’eau distillée jusqu’au trait de jauge
+  - Fermer hermétiquement le ballon par un bouchon
+  - Etiqueter la solution
+  - Restituer la définition d’une solution titrée
+  - Citer les deux modes de préparation d’une solution
+- evaluation_items: • Définir une solution titrée • Citer les deux modes de préparations d’une solution titrée
+- evaluation_situation: Préparation d’une solution déci molaire de KOH à partir de KOH commercial (45 %, d= 2.04 g/cm3) au laboratoire des sciences physiques.
+
+### MSPC5.4 — Théorie sur les acides et les bases
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: théorie sur les acides et les bases 3e-HUM ; cours théorie sur les acides et les bases 3e année des Humanités (5e secondaire) RDC ; exercices théorie sur les acides et les bases 3e-HUM ; concept acide et base
+- savoirs_essentiels: Concept acide et base
+- competence: Traiter des situations faisant appel à : Concept acide et base.
+- exemple_situation: En visite guidée au laboratoire de l’Office Congolais de Contrôle de Kinshasa, les élèves de la 3e année des humanités scientifiques du collège Saint Laurent constatent que les produits chimiques sont rangés selon leurs fonctions chimiques. En attirant l’attention des élèves sur les rayons contenant les acides et les bases, leur enseignant des sciences physiques regroupe lesdits élèves et leur demande d’observer attentivement les produits, de distinguer les acides des bases et d’expliquer leurs caractéristiques respectives.
+- activites_eleve:
+  - (1) Concepts acide et base
+  - Restituer la définition d’un acide selon Arrhenius,
+  - Bronsted-Lowry et Lewis la définition d’une base selon Arrhenius,
+  - Bronsted-Lowry et Lewis
+  - Établir le lien entre les différents concepts
+  - Énumérer les insuffisances de la théorie d’ Arrhenius
+  - Écrire les équations de dissociation des acides et des bases selon Arrhenius les équations d’échange de proton selon la théorie de Bronsted-Lowry
+  - (2)
+  - (3) Couple acide-base conjuguée
+  - Expliquer la notion de couple acide-base conjugée selon la théorie de Bronsted-Lowry un amphotère la réaction acide-base ou réaction de protolyse
+  - Schématiser la réaction de protolyse
+  - Identifier les couples acide et base conjuguée dans une équation de protolyse
+  - Expliquer la force relative des acides et des bases
+- evaluation_items: • Définir un acide selon Lewis et une base selon Arrhenius. • Ecrire les équations de dissociation des acides et des bases ci- dessous selon Arrhenius : HCl, H3PO4, Ca(OH)2, KOH
+- evaluation_situation: Dresser un répertoire des acides et des bases au laboratoire des sciences physiques et les classer selon leur force d’acidité ou de basicité croissant.
+
+### MPC5.5 — Hydrolyse
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: MPC | base: programme_officiel
+- requetes_cibles: hydrolyse 3e-HUM ; cours hydrolyse 3e année des Humanités (5e secondaire) RDC ; exercices hydrolyse 3e-HUM ; sels et hydrolyse
+- savoirs_essentiels: Sels et Hydrolyse
+- competence: Traiter des situations faisant appel à : Sels et Hydrolyse.
+- exemple_situation: Le Recteur du collège St Joseph à Kinshasa achète une boite de carbonate de sodium (Na2CO3) pour les travaux de nettoyage dans son école. Il est étonné de constater que la boite porte une étiquette sur laquelle il est écrit : « évitez tout contact avec les yeux », et pourtant ce produit est un sel. Pour en savoir plus, il remet ledit produit à son professeur des sciences physiques. Ce dernier à son tour, regroupe ses élèves de la 3e année des humanités scientifiques, leur remet un échantillon du produit et leur demande de déterminer la nature chimique de sa solution aqueuse. Ils devront aussi décrire la démarche scientifique suivie.
+- activites_eleve:
+  - 1. Détermination de la nature de la solution aqueuse de Na2CO3
+  - Rassembler le matériel
+  - Prélever un échantillon de Na2CO3
+  - Dissoudre l’échantillon de Na2CO3 dans l’eau
+  - Plonger le papier indicateur universel de pH dans la solution aqueuse de Na2CO3
+  - Lire le pH de la solution
+  - Dire la nature de la solution aqueuse de Na2CO3
+  - Expliquer la démarche de la manipulation
+  - 2. Notion d’hydrolyse
+  - Restituer la définition de l’hydrolyse
+  - Énumérer les types de sels et leurs formules générales représentatives
+  - Déterminer pour chaque type de sel : l’équation d’hydrolyse, la nature de la solution aqueuse, la constante d’hydrolyse
+  - Expliquer le degré d’hydrolyse
+  - Établir la relation entre la constante d’hydrolyse et le degré d’hydrolyse
+  - Citer les facteurs qui influencent l’hydrolyse
+- evaluation_items: . Exemples d’items • Définir l’hydrolyse et le degré d’hydrolyse • Écrire l’équation d’hydrolyse de CH3COONa
+- evaluation_situation: . Situation similaire à traiter Détermination de la nature chimique de la solution aqueuse de NH4Cl
+
+### MSPC5.6 — pH DES SOLUTIONS D’ELECTROLYTES
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: ph des solutions d’electrolytes 3e-HUM ; cours ph des solutions d’electrolytes 3e année des Humanités (5e secondaire) RDC ; exercices ph des solutions d’electrolytes 3e-HUM ; ph des acides et des bases
+- savoirs_essentiels: pH des acides et des bases
+- competence: Traiter des situations faisant appel à : pH des acides et des bases.
+- exemple_situation: Dans le jardin potager du lycée de Kimwenza, deux platesbandes apparemment identiques ont été aménagées par Madame Lucie Mbuyi et ses élèves de 3e année des humanités scientifiques en deux endroits différents (l’un, à côté de la rivière et l’autre à 5 m d’une poubelle) où sont cultivées des amarantes. Ces cultures présentent une croissance inégale alors qu’elles reçoivent la même quantité d’eau d’arrosage et les mêmes rayonnements solaires. Théoriquement, cette inégalité de croissance serait attribuée au pH du sol. Madame Lucie recourt à son collègue de chimie, qui à son tour regroupe ses élèves pour mesurer et comparer le pH du sol de ces deux plates-bandes. Ils devront aussi proposer une solution à ce problème.
+- activites_eleve:
+  - (1) Détermination de pH des échantillons du sol
+  - Visiter le jardin potager
+  - Observer la croissance de différentes plantes.
+  - Prélever un échantillon de sol de chaque plate-bande.
+  - Ajouter de l’eau distillée dans l’échantillon de sol
+  - Filtrer le mélange
+  - Déterminer le pH de ces échantillons à l’aide d’un pH-mètre
+  - (Méthode potentiométrique) et à l’aide d’un papier- pH
+  - (Méthode colorimétrique).
+  - Noter et comparer les mesures.
+  - Déterminer la qualité du sol par rapport aux normes
+  - Proposer une solution
+  - (2) Notion de pH de solutions d’électrolytes
+  - Restituer la définition du pH et du pOH
+  - Ecrire l’expression mathématique du pH et du pOH
+  - Déduire la concentration des ions H3O+ et OH- respectivement à partir du pH et du pOH
+  - Préciser la variation de l’échelle de pH
+  - Déterminer les formules de pH d’un acide fort et d’une base forte les formules de pH d’un acide faible et d’une base faible
+  - Calculer le pH d’une solution d’un acide et d’une base
+- evaluation_items: • Quel est le pH d’une solution de : a) NH4OH 0,2 M Kb de NH3 = 1,8x10-5 b) H2SO4 décimolaire c) Compléter le tableau suivant : [H3O+] (mol.L-1) [OH-] (mol.L-1) pH Caractère acide, neutre ou basique 10-10 - - 10-2 - - 7 10-7 - - 5.10-3
+- evaluation_situation: Détermination du pH des plates-bandes d’épinards qui ont connu une utilisation de longue durée d’engrais chimiques (NPK) dans le quartier Loma à Mbanza-Ngungu,
+
+### MSPC5.7 — pH DES SOLUTIONS D’ELECTROLYTES
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: ph des solutions d’electrolytes 3e-HUM ; cours ph des solutions d’electrolytes 3e année des Humanités (5e secondaire) RDC ; exercices ph des solutions d’electrolytes 3e-HUM ; ph des sels et mélanges tampons
+- savoirs_essentiels: pH des sels et mélanges tampons
+- competence: Traiter des situations faisant appel à : pH des sels et des mélanges tampons.
+- exemple_situation: Après avoir réalisé quelques manipulations sur la mesure du pH de certaines boissons (Coca-cola, jus de citron, de tomates, jus d'ananas, de lait, vinaigre, …), Monsieur Kazadi enseignant à l'institut Kitumaini conduit ses élèves à déterminer le pH des solutions salines et tamponnées à l’aide d’un pH-mètre et d’un papier indicateur. Il regroupe ainsi ses élèves en sous-groupes de la manière suivante : 1er groupe : déterminer le pH d’une solution de NaCl (sel d'acide fort et de base forte) 2e groupe : déterminer le pH d’une solution de NH4Cl (sel d'acide fort et de base faible) 3e groupe : déterminer le pH d’une solution de CH3COONa (sel d'acide faible et de base forte) 4e groupe : déterminer le pH d’une solution de CH3COONH4 (sel d'acide faible et de base faible) 5e groupe : déterminer le pH du sang (solution tamponnée)
+- activites_eleve:
+  - 1. Solutions salines
+  - Utiliser un papier indicateur ou pH-mètre dans la détermination du pH des différentes manipulations
+  - Indiquer la nature de chaque solution saline après la détermination de pH
+  - Énumérer les types des sels
+  - Déterminer les formules de calcul du pH pour chaque type de sel
+  - Calculer le pH des solutions salines
+  - 2. Solutions tamponnées
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions de l’élève)
+  - Restituer la définition d'une solution tampon
+  - Calculer le pouvoir tampon
+  - Énumérer les types de solutions tampon
+  - Calculer le pH des solutions tampon
+  - Expliquer l’importance des solutions tampon
+  - Préparer des solutions tampon
+- evaluation_items: 1. Exemple d'items • Définir une solution tampon • Donner la formule du pouvoir tampon • Calculer le pH d’une solution centimolaire de NaCl 2. Situation similaire à traiter Détermination du pH du sang humain à l’aide d’un pH-mètre ou d’un papier indicateur universel
+
+### MSPC5.8 — Solubilité et produit de solubilité
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: solubilité et produit de solubilité 3e-HUM ; cours solubilité et produit de solubilité 3e année des Humanités (5e secondaire) RDC ; exercices solubilité et produit de solubilité 3e-HUM
+- savoirs_essentiels: Solubilité et produit de solubilité
+- competence: Traiter des situations faisant appel à : solubilité et produit de solubilité.
+- exemple_situation: Monsieur Marcel apprend le métier de peintre. Il est sollicité pour la première fois à mettre de la chaux aux murs de l’école où étudie son enfant Sifa de la 3e des humanités scientifiques. En mélangeant la chaux et l’eau dans un sceau, il se rend compte qu’une quantité de chaux s’est dissoute tandis qu’une autre s’est déposée au fond. Déconcerté par cette situation, il fait appel à l’enseignant des sciences physiques de l’école. Ce dernier à son tour, regroupe ses élèves de la 3e des humanités scientifiques leur demande d’expliquer ce phénomène et de proposer une solution à Monsieur Marcel pour qu’il continue son travail.
+- activites_eleve:
+  - (1) Solubilité
+  - Observer le mélange
+  - Expliquer la raison de l’existence d’un dépôt solide de chaux
+  - Ajouter de l’eau jusqu’à la dissolution totale de la chaux
+  - Restituer la définition de la solubilité
+  - Écrire l’expression quantitative de la solubilité le symbole et l’unité de la solubilité
+  - Déterminer la formule de la solubilité
+  - Calculer la solubilité d’un composé
+  - (2) Produit de solubilité
+  - Restituer la définition du produit de solubilité
+  - Écrire l’expression du produit de solubilité le symbole du produit de solubilité
+  - Calculer le produit de solubilité d’un composé
+  - Énumérer les trois types de solutions ( insaturée, saturée et sursaturée
+  - Établir la relation entre la solubilité et le produit de solubilité
+  - Expliquer les facteurs qui influencent l’équilibre de précipitation
+- evaluation_items: - Écrire l’expression quantitative de la solubilité et produit de solubilité - Quelle est la relation entre solubilité et produit de solubilité - Qu’entendez –vous par solution saturée ?
+- evaluation_situation: Dissoudre séparément dans l’eau pure les substances suivantes : NaCl, AgNO3 , I2 et interpréter leur solubilité.
+
+### MSPC5.9 — Métallurgie
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: métallurgie 3e-HUM ; cours métallurgie 3e année des Humanités (5e secondaire) RDC ; exercices métallurgie 3e-HUM ; généralités sur la métallurgie, modes d’extraction et sortes de minera
+- savoirs_essentiels: Généralités sur la métallurgie, modes d’extraction et sortes de minerais
+- competence: Traiter des situations faisant appel à : Généralités sur la métallurgie, modes d’extraction et sortes de minerais Concept acide et base.
+- exemple_situation: En prévision de la leçon sur la métallurgie, les élèves de la 3e scientifique de l’institut Umoja de Kolwezi sous l’encadrement de leur enseignant des sciences physiques, effectuent une visite guidée dans la mine de Mutanda Mining. Après un bref mot d’accueil du guide de la mine, ce dernier leur fait visiter les différentes installations du site. A l’issue de cette visite, les élèves devront découvrir et décrire les étapes et la démarche scientifique suivies dans le traitement d’un minerai jusqu’à l’obtention d’un métal.
+- activites_eleve:
+  - Concepts de base
+  - Restituer la définition de : métallurgie, minerai, gisement…
+  - Citer les sortes de minerais les gisements et minerais de la RDC
+  - Énumérer les types de métallurgie
+  - Citer et expliquer les étapes de la métallurgie les deux modes d’extraction des minerais
+  - Énoncer le principe d’enrichissement d’un minerai.
+- evaluation_items: - Définir la métallurgie - Citer les deux modes d’extraction des minerais - Énumérer les types de métallurgie
+- evaluation_situation: Faire la prospection du gisement de l’or de Salamabila au Maniema en RD Congo.
+
+### MSPC5.10 — Minerais et alliages
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: minerais et alliages 3e-HUM ; cours minerais et alliages 3e année des Humanités (5e secondaire) RDC ; exercices minerais et alliages 3e-HUM ; généralités sur les métaux et les alliages
+- savoirs_essentiels: Généralités sur les métaux et les alliages
+- competence: Traiter des situations faisant appel à : Généralités sur les métaux et les alliages.
+- exemple_situation: En visite guidée dans les installations du traitement du cuivre de la GECAMINES à Lubumbashi, les élèves de la 3e année des humanités scientifiques de l’institut Kiwele sont émerveillés par les différentes transformations que subit le minerai. A la fin de la visite, leur enseignant des sciences physiques les regroupe et leur demande d’énumérer les différents phénomènes observés, de les expliquer partant des propriétés des métaux et de faire la monographie du cuivre.
+- activites_eleve:
+  - (1) Généralités sur les métaux et alliages
+  - Restituer la définition d’un métal et de la liaison métallique
+  - Distinguer un métal vrai d’un métal de transition
+  - Expliquer la structure cristalline des métaux
+  - Énumérer les propriétés des métaux
+  - Reproduire la définition des alliages
+  - Citer les types d’alliages les propriétés des alliages.
+  - (2) Monographie sur les métaux : Cu, U, Co, Au,
+  - Présenter le métal
+  - Préciser l’état naturel (minerais) du métal
+  - Expliquer la métallurgie du métal
+  - Énumérer les propriétés (physiques, mécaniques et chimiques) du métal les alliages (si possible) du métal
+  - Citer les usages du métal
+- evaluation_items: • Énumérer les propriétés mécaniques des métaux • Définir un métal • Donner les usages du cuivre
+- evaluation_situation: Demander aux élèves de faire des recherches sur la toxicité de l’uranium à l’internet sur base de malformation congénitale constatée dans la ville de Likasi dans le Haut- Katanga.
+
+### MSPC5.11 — Minerais et alliages
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: minerais et alliages 3e-HUM ; cours minerais et alliages 3e année des Humanités (5e secondaire) RDC ; exercices minerais et alliages 3e-HUM ; coltan diamant
+- savoirs_essentiels: COLTAN DIAMANT
+- competence: Traiter des situations faisant appel à : Coltan.
+- exemple_situation: La RD Congo connait depuis plusieurs années, une exploitation de Coltan dans les provinces du Maniema et du Sud- Kivu. Pour lier la théorie à la pratique, l’enseignant des sciences physiques de l’Institut Musuku de Kalima dans le Maniema, amène ses élèves de la 3e année scientifiques sur un gisement artisanal de la place. Regroupés, les élèves doivent décrire le minerai, les modes d’extraction, les propriétés et les usages du coltan. La ville de Tshikapa dans le Kasaï connait depuis plusieurs années un accroissement de la population suite à l’exploitation artisanale du diamant. Ladite exploitation se fait de trois manières : sousmarine, à ciel ouvert et souterraine. Après une visite guidée dans une mine de diamant de Dibumba, l’enseignant des sciences physiques de l’EDAP Tshikapa, regroupe ses élèves de la 3e année scientifique et leur demande d’effectuer une monographie sur le diamant.
+- activites_eleve:
+  - Réaliser une descente sur terrain
+  - Visiter un gisement artisanal de coltan
+  - Résumer l’état naturel de coltan
+  - Décrire les modes d’extraction de coltan
+  - Donner les propriétés physiques de coltan les propriétés chimiques de coltan les usages de coltan
+  - Visiter une mine de diamant
+  - Décrire le diamant
+  - Donner l’état naturel de diamant
+  - Nommer les types de diamant
+  - Expliquer les modes d’exploitation de diamant
+  - Enumérer les propriétés chimiques de diamant les propriétés physiques de diamant
+  - Citer les usages de diamant
+- evaluation_items: a) Énumérer trois propriétés physiques de coltan b) Citer quelques usages du coltan c) Choisir la bonne réponse Les étapes d’un procédé minéralurgique de l’exploitation de coltan sont : 1. Fragmentation et séparation 2. Séparation et lixiviation 3. Lixiviation et fragmentation 4. Lixiviation et concassage 5. Aucune bonne réponse
+- evaluation_situation: Description de l’exploitation de l’or dans la mine de Durba / RD Congo. 5.12 MINERAIS ET ALLIAGES (1) Exemples d’items • Donner trois usages de diamant • Expliquer les modes d’exploitation de diamant (2) Situation similaire à traiter Le diamant est une de variétés cristallines naturelles du carbone. Il cristallise dans un système cubique. Décrire les différentes formes cristallines naturelles du carbone
+
+### MSPC5.13 — Substances naturelles
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: substances naturelles 3e-HUM ; cours substances naturelles 3e année des Humanités (5e secondaire) RDC ; exercices substances naturelles 3e-HUM ; glucides, lipides et protides
+- savoirs_essentiels: GLUCIDES, LIPIDES ET PROTIDES
+- competence: Traiter des situations faisant appel à : glucides, lipides et Protides.
+- exemple_situation: Le centre hospitalier de Mataba à Binza-Delvaux dans la commune de Ngaliema à Kinshasa, a l’habitude de distribuer des aliments aux enfants mal nourris. Voici la liste des aliments distribués au mois de septembre : sucre, farine de maïs, soja, huile OKI, arachides, lait NIDO, riz et huile de palme. Le médecin Directeur, demande au magasinier de classer ces aliments suivant les trois grands groupes alimentaires. N’ayant pas cette notion, il recourt à l’enseignant de sa fille Furaha qui, à son tour, regroupe ses élèves de la 3e année des humanités scientifiques, pour opérer cette classification. Ils devront réaliser ce classement, préciser le groupe alimentaire ainsi que ses avantages
+- activites_eleve:
+  - (1) Glucides
+  - Restituer la définition des glucides
+  - Ecrire la formule générale des glucides
+  - Classifier les types des glucides
+  - Nommer les glucides
+  - Enumérer les propriétés physiques des glucides les propriétés chimiques des glucides
+  - Expliquer les usages de quelques glucides
+  - (2) Lipides
+  - Restituer la définition des lipides
+  - Ecrire la formule générale des lipides
+  - Citer les types des lipides
+  - Nommer les lipides
+  - Enumérer les propriétés physiques des lipides les propriétés chimiques des lipides
+  - Décrire les usages des lipides
+  - (3) Protides
+  - Restituer la définition des protides
+  - Décrire - un acide aminé
+  - - une liaison peptidique
+  - Catégoriser les protides
+  - Enumérer les propriétés physiques des protides les propriétés chimiques des protides
+  - Déterminer les usages des protides
+- evaluation_items: a. L’amidon est un : 1. lipide 2. Glucide 3. Protide 4. Protide et lipide 5. Aucune bonne réponse b. Citer et expliquer les différentes catégories de protides
+- evaluation_situation: Dans le territoire de Malemba Nkulu, localité de Tuba, on a constaté une augmentation de cas de diabète du type II auprès des personnes âgées. L’enseignant des sciences physiques de l’institut Mapendano demande à ses élèves de 3e année des humanités scientifiques d’étudier la question et de proposer aux habitants de cette localité un régime alimentaire adapté.
+
+### MSPC5.14 — Stéréochimie
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: stéréochimie 3e-HUM ; cours stéréochimie 3e année des Humanités (5e secondaire) RDC ; exercices stéréochimie 3e-HUM ; stéréo-isomères
+- savoirs_essentiels: Stéréo-isomères
+- competence: Traiter des situations faisant appel à : Stéréo-isomères.
+- exemple_situation: L’enseignant Clément des sciences physiques en 3ème année scientifique à l’institut Nkenda Mitwe fait un rappel à ses élèves sur la notion d’isomérie étudiée en 2ème année. Ensuite, il leur fait remarquer le fait que les acides maléique et fumarique ont une même formule brute (C4H4O4 : acide but-2-ènedioique). Curieusement, ces deux acides ont des propriétés physiques et chimiques différentes. A titre d’exemple : par chauffage, l’acide maléique se déshydrate (déshydratation intramoléculaire) alors que l’acide fumarique ne se déshydrate pas. A ce sujet, il regroupe les élèves et leur demande d’expliquer la cause de cette différence de comportement entre les deux acides.
+- activites_eleve:
+  - (1) Formule des molécules actions)
+  - Écrire la formule développée de l’acide maléique la formule développée de l’acide fumarique
+  - Noter le rapprochement de deux groupements
+  - OH dans l’acide maléique l’éloignement de deux groupements OH dans l’acide fumarique
+  - Expliquer la déshydratation intramoléculaire de l’acide maléique la difficulté de déshydratation intramoléculaire de l’acide fumarique
+  - Énoncer la cause de la différence de propriétés entre les deux acides
+  - (2) Représentation spatiale des molécules organiques
+  - Représenter la géométrie autour de l’atome de carbone
+  - Décrire la représentation perspective la représentation de Cram la représentation de Newman la représentation de Fischer
+  - Restituer la définition de la stéréochimie et des stéréoisomères
+  - Citer les deux types de stéréo-isoméries
+  - (3) Isomérie de conformation
+  - Restituer la définition des isomères de conformation
+  - Décrire la conformation décalée et la conformation éclipsée : cas de l’éthane
+  - Interpréter l’aspect énergétique et l’inter conversion des conformations décalée et éclipsée
+  - Analyser la conformation chaise et la conformation bateau : cas du cyclohexane
+  - Expliquer l’aspect énergétique et l’inter conversion des conformations chaise et bateau
+  - (4) Isomérie de configuration
+  - Restituer la définition des isomères de configuration
+  - Citer les deux types d’isomères de configuration
+  - Expliquer le carbone asymétrique la chiralité les énantiomères les diastéréoisomères le mélange racémique
+  - Nommer les isomères de configuration
+  - Énumérer les applications des isomères de configuration
+- evaluation_items: • Définir la stéréochimie • Citer les deux types de stéréo-isomères • Donner la formule de structure de : cis-éthène-1,2-diol
+- evaluation_situation: Expliquer l’inactivité d’un mélange racémique 2. SCIENCES PHYSIQUES / PHYSIQUE
+
+### MSP5.1 — Interactions entre corps electrises
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: interactions entre corps electrises 3e-HUM ; cours interactions entre corps electrises 3e année des Humanités (5e secondaire) RDC ; exercices interactions entre corps electrises 3e-HUM ; loi fondamentale de l’électrostatique : loi de coulomb
+- savoirs_essentiels: Loi fondamentale de l’électrostatique : Loi de Coulomb
+- competence: Traiter des situations faisant appel à : Loi fondamentale de l’électrostatique : Loi de Coulomb.
+- exemple_situation: « L’intensité de la force électrostatique entre deux charges électriques est proportionnelle au produit de deux charges et inversement proportionnelle au carré de la distance entre elles ». [1] [2] L’enseignant de la 3e HSC précise que cette force est aussi directement proportionnelle à un facteur k = 1 4𝜋𝜀𝑜 (dans le vide et dans l’air) où k = 1 4𝜋𝜀𝑜𝜀𝑟 (dans tout autre milieu que l’air et le vide) et que 𝜀𝑜 = 1 36𝜋 ; il demande alors à ses élèves de déterminer la force de Coulomb dans : • le vide et dans l’air • un milieu autre que le vide
+- activites_eleve:
+  - Observer les deux figures
+  - Interpréter
+  - Déterminer la valeur numérique du facteur k dans le vide et dans l’air
+  - Nommer les facteurs 𝜀𝑜 et 𝜀𝑟
+  - Établir la relation mathématique qui définit l’interaction entre deux charges électriques q et q’
+- evaluation_items: 1. Énoncer la loi de Coulomb 2. Déterminer la signification physique des facteurs 𝜀𝑜 et 𝜀𝑟 3. Établir la relation qui définit la force coulombienne dans le vide et dans l’air 4. Déterminer la force qu’exercent entre elles deux charges de 1 C, distantes de 1 m dans le vide et dans l’air (le résultat laisse voir que l’on a rarement affaire à des charges de 1 C en électrostatique)
+- evaluation_situation: 1. L’enseignant des sciences physiques de la 3e année des H.SC. de la même école demande à ses élèves d’expliquer le phénomène par lequel lors du repassage de son uniforme, les poils de son bras placé proche de cet habit sont tendus. 2. Pour illustrer la décroissance de la force coulombienne en fonction de la distance, l’enseignant demande à ses élèves de considérer une charge de 1 C qui agit sur une autre charge de 2 C et de tracer un graphique sur un papier millimétré cette force en fonction de la distance. Échelle : - Distance : 1 m ⟺ 1 cm - Force : 109 N ⟺ 0,5 cm 1. Pour illustrer les phénomènes d’interaction entre deux corps électrisés, le professeur de la 3Ehsc demande à ses élèves de compléter le tableau ci-dessous en remplaçant le point d’interrogation par « attraction » ou « répulsion ». Charge 2 + - Charge 1 + ? ? - ? ? 2. Pour définir la force sous forme vectorielle, on introduit un vecteur unité 𝑢⃗ , dirigé de la charge q’ vers la charge q ; exprimer dans le vide la force 𝐹 que subit la charge q.
+
+### MSP5.2 — Champ électrique
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: champ électrique 3e-HUM ; cours champ électrique 3e année des Humanités (5e secondaire) RDC ; exercices champ électrique 3e-HUM ; notion de champ électrique et vecteur champ électrique
+- savoirs_essentiels: Notion de champ électrique et vecteur champ électrique
+- competence: Traiter des situations faisant appel à : Notion de champ électrique et vecteur champ électrique.
+- exemple_situation: Le professeur des sciences physiques de la 3è année HSC présente à ses élèves un matériel comprenant un fil isolant en soie, attaché à un support, une boule en moelle de sureau (substance molle d’un arbuste), une baguette d’ébonite, une peau de chat et leur demande de créer des charges électriques, de mettre en évidence l’existence d’un champ électrique et d’en définir la notion et les caractères.
+- activites_eleve:
+  - Observer la verticalité du fil
+  - Frotter la baguette d’ébonite contre la peau de chat
+  - Approcher la baguette frottée du fil vertical
+  - Observer la nouvelle position du fil
+  - Justifier
+  - Dire de quoi dépend la cause de répulsion de la boule, cause agissant sur une charge (q) de l’ébonite
+  - Formuler la relation entre 𝐹 (force), q(charge) et 𝐸⃗ (champ électrique
+  - Préciser les caractéristiques du vecteur 𝐸⃗
+  - Établir en vertu de la loi de coulomb :
+  - la norme, la direction, le sens et l’unité d’un champ électrique créé par une charge ponctuelle
+  - Définir une ligne de champ la région (2) où une charge (q) est soumise à la force électrique F (force de Coulomb)
+- evaluation_items: 1. Définir : a) le champ électrique b) la ligne de champ 2. Calculer l’intensité (valeur) du champ électrique E créé par une charge q du point A sur la charge q’ égale et de même signe située au point B à une distance r. Applications numériques : E=5 N/C; r = 2cm, q = 2.10-12 coulomb
+- evaluation_situation: Le professeur de la 3e HSC demande aux élèves de représenter vectoriellement le champ électrique radial créé (par une charge +q placée en A ) sur trois charges placées dans trois points de la circonférence d’un cercle dont A est le centre.
+
+### MSP5.3 — Différence de potentiel, énergie et puissance électriques
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: différence de potentiel, énergie et puissance électriques 3e-HUM ; cours différence de potentiel, énergie et puissance électriques 3e année des Humanités (5e secondaire) RDC ; exercices différence de potentiel, énergie et puissance électriques 3e-HUM
+- savoirs_essentiels: Différence de potentiel, énergie et puissance électriques
+- competence: Traiter des situations faisant appel à : Différence de potentiel, énergie et puissance électriques.
+- exemple_situation: Pour faire comprendre la notion de différence de potentiel électrique (ddp) ou tension à partir d’une analogie le professeur des sciences physiques demande à ses élèves de réaliser un montage hydraulique en reliant deux récipients (grosses bouteilles en plastique ou seaux transparents) à l’aide d’un tuyau contenant un petit robinet. Il leur demande d’en dégager la relation entre la ddp U, la résistance R et le courant I. Le prof leur demande enfin d’en déduire les notions de ddp, énergie et puissance dans un circuit électrique.
+- activites_eleve:
+  - Augmenter la résistance en fermant le robinet du tuyau reliant les deux récipients
+  - Verser l’eau dans les deux récipients de façon que son niveau ne soit pas le même dans les deux
+  - Calculer la différence de niveaux d’eau des deux récipients
+  - Réduire la résistance en ouvrant le robinet situé dans la jonction
+  - Décrire ce qui se passe
+  - Calculer la différence de niveaux d’eau après stabilité de celleci
+  - Dire à quoi est dû le courant entre les deux récipients de quoi dépend l’intensité du courant observé dans quelle mesure l’intensité du courant dépend des éléments trouvés précédemment
+  - Établir une relation mathématique entre l’intensité du courant, la ddp et la résistance.
+  - Réaliser un tableau qui associe les éléments fondamentaux du schéma de l’analogie hydrostatique à ceux du schéma de la réalité électrique.
+- evaluation_items: 1. Exemples d’items a) Déterminer les expressions mathématiques de la ddp, l’énergie et la puissance électrique et les unités physiques de ces grandeurs. b) L’intensité du champ électrique entre deux plaques parallèles est de 13 000N/C. Calculer l’énergie électrique d’une charge de 5,6.10-6 C déplacée sur une distance de 0,05 m. 2. Situation similaire à traiter Une charge q se déplace sur une ligne de champ entre deux plaques électriques parallèles portées aux potentiels V1 et V2. On demande de : a) ressortir la nécessité de la ddp électrique b) exprimer la force électrique agissant sur la charge q en chaque point de son trajet entre les deux plaques c) indiquer l’énergie électrique (travail de la force électrique) en fonction du champ électrique; et en fonction de la ddp entre les deux plaques. d) exprimer la puissance électrique
+
+### MSP5.4 — Condensateurs électriques
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: condensateurs électriques 3e-HUM ; cours condensateurs électriques 3e année des Humanités (5e secondaire) RDC ; exercices condensateurs électriques 3e-HUM
+- savoirs_essentiels: Condensateurs électriques
+- competence: Traiter des situations faisant appel à : Condensateurs électriques.
+- exemple_situation: Voulant prendre des dispositions pour suivre la finale de la coupe d’Afrique des Nations qui se déroulera dans 48 h,Pierre Kadima,élève en 3HS au Collège Saint Cyprien de Kinshasa,remarque que le poste téléviseur ne s’allume pas.Il se décide d’amener l’ appareil chez l’électronicien du quartier.Ce dernier, après avoir procéder à la vérification,fait cette déclation : « un condensateur est défectuex et qu’il faut procéder à son remplacement ».Le lendemain matin,il va voir son professeur des sciences physiques et lui pose les questions suivantes : - Qu’est-ce qu’un condensateur ? - Quel est son rôle dans un poste téléviseur ? Le professeur demande aux collègues de classe de Kadima de répondre à ces questions sous forme d’un devoir à domicile.
+- activites_eleve:
+  - Descendre dans un atelier de réparation des postes téléviseurs
+  - Observer les faits et gestes de l’électronicien
+  - Sélectionner les différents composants électroniques
+  - Identifier le condensateur
+  - Décrire
+  - Déterminer le rôle du condensateur la capacité du condensateur
+- evaluation_items: 1. Exemples d’items a) Définir un condensateur b) Donner le rôle d’un condensateur c) Enoncer les lois d’association des condensateurs d) Convertir 0,75 'c en F 2. Situation similaire à traiter Identifier d’autres appareils électriques qui comportent les condensateurs dans leurs compositions et en déterminer la capacité.
+
+### MSP5.5 — Notion de courant électrique et de quantité d’électricité
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: notion de courant électrique et de quantité d’électricité 3e-HUM ; cours notion de courant électrique et de quantité d’électricité 3e année des Humanités (5e secondaire) RDC ; exercices notion de courant électrique et de quantité d’électricité 3e-HUM ; notion de courant électrique et quantité d’électricité – effets du cou
+- savoirs_essentiels: Notion de courant électrique et quantité d’électricité – Effets du courant électrique
+- competence: Traiter des situations faisant appel à : Notion de courant électrique et quantité d’électricité – Effets du courant électrique.
+- exemple_situation: En classe, le professeur de sciences physiques de la 3ème année des HSC présente quelques piles électriques neuves, un fil électrique, une petite lampe électrique, une pile de téléphone (AC: 100 A – 240 V, 50/6O Hz, 0, 5 A; CC: 5 V – 2 A; 2100 mAh) Il demande aux élèves de : • monter un circuit pour allumer la petite lampe • décrire le courant électrique continu (définition, mesure, représentation schématique, sens) • découvrir les différentes grandeurs électriques dont les valeurs nominales se trouvent indiquées sur la batterie
+- activites_eleve:
+  - Actions (de l’élève)
+  - Disponibiliser le matériel
+  - Schématiser le circuit d’allumage de la petite lampe Monter
+  - Toucher la petite lampe avant de l’allumer
+  - Fermer le circuit
+  - Toucher la petite lampe après 5 minutes
+  - Constater l’état de la petite lampe
+  - Définir le courant électrique
+  - Indiquer le sens du courant électrique
+  - Découvrir la grandeur qui définit la quantité d’électricité sur la batterie
+  - Signifier les mentions AC et CC indiquées sur la batterie
+  - Découvrir les schémas correspondant aux mentions AC et CC
+  - Schématiser les mentions AC et CC
+  - Définir le courant continu et le courant alternatif
+- evaluation_items: 1. Distinguer le courant électrique continu du courant électrique alternatif 2. Donner le sens du courant électrique continu 3. 3.Établir la relation qui définit l’intensité du courant électrique continu et celle définissant la quantité d’électricité 4. Completer: a) 1 kA = …. A b) 1 A = ….𝜇A c) 1 Ah = ......C d) C = …Ah 5. Décrire les effets du courant électrique
+- evaluation_situation: Le courant de charge maximal Imax est directement donné en ampères ou bien parfois en coefficient CA avec CA = 𝐼𝑚𝑎𝑥 𝑄 . Le courant de charge nominal I (qui doit être inférieur ou égal au courant de charge Imax) est déterminé par le chargeur. 1. Déterminer pour : a) une batterie d'une capacité énergétique de 7 Ah avec une charge nominale de 1 ampère le temps de charge b) accumulateur de 60 Ah avec une charge nominale de CA = 0,2, le courant maximal Imax et le temps de charge. 2. Déterminer les conséquences dues à un courant de charge trop élevé pour une batterie d’un téléphone.
+
+### MSP5.6 — Résistance électrique
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: résistance électrique 3e-HUM ; cours résistance électrique 3e année des Humanités (5e secondaire) RDC ; exercices résistance électrique 3e-HUM ; notion de résistance électrique (rôle, représentation schématique, mes
+- savoirs_essentiels: Notion de résistance électrique (rôle, représentation schématique, mesure et code de couleur) –Loi de Pouillet.
+- competence: Traiter des situations faisant appel à : Notion de résistance électrique (rôle, représentation schématique, mesure et code de couleur) – Loi de Pouillet.
+- exemple_situation: Le professeur présente à ses élèves les circuits intégrés des postes radio et téléviseur et des grilles de code de couleur; afin de déterminer la valeur des différentes résistances électriques ou résistors en carbone qui s’y trouvent, en utilisant la relation R = AB.10C ± T où R désigne la résistance en ohms ( Ω) ;A ,B,C,T les couleurs des anneaux figurant sur la résistance dans cet ordre (T étant la tolérance ou la précision) Couleur 1er chiffre 2e chiffre Multiplicateur Tolérance ± 20 % noir 0 0 100=1 marron 1 1 101 ± 1 % rouge 2 2 102 ± 2 % orange 3 3 103 jaune 4 4 104 vert 5 5 105 ± 0,5 % bleu 6 6 106 ± 0,25 % violet 7 7 107 ± 0,10 % gris 8 8 108 ± 0,05 % blanc 9 9 109 Or 0,1 ± 5 % Argent 0,01 ± 10 % (absent) ± 20 % Il leur dit encore que, Claude Pouillet, physicien et homme politique français énonça la loi suivante : « la résistance d’un conducteur est proportionnelle à un facteur qui caractérise chaque conducteur (résistivité), à sa longueur L et inversement proportionnelle à l’aire S de sa section. Le prof demande à chaque groupe de : • exploiter son circuit intégré pour découvrir et décrire la résistance électrique (rôle, symbole, représentation schématique, mesure) • exprimer mathématiquement la loi de Pouillet.
+- activites_eleve:
+  - Actions (de l’élève)
+  - Disponibiliser le circuit intégré
+  - Rechercher les résistances
+  - Choisir une résistance
+  - Établir la relation qui permet de déterminer la valeur d’une résistance à partir d’un code de couleurs
+  - Déterminer valeur de la résistance choisie
+  - Donner • le rôle d’une résistance électrique
+  - • le symbole
+  - Schématiser une résistance électrique (représentation européenne et américaine)
+  - Nommer • l’appareil de mesure des résistances
+  - • l’unité de mesure de la résistance électrique
+  - Établir la relation correspond à la loi de Pouillet
+- evaluation_items: 1. Énoncer la loi de Pouillet 2. Déterminer la relation qui définit la loi de Pouillet 3. Établir la formule qui permet de déterminer la valeur d’une résistance 4. Identifier chaque représentation ci-dessous de la résistance : ( a) ( b)
+- evaluation_situation: A partir de la formule de la loi de Pouillet déterminer l’unité SI de la résistivité 1. Déterminer la valeur et tolérance de la résistance au carbone (résistance de faible puissance, en dessous de 1 W) représentée ci-dessous. Les anneaux portent de gauche vers la droite les couleurs rouge violet, jaune et vert.
+
+### MSP5.7 — Loi d’ohm et loi de joule
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: loi d’ohm et loi de joule 3e-HUM ; cours loi d’ohm et loi de joule 3e année des Humanités (5e secondaire) RDC ; exercices loi d’ohm et loi de joule 3e-HUM ; loi d’ohm – energie électrique et effet joule
+- savoirs_essentiels: Loi d’Ohm – Energie électrique et effet Joule
+- competence: Traiter des situations faisant appel à : Loi d’Ohm – Énergie électrique et effet Joule.
+- exemple_situation: L’enseignant des sciences physiques présente à ses élèves un matériel qui comprend : un fil électrique en cuivre de 1 m , cinq petites lampes électriques et cinq piles neuves et leur demande de monter un petit circuit simple pour allumer pour chaque groupe une lampe électrique et leur demande de : • constater l’état de la lampe avant et après 5 minutes d’allumage • compléter le tableau ci-dessous en vue d’en dégager la loi d’Ohm et celle de Joule. U ( en volts) 0 1,40 1,70 2,75 4,10 5,40 I (en ampères) 0 0,05 0,06 0,10 0,15 0,20 t (en secondes) 0 1 2 3 4 5 𝑈 𝐼 ( en ohms) U .I (en watts) U. I. t (en joules) 0,24.10-3 U. I. t (en kilocalories)
+- activites_eleve:
+  - Monter un circuit électrique simple avec une pile, un fil électrique et une petite lampe électrique
+  - Constater l’état de la lampe avant son allumage
+  - Allumer la lampe
+  - Toucher la lampe après 5 minutes
+  - Constater l’état de la lampe
+  - Compléter le tableau après calculs
+  - Dégager la formule qui exprime :
+  - • la résistance électrique
+  - • la puissance électrique
+  - Établir la relation mathématique qui caractérise la résistance électrique
+  - Énoncer la loi d’Ohm pour une résistance morte
+  - Établir la relation mathématique qui définit l’énergie électrique exprimée en :
+  - • joules
+  - • en kilocalories
+  - Énoncer La loi de Joule
+- evaluation_items: 1. Déterminer la formule qui exprime : a) la loi d’Ohm b) l’énergie électrique 2. Écrire à coté de chaque unité de mesure ci-dessous la grandeur qui lui correspond : a) watt b) ohm c) joule d) kcal
+- evaluation_situation: 1. Déterminer l’unité industrielle d’énergie électrique utilisée par la SNEL pour établir les factures en fonction de l’énergie consommée par ses clients et la convertir en joule. 2. On donne les mesures ci-dessous : U (V) 0 1 2 3 4 5,8 I (A) 0 0,02 0,03 0,04 0,06 0,07 Établir le graphique de l’intensité en fonction du temps. Échelle : 1 cm⟶ 1 V 1 cm ⟶ 0,01 A
+
+### MSP5.8 — Quelques appareils de mesure électrique
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: quelques appareils de mesure électrique 3e-HUM ; cours quelques appareils de mesure électrique 3e année des Humanités (5e secondaire) RDC ; exercices quelques appareils de mesure électrique 3e-HUM ; ampèremètre, voltmètre et multimètre.
+- savoirs_essentiels: Ampèremètre, voltmètre et multimètre.
+- competence: Traiter des situations faisant appel à : Ampèremètre, voltmètre et multimètre.
+- exemple_situation: En classe, le professeur met à la disposition des élèves l’ampèremètre, le voltmètre, le multimètre et poste radio afin d’effectuer des mesures appropriées dans le circuit électrique de ce poste radio. Il leur précise que la lecture d'un appareil numérique est directe et fonction du calibre sélectionné. Pour un appareil analogique, l'aiguille se déplace sur une graduation commune à plusieurs calibres ; l'indication lue ne représente qu'un nombre de divisions. La valeur mesurée se déduit à partir de la relation ci-dessous : Valeur mesurée = 𝐺𝑙𝑢𝑒 𝐺𝑚𝑎𝑥 .cal Avec Gmax : graduation lue (nombre de divisions lu ou déviation) ; Gmax : graduation maximale (nombre de divisions du cadran ou échelle) ; cal : calibre ou sensibilité de l’appareil. Sur le multimètre de classe 1,5 représenté ci-dessous le commutateur C indique que 100 divisions correspondent à 0,1 A L’enseignant demande à ses élèves : • Comment s’y prendre ? ; • de déterminer la valeur mesurée de la grandeur indiquée sur le multimètre ci-dessus.
+- activites_eleve:
+  - Décrire l’ampèremètre, le voltmètre et le multimètre(rôle, représentation symbolique, types, utilisation :montage, sens de branchement et polarité, calibre, lecture)
+  - Observer le multimètre
+  - Identifier • la grandeur à mesurer
+  - • la nature du courant indiqué
+  - • le calibre utilisé
+  - Déterminer • l’intensité I du courant
+- evaluation_items: 1. Décrire : a) le courant continu (représentation, symbolique, sens et intensité) b) l’ampèremètre (rôle, représentation symbolique, types, utilisation : montage, sens de branchement et polarité, calibre, lecture) 2. Restituer la formule qui permet de déterminer la valeur mesurée par un appareil de mesure électrique
+- evaluation_situation: Compléter le tableau cidessous en se référant aux indications de l’appareil corresponda nt
+
+### MSP5.9 — Couplages des résistances électriques
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: couplages des résistances électriques 3e-HUM ; cours couplages des résistances électriques 3e année des Humanités (5e secondaire) RDC ; exercices couplages des résistances électriques 3e-HUM ; groupement en série, en parallèle (dérivation) et mixte
+- savoirs_essentiels: Groupement en série, en parallèle (dérivation) et mixte
+- competence: Traiter des situations faisant appel à : Groupement en série, en parallèle (dérivation) et mixte.
+- exemple_situation: Le professeur présente ci-dessous le schéma rencontré sur une plaque du circuit intégré d’un poste téléviseur à ses élèves : On demande de relier les deux montages pour obtenir un 3ème montage et déterminer la résistance équivalente dans chaque cas.
+- activites_eleve:
+  - D1. Montage en série
+  - Identifier les résistances R1 , R2 et R3 du montage en série
+  - Établir - les tensions partielles U1 , U2 et U3 aux bornes de chaque résistance
+  - - la relation U = U1 +U2 + U3
+  - Appliquer la loi d’Ohm à chacune des tensions ci-dessus
+  - Simplifier I de part et d’autre
+  - Mettre I en évidence dans le deuxième membre
+  - Trouver la résistance équivalente R après simplification se I
+  - D2. Montage en parallèle
+  - Identifier les résistances R1 , R2 et R3 du montage
+  - Établir - les intensités partielles I1 , I2 et I3 aux bornes de chaque résistance
+  - - la relation I = I1 +I2 + I3
+  - Appliquer la loi d’Ohm à chacune des intensités ci-dessus
+  - Mettre U en évidence dans le second membre
+  - Simplifier U de part et d’autre
+  - Trouver la relation :
+  - • permettant de déduire résistance équivalente R
+  - • qui définit la conductance équivalente
+  - D 3. Montage mixte
+  - Relier le premier montage au second
+  - Noter les résistances R1, R2, R3, R4, R5 et R6 du nouveau montage
+  - Déterminer la résistance équivalente pour les trois résistances placées :
+  - • en série
+  - • en parallèle
+  - Déterminer • le circuit simplifié
+  - • la résistance équivalente du circuit
+- evaluation_items: Soit trois résistances R1, R2 et R3 et un générateur de tension U, monter un circuit : 1. en série comprenant ces trois résistances et calculer leur résistance équivalente 2. en parallèle comprenant ces trois résistances et calculer leur résistance équivalente 3. comprenant la résistance R1 en parallèle avec R2 et R3
+- evaluation_situation: Soit 4 lampes de 100 ohms et un générateur de 220 volts. Montage en série Montage en parallèle On demande pour : • le montage en série, de déterminer : - le courant qui va traverser toutes les lampes prises ensemble ; - la tension à laquelle chacune d’entre-elles sera soumise ; - la puissance développée par chaque lampe - l’énergie consommée par chaque lampe après deux heures de fonctionnement (en joules et en kWh) • le montage en parallèle, calculer : - résistance globale qu’engendreront ces mêmes lampes, - le courant total délivré par la source ; le courant qui traversera chaque lampe soumise à une tension de 220 Volts ; - la puissance développée par chaque ; - l’énergie consommée par chaque lampe après deux heures de fonctionnement(en joules et en kWh ).
+
+### MSP5.10 — Générateurs et récepteurs électriques
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: générateurs et récepteurs électriques 3e-HUM ; cours générateurs et récepteurs électriques 3e année des Humanités (5e secondaire) RDC ; exercices générateurs et récepteurs électriques 3e-HUM
+- savoirs_essentiels: Générateurs et récepteurs électriques
+- competence: Traiter des situations faisant appel à : générateurs et récepteurs électriques.
+- exemple_situation: Le professeur des sciences physiques en troisième année des HSC demande à ses élèves d’amener un tout petit matériel pouvant transformer une énergie quelconque en énergie électrique ou un autre matériel pouvant transformer une énergie électrique en une énergie quelconque (autre que calorifique). Un élève amène un petit circuit comprenant une pile sèche et une petite lampe. Un autre amène un ventilateur. Le professeur présente ce matériel à tous les élèves. Il leur demande, s’inspirant du tableau ci-dessous, de découvrir un générateur et un récepteur, d’en ressortir le fonctionnement, la définition et les caractéristiques générales.
+- activites_eleve:
+  - D1. Définition et fonctionnement d’un générateur
+  - Monter un circuit comprenant une pile, une lampe et un interrupteur
+  - Faire passer le courant dans le circuit en fermant l’interrupteur
+  - Observer l’état de luminosité de la lampe
+  - Justifier la création du courant à partir de la loi d’Ohm
+  - Donner la transformation d’énergie opérée et la nature de l’appareil utilisé (pile sèche)
+  - Décrire le fonctionnement d’un générateur
+  - Donner les caractéristiques d’un générateur
+  - D2. Définition et fonctionnement d’un récepteur
+  - Brancher le ventilateur sur le courant du secteur
+  - Observer l’état des hélices du ventilateur
+  - Justifier la création du courant à partir de la loi d’Ohm
+  - Donner la transformation d’énergie opérée et la nature de l’appareil utilisé (ventilateur) la définition et le fonctionnement d’un récepteur
+  - Décrire le fonctionnement d’un récepteur
+  - Donner les caractéristiques d’un récepteur
+  - Schématiser un générateur, une lampe, une lampe-témoin et un interrupteur
+- evaluation_items: 1) Exemple d’Items Considérer les informations consignées dans ce tableau : 1) On demande de déduire l’expression de : a) la tension VP-VN (le courant va de P vers N, dans le circuit extérieur) b) la force électromotrice E du générateur en fonction de la tension U à ses bornes et de sa résistance intérieure r. c) la force contre-électromotrice E’ du récepteur en fonction de la tension U à ses bornes et de sa résistance intérieure r’. d) la puissance (expliciter chacun de six cas) 2) a) Déduire l’unité de la force contre-électromotrice (f.c.é.m.) E’ d’un récepteur sachant que E’ est égale au quotient de la puissance P’ qu’il transforme (en une forme autre que la chaleur) par l’intensité I qui le traverse. b) Dire pourquoi la lampe à incandescence n’est pas tellement un récepteur ; mais une résistance morte c) Comment fonctionnent les générateurs électrochimiques ? 2) Situation similaire à traiter a) L’enseignant présente les appareils ci-dessous et demande à ses élèves de les classer en générateurs, récepteurs et autres : b) Associer les éléments de ces deux dispositifs: 1. Petite centrale hydroélectrique L’eau du récipient B est tirée par une pompe et versée dans le récipient A d’où, par son robinet, elle sort avec pression, fait tourner la turbine et retombe en B. 2. Petit circuit électrique Il comprend un récepteur branché aux bornes d’un générateur.
+
+### MSP5.11 — Loi d’ohm généralisée et loi de pouillet
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: loi d’ohm généralisée et loi de pouillet 3e-HUM ; cours loi d’ohm généralisée et loi de pouillet 3e année des Humanités (5e secondaire) RDC ; exercices loi d’ohm généralisée et loi de pouillet 3e-HUM ; loi d’ohm généralisée et loi de pouillet pour un circuit électrique
+- savoirs_essentiels: Loi d’Ohm généralisée et Loi de Pouillet pour un circuit électrique
+- competence: Traiter des situations faisant appel à : Loi d’Ohm généralisée et Loi de Pouillet pour un circuit électrique.
+- exemple_situation: Le professeur des sciences physiques troisième année des HSC demande à ses élèves de réaliser un circuit comportant deux types de conducteurs : 1. des éléments ou dipôles actifs, qui sont des générateurs, définis par leur force électromotrice (f.é.m.) et l’intensité du courant qu’ils délivrent, ou bien des récepteurs, tels que les moteurs, caractérisés par une force contre-électromotrice (f.c.é.m.) et par l’intensité du courant qu’ils consomment). 2. des dipôles passifs (les résistors définis par leur résistance R, les bobines d’induction définies par leur inductance L et les condensateurs définis par leur capacité C. Pendant les travaux un sous-groupe réalise le montage ci-dessous. Il comprend : Trois résistances R1, R2, R3; trois piles identiques représentées par (E,r) et deux ventilateurs identiques représentés (E’,r’). Et pour expliciter la loi d’Ohm généralisée le professeur présente ce circuit à toute la classe et demande d’y étudier les variations du potentiel électrique lorsqu’un courant y est lancé de A vers B.
+- activites_eleve:
+  - Nommer tous les générateurs que contient le circuit tous les récepteurs toutes les résistances
+  - Considérer la somme de toutes les f.é.m.
+  - la somme de toutes les f.c.é.m.
+  - la somme de toutes les résistances
+  - Trouver tous les dipôles qui contribuent à la remontée du potentiel tous les dipôles qui contribuent à la chute du potentiel
+  - Définir la chute du potentiel due à l’effet Joule
+- evaluation_items: Exemple d’Items 1) A la découverte de la Loi de Pouillet pour un circuit des conducteurs Déterminer dans la situation traitée la relation qui exprime la loi d’Ohm généralisée et en déduire la loi de Pouillet pour un circuit électrique. 2) Énumérer et expliquer les deux caractéristiques principales des générateurs et des récepteurs. 3) a) Nommer les conducteurs repris ci-dessous b) Indiquer les dipôles passifs et les dipôles non passifs
+- evaluation_situation: Le professeur demande à ses élèves de : - observer attentivement le schéma du circuit ci-contre - en citer tous les conducteurs actifs et passifs ainsi que toutes les formes de transformations d’énergie qui y sont engagées. - appliquer la loi d’Ohm généralisée pour trouver toute la remontée du potentiel électrique dans le circuit.
+
+### MSP5.12 — Groupement des générateurs identiques
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: groupement des générateurs identiques 3e-HUM ; cours groupement des générateurs identiques 3e année des Humanités (5e secondaire) RDC ; exercices groupement des générateurs identiques 3e-HUM ; groupement des générateurs identiques structures et caractéristiques é
+- savoirs_essentiels: Groupement des générateurs identiques Structures et caractéristiques électriques des piles et accumulateurs
+- competence: Traiter des situations faisant appel à : groupement des générateurs identiques.
+- exemple_situation: Le professeur demande à ses élèves d’amener des piles, des fils et de petites lampes. Il les met en sous-groupes pour étudier le groupement de générateurs et en dégager les tensions globales. Le premier sous-groupe étudie le groupement en série. Le deuxième sous-groupe étudie le groupement en opposition et le troisième sous-groupe étudie le groupement mixte. Au cours d’une leçon sur les piles et accumulateurs, le professeur apporte des piles polarisées, des piles neuves et une épave de batterie d’accumulateurs : Coupe longitudinale d’une pile Leclanché Batterie d’accumulateurs au plomb Structure d’une batterie d’accumulateurs au plomb Il demande aux élèves de (d’) : - Identifier les différentes parties de la pile - Déterminer : • les caractéristiques des piles et accumulateurs • les rendements en quantité RQ et énergétique RE des accumulateurs
+- activites_eleve:
+  - D1. Groupement de p générateurs en série
+  - Rassembler le matériel nécessaire (4 piles d’environ 1,5V par exemple; une petite lampe de ± 1,5V; des fils de connexion et un petit interrupteur)
+  - Former un circuit comprenant un générateur, une lampe et un interrupteur
+  - Apprécier la luminosité de la lampe
+  - Disposer les piles les unes à la suite des autres de façon que chaque borne négative d’une pile soit orientée vers une borne positive et vice-versa
+  - Former le circuit en reliant, avec des fils de connexion, chaque borne négative de la pile à la borne positive
+  - Insérer l’interrupteur dans le circuit formé la lampe dans le circuit
+  - Fermer le circuit en reliant les deux extrémités
+  - Actionner l’interrupteur
+  - Apprécier la luminosité de la lampe
+  - Donner l’expression mathématique de l’intensité du courant
+  - D2. Groupement de q générateurs en opposition
+  - Rassembler le matériel nécessaire (4 piles d’environ 1,5V chacune par exemple; 5 petites lampes de ± 1,5V chacune; des fils de connexion et 5 petits interrupteurs)
+  - Disposer les piles de façon que leurs bornes ne puissent se toucher
+  - (les piles sont placées horizontalement, mais dans une même colonne)
+  - Relier toutes les bornes positives à un même point P et toutes les bornes négatives à un autre point N
+  - Insérer un interrupteur et une lampe entre P et N, sur chacune des quatre portions de circuit contenant une pile un interrupteur et une lampe entre P et N dans le circuit extérieur
+  - Fermer le circuit extérieur en actionnant son interrupteur
+  - Donner l’expression mathématique de l’intensité du courant
+  - D3. Groupement mixte : p séries et q générateurs par série
+  - Rassembler le matériel nécessaire (12 piles d’environ 1,5V chacune par exemple; 4 petites lampes de ± 1,5V chacune; des fils de connexion et 4 petits interrupteurs)
+  - Disposer les piles de façon à former 3 lignes parallèles (3 circuits), chaque ligne comprenant 4 piles placées les unes à la suite des autres de façon que chaque borne négative d’une pile soit orientée vers une borne positive et vice-versa
+  - Relier la borne positive de chacun des trois circuits à un même point P et la borne négative de chacun des trois circuits à un même point N
+  - Insérer un interrupteur et une lampe entre P et N dans chaque circuit de 4 piles un interrupteur et une lampe entre P et N dans le circuit extérieur
+  - Fermer le circuit extérieur en actionnant son interrupteur
+  - Donner l’expression mathématique de l’intensité du courant
+  - D1. Piles électriques
+  - Définir une pile électrique
+  - Couper transversalement la pile
+  - Nommer les différentes parties de la pile
+  - Déterminer l’élément chimique qui constitue :
+  - • l’anode
+  - • la cathode
+  - • l’électrolyte
+  - • le dépolarisant
+  - Énumérer les caractéristiques électriques d’une pile
+  - D2. Accumulateur électrique
+  - Définir un accumulateur
+  - Observer l’image de l’accumulateur
+  - Déterminer les différentes parties d’une batterie d’accumulateur
+  - Identifier l’élément chimique qui constitue :
+  - • l’anode
+  - • la cathode
+  - • l’électrolyte
+  - Décrire la disposition des plaques
+  - Énumérer les caractéristiques électriques d’un accumulateur
+  - Déterminer les rendements en quantité RQ et en énergie RE d’un accumulateur
+- evaluation_items: Exemple d’Items 1) Quelles sont la tension et l’intensité indiquées par un multimètre auquel est branché un circuit comprenant 5 éléments de piles sèches de 1.5 V/1.2A chacune lorsque ces éléments sont groupés : a) En série b) En parallèle 2) Quelles sont la tension et l’intensité indiquées par un multimètre auquel est branché un circuit extérieur lui-même branché sur une portion PN contenant deux circuits en parallèle dont chacun comprend trois piles sèches de 1.5 V / 1.2A chacune, placés en série
+- evaluation_situation: Le professeur demande à ses élèves de former un circuit comprenant seize piles sèches identiques dans un groupement mixte de quatre séries de quatre piles chacune et de déterminer l’intensité du courant qu’indiquerait un ampèremètre branché aux bornes de ce circuit. Applications Numériques : Rext=24 Ω. La f.é.m. de chaque pile=4,5V €. Résistance intérieure de chaque pile= 2 Ω(r). MSP 5. 13 PILES ET ACCUMULATEURS (1) Exemple d’Items 1. Définir a) une pile b) un accumulateur 2. Établir les caractéristiques électriques a) d’une pile b) d’un accumulateur 3. Déterminer le rendement en quantité et en énergie d’un accumulateur (2) Situation similaire à traiter 1. Démontrer que 𝑅𝐸 = 𝑈𝑑 𝑈𝑐 . 𝑅𝑄 avec 𝑅𝐸 : rendement énergétique, 𝑅𝑄 : rendement en quantité, Ud : d.d.p à la décharge et Uc : d.d.p à la charge 2. Pendant la charge d’un accumulateur la d.d.p moyenne aux bornes est de 2,3 V. Pendant la décharge elle est de 1,95 V. Le rendement en quantité est 80%. Calculer le rendement en énergie. 3. Rechercher dans une documentation (bibliothèque et internet) : 1) quatre types des a) piles b) Accumulateurs 2) Les définitions de : a) Piles à dépolarisant b) Piles impolarisables
+
+### MSP5.14 — Aimants
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: aimants 3e-HUM ; cours aimants 3e année des Humanités (5e secondaire) RDC ; exercices aimants 3e-HUM ; aimants naturels et aimants artificiels, champ magnétique, loi de coul
+- savoirs_essentiels: Aimants naturels et aimants artificiels, champ magnétique, loi de Coulomb pour deux masses magnétiques
+- competence: Traiter des situations faisant appel à : Aimants naturels et aimants artificiels, champ magnétique, loi de coulomb pour deux masses magnétiques.
+- exemple_situation: Le père d’un élève de la 3e année des Humanités Scientifiques s’est fait offrir un barreau d’une substance inconnue, noire et opaque, à l’éclat métallique. Le professeur pense qu’il s’agit de la magnétite et que ses élèves peuvent le confirmer. Il leur remet alors le barreau en magnétite, la limaille de fer, un barreau en fer, un barreau en acier trempé, l’aiguille d’une boussole, un solénoïde, un générateur et un autre long barreau aimanté. Il leur demande de mettre en évidence le champ magnétique, de découvrir lesquels des barreaux sont des aimants naturels (magnétites), des aimants artificiels temporaires et des aimants artificiels permanents. Il leur demande en outre d’appliquer la loi de Coulomb aux masses magnétiques.
+- activites_eleve:
+  - D1. Aimants naturels
+  - Asperger de la limaille de fer sur un carton
+  - Approcher la magnétite de la limaille de fer
+  - Décrire ce qui se passe
+  - Déterminer le nombre de régions en lesquelles la limaille reste attachée
+  - Définir un aimant permanent
+  - D2. Aimants artificiels temporaires
+  - Asperger de la limaille de fer sur un carton
+  - Approcher le barreau de fer de la limaille
+  - Décrire ce qui se passe
+  - Introduire le barreau de fer dans le solénoïde parcouru par un courant
+  - Approcher le barreau de fer de la limaille
+  - Décrire ce qui se passe
+  - Déterminer le nombre de régions en lesquelles la limaille reste attachée
+  - Couper le courant du solénoïde
+  - Approcher le barreau de fer de la limaille
+  - Décrire ce qui se passe
+  - Définir un aimant artificiel temporaire
+  - D3. Aimants artificiels permanents
+  - Asperger de la limaille de fer sur un carton
+  - Approcher le barreau d’acier de la limaille
+  - Décrire ce qui se passe
+  - Introduire le barreau d’acier dans le solénoïde parcouru par un courant
+  - Approcher le barreau d’acier de la limaille
+  - Décrire ce qui se passe
+  - Déterminer le nombre de régions en lesquelles la limaille reste attachée
+  - Couper le courant du solénoïde
+  - Approcher le barreau d’acier de la limaille
+  - Décrire ce qui se passe
+  - Définir un aimant artificiel permanent
+  - D4. Champ et la Loi de Coulomb appliquée aux masses magnétiques
+  - Déposer l’aiguille aimantée sur un pivot vertical
+  - Approcher le nord du barreau aimanté du nord de l’aiguille
+  - Décrire ce qui se passe
+  - Restituer La définition du champ magnétique
+  - Dire ce qui se passe entre deux pôles de mêmes noms
+  - Approcher le nord du barreau aimanté du sud de l’aiguille
+  - Décrire ce qui se passe
+  - Dire ce qui se passe entre deux pôles de noms contraires
+  - Énoncer la loi de Coulomb pour deux masses magnétiques
+- evaluation_items: 1. Exemples d’items ➢ Donner les propriétés des aimants naturels et aimants artificiels ➢ Déterminer la relation qui définit la loi de Coulomb pour deux masses magnétiques ➢ Donner les unités de : champ électrique, champ (induction) magnétique, force électrique, énergie électrique, puissance électrique 2. Situation similaire à traiter • Identifier les applications pratiques des aimants artificiels • Distinguer les types des matériaux magnétiques (Recherche documentaire : bibliothèque ou Internet)
+
+### MSP5.15 — Champ magnétique terrestre
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: champ magnétique terrestre 3e-HUM ; cours champ magnétique terrestre 3e année des Humanités (5e secondaire) RDC ; exercices champ magnétique terrestre 3e-HUM
+- savoirs_essentiels: Champ magnétique terrestre
+- competence: Traiter des situations faisant appel à : Champ magnétique terrestre.
+- exemple_situation: Dans un documentaire, un grand scientifique déclare : « la Terre est un gros aimant plongé dans un champ magnétique orienté du nord au sud. Le champ magnétique est un bouclier terrestre : il joue un rôle essentiel dans le développement du système de la vie sur terre en déviant les particules mortelles du vent solaire formant les aurores boréales ». Le professeur des sciences physiques demande aux élèves de disposer d’un fil sans torsion, un étrier en cuivre, un barreau aimanté parfaitement (une aiguille de boussole par exemple), une aiguille non aimantée et un aimant. Il leur demande de trouver l’orientation du champ magnétique terrestre et d’en nommer les caractéristiques.
+- activites_eleve:
+  - Suspendre l’aiguille non aimantée au fil sans torsion en la fixant dans l’étrier
+  - Observer l’état d’horizontalité de l’aiguille dans le champ de pesanteur
+  - Retirer l’aiguille de l’étrier
+  - Aimanter l’aiguille en la frottant sur un aimant toujours dans le même sens
+  - Remplacer l’aiguille ordinaire frottée sur l’aimant ou l’aiguille de la boussole, dans l’étrier
+  - Observer la nouvelle position de l’aiguille aimantée
+  - Justifier
+  - Définir la nouvelle direction prise par l’aiguille
+  - Déterminer pour le champ magnétique terrestre :
+  - la direction, la déclinaison, l’inclinaison
+- evaluation_items: 1. Expliquer pourquoi le champ magnétique terrestre est un bouclier 2. Expliquer les concepts suivants : • déclinaison (plan d’appartenance ?) • inclinaison (plan d’appartenance ?) • plan méridien géographique • plan méridien magnétique 3. Déterminer la valeur du champ magnétique terrestre en un lieu où l’inclinaison est i= 60° et l’intensité de sa composante horizontale Bh vaut 0,022 gauss (unité de l’induction magnétique dans le système cgs électromagnétique)
+- evaluation_situation: Le professeur demande aux élèves de : - représenter, par les cartons bien découpés et compénétrés, le plan méridien géographique ; le plan méridien magnétique, le champ magnétique terrestre ; en déterminer et définir les dièdres. - retrouver les composantes du champ magnétique à partir d’une petite boussole - rechercher dans la documentation (internet & bibliothèque) les applications pratiques du champ magnétique terrestre.
+
+### MSP5.16 — Champ magnétique produit par un courant
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: champ magnétique produit par un courant 3e-HUM ; cours champ magnétique produit par un courant 3e année des Humanités (5e secondaire) RDC ; exercices champ magnétique produit par un courant 3e-HUM ; champs d’un courant rectiligne, d’un courant circulaire et d’un soléno
+- savoirs_essentiels: Champs d’un courant rectiligne, d’un courant circulaire et d’un solénoïde
+- competence: Traiter des situations faisant appel à : Champs d’un courant rectiligne, d’un courant circulaire et d’un solénoïde.
+- exemple_situation: Le professeur des sciences physiques en 3e année des H.SC. du Lycée Ngemba dit aux élèves d’apporter un générateur, des fils conducteurs, un carton plan, la limaille de fer et une petite aiguille aimantée (aimant-témoin). Il leur demande de découvrir les caractéristiques des différents champs créés par le courant électrique lors de son passage dans un fil rectiligne, dans un fil circulaire et dans un solénoïde.
+- activites_eleve:
+  - D1. Champ créé par un courant rectiligne indéfini
+  - Disposer un fil verticalement en le faisant passer par le centre du carton (placé horizontalement) et par deux points fixes considérés comme son support, situés sur la verticale
+  - Saupoudrer le carton de la limaille de fer
+  - Suspendre l’aimant-témoin légèrement, avec un fil, au-dessus du carton
+  - Lancer un courant électrique de plus ou moins 7A dans le fil en branchant ses extrémités aux bornes du générateur
+  - Laisser circuler le courant pendant plus ou moins cinq minutes
+  - Observer la répartition de la limaille de fer l’orientation de l’aimant-témoin
+  - Appliquer la règle d’Ampère pour déterminer le sens du vecteur induction magnétique
+  - D2. Champ créé par un courant circulaire
+  - Former une spire en tournant le fil en boucle non fermée
+  - Faire passer la spire par deux points du carton placé horizontalement
+  - Saupoudrer le carton de la limaille de fer
+  - Suspendre l’aimant-témoin légèrement au-dessus du carton
+  - Lancer un courant électrique de plus ou moins 7A dans le fil en branchant ses extrémités aux bornes du générateur
+  - Laisser circuler le courant pendant plus ou moins cinq minutes
+  - Observer la répartition de la limaille de fer décrivant la topographie des lignes d’induction l’orientation de l’aimant-témoin
+  - Déterminer la face SUD et la face NORD de la spire à partir du sens du courant qui y circule
+  - D3. Champ créé par un courant solénoïdal
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions de l’élève)
+  - Former un solénoïde (bobine de forme allongée constituée par un fil conducteur enroulé, en une ou plusieurs couches, sur un cylindre creux) en enroulant le fil en cylindre
+  - Enfiler le solénoïde sur le carton de sorte que le carton passe par son plan médian
+  - Saupoudrer le carton de la limaille de fer
+  - Lancer un courant électrique de plus ou moins 7A dans le fil en branchant ses extrémités aux bornes du générateur
+  - Laisser circuler le courant pendant plus ou moins cinq minutes
+  - Observer la répartition de la limaille de fer décrivant la topographie des lignes d’induction à l’intérieur et à l’extérieur du solénoïde
+  - Déterminer le sens des lignes de force à l’intérieur et à l’extérieur du solénoïde
+- evaluation_items: 1. Exemple d’Items a) Calculer la valeur numérique de l’induction magnétique créée en un point P par un courant de 5A dans un circuit : 1) rectiligne indéfini sachant que P est à 5 cm du fil 2) circulaire sachant que P est sur la bobine à 10 cm du centre 3) d’un solénoïde long de 40 cm, portant 1000 spires sachant que P est au centre de l’une de ses spires b) Pourquoi dit-on que le courant électrique et le champ magnétique sont des partenaires inséparables ? 2. Situation similaire à traiter Le labo de l’école dispose d’un générateur, de la limaille de fer, d’un petit aimant-témoin, d’un carton plan et des fils conducteurs. Le Prof de la 3e HSC demande aux élèves de découvrir les caractéristiques des différents champs créés par le courant électrique lors de son passage dans un fil rectiligne, dans un fil circulaire et dans un solénoïde et de comparer les champs ainsi produits à ceux obtenus après inversion du courant électrique dans chaque cas.
+
+### MSP5.17 — Loi de laplace
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: loi de laplace 3e-HUM ; cours loi de laplace 3e année des Humanités (5e secondaire) RDC ; exercices loi de laplace 3e-HUM
+- savoirs_essentiels: Loi de Laplace
+- competence: Traiter des situations faisant appel à : Loi de Laplace.
+- exemple_situation: Un élément de conducteur rectiligne, de longueur l, parcouru par un courant I, placé dans un champ magnétique uniforme, de vecteur induction , est soumis à une force électromagnétique F définie par les caractères suivants : Point d'application : le milieu de l'élément conducteur. Direction : perpendiculaire au plan défini par l'élément conducteur et le vecteur induction. Sens : vers la gauche d'un observateur couché sur l'élément conducteur, traversé par le courant des pieds à la tête, et regardant fuir devant lui les lignes d'induction. Intensité : proportionnelle à l'intensité du courant, à la longueur de l'élément conducteur, au module de l'induction, au sinus de l'angle α formé par le courant et le vecteur induction. Le professeur des sciences physiques demande aux élèves d’apporter un générateur et un fil conducteur. Il leur propose un champ magnétique et leur demande de découvrir la loi de Laplace et d’en déterminer quelques caractères.
+- activites_eleve:
+  - D1. Champ créé par un courant rectiligne indéfini
+  - Former un cadre rectangulaire ouvert, à l’aide du fil électrique
+  - Placer le cadre rectangulaire dans le champ magnétique de façon qu’il soit perpendiculaire aux lignes (horizontales) de champ
+  - Lancer le courant par l’une des extrémités du fil en la branchant à la borne positive du générateur
+  - Observer le sens du mouvement du cadre
+  - Définir le mouvement observé
+  - Justifier le mouvement (du cadre) observé
+  - Déterminer les caractères de la force responsable du mouvement du cadre
+- evaluation_items: 1. Exemple d’Items Calculer l’intensité de la force s’exerçant sur un élément conducteur de longueur 10 cm parcouru par un courant de 5A placé dans un champ magnétique dont le vecteur induction d’intensité 2T fait un angle de 30° avec le fil. 2. Situation similaire à traiter Expliquer le fonctionnement de : a) la roue de BARLOW, constituée d’un disque placé dans un champ magnétique et dont le rayon est parcouru par un courant b) la balance de Cotton
+
+### MSP5.18 — Action d’un courant sur un courant
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: action d’un courant sur un courant 3e-HUM ; cours action d’un courant sur un courant 3e année des Humanités (5e secondaire) RDC ; exercices action d’un courant sur un courant 3e-HUM
+- savoirs_essentiels: Action d’un courant sur un courant
+- competence: Traiter des situations faisant appel à : Action d’un courant sur un courant.
+- exemple_situation: Le professeur des sciences physiques de la 3e année des H.SC. de l’Institut Ngwanza dit à ses élèves d’emmener un générateur, deux fils conducteurs, un carton, la limaille de fer et un aimant-témoin. Il leur demande de découvrir l’impact d’un courant rectiligne passant dans un fil sur un courant passant dans l’autre fil qui lui est parallèle.
+- activites_eleve:
+  - Disposer deux fils verticalement à l’aide des points fixes de façon qu’ils percent un carton horizontal en
+  - O1 et O2
+  - Saupoudrer le carton de la limaille de fer
+  - Lancer le courant d’intensité I1 dans le premier fil le courant d’intensité I2 dans le deuxième fil
+  - Observer la répartition de la limaille de fer mettant en évidence le champ magnétique créé par le courant de chaque fil
+  - Observer le mouvement des files
+  - Justifier le mouvement éventuel observé en montrant l’orientation des forces et champs créés respectivement par I1 et I2
+- evaluation_items: 1. Exemple d’Items Deux éléments conducteurs de longueur 10 cm chacun, écartés de 2cm sont parcourus respectivement par des courants de 2A et 3A. On demande de : a) donner l’orientation des vecteurs inductions relatifs aux champs magnétiques créés par les deux courants b) les caractères des forces créées par les deux courants 2. Situation similaire à traiter Expliquer le principe de fonctionnement d’une balance électromagnétique
+
+### MSP5.19 — Force électromotrice d’induction
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: force électromotrice d’induction 3e-HUM ; cours force électromotrice d’induction 3e année des Humanités (5e secondaire) RDC ; exercices force électromotrice d’induction 3e-HUM ; loi de lenz
+- savoirs_essentiels: Loi de Lenz
+- competence: Traiter des situations faisant appel à : Loi de Lenz.
+- exemple_situation: Le professeur des sciences physiques en 3e année des H.SC. du Collège Boboto remet à ses élèves une bobine, un aimant, un galvanomètre (ampèremètre très sensible) et un électroscope (détecteur des charges électriques). Il leur demande de découvrir la tension et la quantité d’électricité induite ainsi que la loi de Lenz à partir du mouvement de l’aimant.
+- activites_eleve:
+  - D1. Différence de potentiel et quantité d’électricité induites aux bornes d’un circuit ouvert
+  - Relier les bornes de la bobine à l’électroscope
+  - Observer l’état (de mouvement ou de repos) dans lequel se trouve la feuille de l’électroscope
+  - Insérer rapidement l’aimant dans la bobine
+  - Observer l’état (de mouvement ou de repos) dans lequel se trouve la feuille de l’électroscope
+  - Retirer rapidement l’aimant de la bobine
+  - Observer l’état (de mouvement ou de repos) dans lequel se trouve la feuille de l’électroscope
+  - Justifier l’état (de mouvement ou de repos) de la feuille de l’électroscope
+  - D2. A la découverte de la loi de Lenz
+  - Relier les bornes de la bobine au galvanomètre
+  - Observer l’état (de mouvement ou de repos) de l’aiguille du galvanomètre
+  - Insérer brusquement l’aimant dans la bobine
+  - Observer le sens du mouvement de l’aiguille du galvanomètre
+  - Retirer brusquement l’aimant de la bobine
+  - Observer le sens du mouvement de l’aiguille du galvanomètre
+  - Justifier la présence et le sens du courant induit dans ce circuit
+- evaluation_items: 1. Exemple d’Items a) Étudier soigneusement l’expérience décrite et dire dans quelle mesure elle conduit à la formule ci-contre b) Une bobine plate, formée de N spires identiques, de rayon R, présente un axe parallèle au vecteur induction d'un champ magnétique uniforme de module β (position 1). Après θ secondes son axe devient perpendiculaire au vecteur induction (position 2). Il leur demande de trouver la force électromotrice induite moyenne qui s’est produite dans la bobine pendant ce laps de temps. 2. Situation similaire à traiter Un cube, d'arête R, dont trois faces coïncident avec les faces d'un trièdre trirectangle : zOx, xOy, yOz porte trois barres conductrices AB, BC, CD. Il est baigné par les lignes d’induction d'un champ uniforme de valeur β, de direction parallèle à Ox. On fait subir à ce cube une translation rectiligne, parallèlement à Oz, à la vitesse uniforme v. Calculer les différences de potentiel VA —BB; VC- VD; VB —Vc; VA-VD. Applications numériques : R =10 cm ; β = 0,1T ; v = 1m/s
+
+### MSP5.20 — Passage du courant dans les gaz
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: passage du courant dans les gaz 3e-HUM ; cours passage du courant dans les gaz 3e année des Humanités (5e secondaire) RDC ; exercices passage du courant dans les gaz 3e-HUM
+- savoirs_essentiels: Passage du courant dans les gaz
+- competence: Traiter des situations faisant appel à : Passage du courant dans les gaz.
+- exemple_situation: En vue de préparer leurs examens scolaires, Lisimo et Olangi, élèves de la 3HS au Collège Maele de Kisangani, décident de se poser mutuellement des questions en sciences physiques. Le premier demande au second de lui citer quelques isolants électriques. Olangi cite quelques corps comme le bois sec, la matière plastique et les gaz. Lisimo réagit en disant que les gaz peuvent aussi conduire du courant électrique. Olangi n’étant pas convaincu de cette affirmation, s’en va poser la question à son professeur des sciences physiques pour savoir si réellement les gaz sont des conducteurs électriques. Ce dernier demande à tous les élèves de la classe d’aller sur internet afin de vérifier l’affirmation de l’élève Lisimo.
+- activites_eleve:
+  - Visiter un cyber café
+  - Choisir un moteur de recherche
+  - Introduire les mots clés
+  - Identifier les conducteurs électriques les isolants électriques
+  - Expliquer le phénomène de claquage
+  - Déterminer les causes du phénomène de claquage
+  - Expliquer le passage du courant dans les gaz
+- evaluation_items: 1. Exemples d’Items a) Définir le claquage b) Définir la tension de disruption d) Dire dans quelles conditions les gaz sont des isolants électriques c) Déterminer les paramètres qui rendent les gaz conducteurs électriques 2. Situation similaire à traiter Aller sur internet et chercher quelques exemples illustrant le passage du courant dans les gaz. 3. TECHNOLOGIES DE L’INFORMATION ET DE LA COMMUNICATION (TIC) NOTE IMPORTANTE : Pour aborder toutes les notions se rapportant aux Bases de Données et étant donné l’unique heure par semaine accordée aux TIC, le même exemple de situation choisi au début par le professeur peut être exploité dans l’étude des requêtes, des formulaires et des états.
+
+### MTIC5.1 — Généralités sur les bases de données
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: généralités sur les bases de données 3e-HUM ; cours généralités sur les bases de données 3e année des Humanités (5e secondaire) RDC ; exercices généralités sur les bases de données 3e-HUM
+- savoirs_essentiels: Généralités sur les bases de données
+- competence: Traiter des situations faisant appel à : Généralités sur les bases de données.
+- exemple_situation: Madame Béatrice désire informatiser la gestion de stock de son magasin. Elle soumet le projet à son fils Rodrigues, élève de la 3e année des humanités scientifiques au Collège Saint Frédéric de Kimbanseke à Kinshasa. L’élève Rodrigues présente le projet à son enseignant des TIC qui, profitant de sa leçon sur les Bases de Données, répartit ses élèves en sous-groupes et leur demande : 1. d’identifier et d’énumérer les différents éléments (entités) qui interviennent dans la gestion courante d’un magasin 2. de dégager pour la gestion de chaque entité, les informations importantes et de les présenter dans un tableau en se référant aux modèles ci-dessous. 3. d’établir les relations qui existent entre les différentes tables 4. de créer une base de données avec Ms Access et de saisir quelques données. Client Produit Numclient Codeproduit Nom Désignation Prénom Prixunitaire Adresse TVA Téléphone QtéStock Commune Catégorie
+- activites_eleve:
+  - 1. Création de la Base des Données (BD)
+  - Actions de l’élève
+  - Contenus sur lesquels portent les actions
+  - Restituer la définition des concepts : donnée, élément, information, base de données (BD), système de gestion de base de données (SGBD), tables, entités, champ, rubrique, article, type, propriété, enregistrement, clé primaire, clé secondaire, index, SGBD hiérarchique ou relationnel, modèle conceptuel des données, modèle entité-association.
+  - Énumérer quelques logiciels de gestion de bases de données les différents types de bases de données les principaux objets pour la gestion d’une base de données les caractéristiques d’une Base de Données les méthodes de manipulation des objets d’une base de données
+  - Découvrir l’interface de MS ACCESS
+  - Expliquer le rôle de chaque objet dans une base de données Access
+  - Identifier les informations de gestion courante d’un magasin (exemple : produit, client, fournisseur, achats, vente, commande, ….)
+  - Énumérer pour chaque information ci-dessus, ses rubriques (champs) importantes; (Exemple : Produit (Code, Désignation, Prix, …),
+  - Client (Compte, Nom, Téléphone, …)) les différentes propriétés d’un champ (type de données, taille, valeur par défaut, …)
+  - Créer un tableau (table) pour chaque information
+  - Donner les propriétés correspondant à chaque champ de la table
+  - 2. Création des relations entre tables
+  - Actions de l’élève
+  - Contenus sur lesquels portent les actions
+  - Définir les concepts : relations, jointure, clé primaire, clé secondaire, entité, …
+  - Donner les types des relations entre deux tables les différents types de jointures les propriétés des relations dans une base de données
+  - (intégrité référentielle, mise à jour, suppression de données)
+  - Indiquer l’importance de la clé primaire dans une relation entre tables
+  - Énumérer les différentes méthodes pour créer les relations entre deux tables
+  - Différencier les types de relations (0-n), (1-n), (1-1) et (n-n)
+  - Établir les relations entre les différents tableaux
+  - 3. Manipulation des tables avec Ms Access
+  - Actions de l’élève
+  - Contenus sur lesquels portent les actions
+  - Ouvrir Ms Access
+  - Cliquer sur l’icône « Base de données vide »
+  - Saisir le nom de la base de données : « GestionBoutique
+  - Béatrice »
+  - Sélectionner l’emplacement de la base de données
+  - Cliquer sur le bouton « créer » pour afficher l’interface de travail de Ms Access sur le menu « créer » pour afficher tous les objets
+  - (icônes) et leurs modes de création sur l’icône « création tables »
+  - Saisir les noms des champs, les types et leurs descriptions pour la table « Client » (dans la fenêtre « création tables)
+  - Définir les propriétés de chaque champ (type de données, taille de champ, format, valeur par défaut), la clé primaire en cliquant sur l’icône « clé primaire »
+  - Cliquer avec le bouton droit de la souris sur l’onglet de la table pour afficher la fenêtre « enregistrer »
+  - Enregistrer la table sous le nom « Client »
+  - Répéter la même procédure pour la création des autres tables : « Produit » et « Commande »
+  - Cliquer sur le nom de la table dans la fenêtre « Tous les objets Access », catégorie « Tables » pour ouvrir une table en mode feuille de données
+  - Saisir quelques données
+  - Fermer les objets ouverts de la base de données la base de données
+  - 4. Création des relations entre les tables (Ms Access)
+  - Actions de l’élève
+  - Contenus sur lesquels portent les actions
+  - Cliquer sur l’onglet « Outils de base de données » sur l’icône « Relations » pour afficher la fenêtre
+  - « Relations » sur le bouton « ajouter » de la boîte de dialogue
+  - « Afficher tables » pour ajouter les tables dans la fenêtre « Relations »
+  - Fermer la boîte de dialogue après avoir ajouté les tables concernées
+  - Relier les deux tables en glissant la clé primaire de la table principale vers le champ identique (ici code produit) pour afficher la boîte de dialogue « modifier des relations »
+  - Définir les propriétés de la relation (intégrité référentielle, modalités de mises à jour et de suppression des enregistrements)
+  - Cliquer sur le bouton « Type jointure » pour afficher la fenêtre « Propriétés de la jointure » afin de définir le type de jointure sur le bouton « Créer » pour afficher la relation (ou les relations) entre les tables
+  - Enregistrer la table la base de données
+  - Ouvrir les tables en mode feuille de données
+  - Saisir quelques données dans les tables créées (primaires)
+  - Observer les effets des relations sur certains champs pendant la saisie
+  - Écrire un algorithme qui décrit le processus de traitement de cette situation
+- evaluation_items: - Restituer la définition des concepts : Champ, base de données, clé primaire, table, SGBD, … - Énumérer quelques logiciels de gestion de base de données - Différencier une base de données (BD) d’un système de gestion de base de données (SGBD). - Expliquer les différents types des relations entre deux tables - Indiquer le rôle de l’intégrité référentielle dans une relation entre deux tables.
+- evaluation_situation: La direction du Lycée Kibembu veut numériser la gestion du personnel de son établissement et remet les données manuscrites à l’enseignant des TIC de la 3e année des humanités scientifiques. Ce dernier demande à ses élèves, partant des données manuscrites (noms, sexe, matricule, date de naissance, date d’engagement, …) d’identifier les informations principales (tables) qui interviennent dans la gestion du personnel de l’établissement, de dégager pour chaque information les données y relatives (champs), de les présenter dans des tableaux, d’établir les relations utiles entre ces informations et de créer une base de données avec Ms Access.
+
+### MTIC5.2 — Les requêtes
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: les requêtes 3e-HUM ; cours les requêtes 3e année des Humanités (5e secondaire) RDC ; exercices les requêtes 3e-HUM
+- savoirs_essentiels: Les requêtes
+- competence: Traiter des situations faisant appel à : Les requêtes.
+- exemple_situation: Les élèves de la 1re année des humanités scientifiques de l’Institut de Kola éprouvent d’énormes difficultés pour consulter le tableau périodique des éléments. L’enseignant de chimie demande à son collègue des TIC de lui proposer une solution informatique qui permet d’enregistrer tous les éléments avec leur propriétés chimiques, physiques et mécaniques, la date de découverte et le nom du découvreur (d’une période ou d’une famille, de retrouver les caractéristiques de cet élément et les autres éléments de la famille ou de la période). En classe, L’enseignant des TIC demande à ses élèves de 3e année des humanités scientifiques d’analyser le problème, de concevoir et de créer une base des données à cet effet et d’y ajouter des fonctions (requêtes) qui affichent : - les éléments par famille, période, groupe, bloc, etc. - la famille, la période et les autres éléments de la famille et /ou période connaissant le symbole d’un élément. Éléments Découverte Numéro atomique Année Nom Par Symbole Lieu Famille Typefamille Groupe Période NbreAtomique Bloc Massevolumique Pointfusion PointEbullition
+- activites_eleve:
+  - 1. Généralités
+  - Actions de l’élève
+  - Contenus sur lesquels portent les actions
+  - Rappeler les définitions et les rôles des tri et filtre de Ms Excel les différents types de données les opérateurs arithmétiques, relationnels, logiques et textuels (MS Excel)
+  - Restituer la définition des concepts : requête, requête simple
+  - (sélection simple et paramétrée), requête action
+  - Différencier les modes de création des requêtes (assistant, …) les modes d’affichage des requêtes (feuille de données, création, etc.)
+  - Énumérer les différents types de requêtes
+  - Différencier les requêtes simples des requêtes actions
+  - 2. Création d’une requête simple affichant les éléments appartenant à une même période (famille, groupe ou bloc, etc.)
+  - Actions de l’élève
+  - Contenus sur lesquels portent les actions
+  - Concevoir la base des données, ses entités, les relations entre entités et leurs propriétés
+  - Créer la base de données « Tableau périodique des éléments » avec comme tables « Éléments » et
+  - « Découverte », et définir les propriétés
+  - Ajouter les relations entre tables et leurs propriétés
+  - Cliquer sur le menu « créer » et sur le bouton « création requête » du groupe requête pour ouvrir la fenêtre de création requête sur la table « Eléments » et sur le bouton « ajouter » de la fenêtre « afficher table » pour ajouter les tables
+  - « Éléments » et « Découverte » dans la fenêtre requête
+  - Fermer la fenêtre « afficher Tables »
+  - Observer les deux parties de la fenêtre « création requête »
+  - Cliquer-glisser le champ « Période » de la table « Éléments » de la partie supérieure de la fenêtre vers la première colonne de la partie inférieure de la fenêtre
+  - Observer le champ « Période» et la table « Éléments » qui s’affichent respectivement devant les lignes champ et table
+  - Choisir l’ordre de tri sur la « ligne tri » de la colonne concernée
+  - Saisir correctement le nom d’une Période (famille, groupe ou bloc, etc.) sur la ligne « critère »
+  - Enregistrer la requête sous le nom de « Éléments de la période
+  - (famille, groupe ou bloc, etc.)»
+  - Fermer la fenêtre de création de la requête
+  - Observer le nom de la requête créée apparaitre dans le volet objet
+  - Exécuter la requête en double-cliquant sur son nom dans le volet « objet » pour afficher les résultats
+  - Ouvrir la requête en mode création
+  - Saisir [ ] sur la ligne « critère »
+  - Exécuter la requête pour observer le fonctionnement d’une requête paramétrée
+  - 3. Création d’une requête simple affichant des éléments d’une famille découverts à une période (ex. après 1900)
+  - Actions de l’élève
+  - Contenus sur lesquels portent les actions
+  - Cliquer sur le menu « créer » et sur le bouton « création requête » du groupe requête pour ouvrir la fenêtre de création requête
+  - Glisser le champ « Famille » dans la première colonne et le champ « Date » dans la 2ème colonne (ou en déroulant la zone de liste) sur la ligne champ dans la partie critère de la fenêtre Requête
+  - Saisir correctement le nom de la « Famille » et « > 1900 » sur la ligne « critère » en dessous du champ concerné
+  - Enregistrer la requête sous le nom de « Famille Date>1900 »
+  - Observer le nom de la requête créée apparaitre dans le volet objet
+  - Exécuter la requête pour afficher et observer les résultats
+  - Écrire un algorithme qui décrit le traitement complet de cette activité (3)
+- evaluation_items: - Indiquer les fonctions des commandes Tri et Filtre de Ms Excel - Citer les différents types des requêtes - Différencier les requêtes simples des requêtes actions
+- evaluation_situation: Les laboratoires de SPTIC du collège Saint Cyprien situé dans la commune de Ngaliema à Kinshasa, viennent d’acquérir un lot important de nouveaux équipements par le canal du PEQPESU: de mécanique, d’optique, d’électricité, les récipients en verre d’usage courant, ceux de mesurage, des outils d’appui et quelques produits, des ordinateurs et des imprimantes. A la lumière des inscriptions sur chaque matériel, les élèves de 3ème année des Humanités Scientifiques les découvrent, les installent dans les salles et les lieux appropriées, sous l’encadrement de leur enseignant des Sciences Physiques. L’enseignant leur remet en outre les fiches contenant la liste complète du matériel et des produits de laboratoire ainsi que les informations sur la gestion du labo. L’enseignant des TIC demande aux élèves, de créer, à partir de ces données, une base des données qui enregistre les données et une requête qui affiche les produits dont la date d’expiration est déjà atteinte, une autre qui affiche le matériel selon son état (fonctionnel, en panne, réparable ou à déclasser) et ceux acquis les deux dernières années.
+
+### MTIC5.3 — Les formulaires
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: les formulaires 3e-HUM ; cours les formulaires 3e année des Humanités (5e secondaire) RDC ; exercices les formulaires 3e-HUM
+- savoirs_essentiels: Les formulaires
+- competence: Traiter des situations faisant appel à : Les formulaires.
+- exemple_situation: L’enseignant de SVT du collège Bonsomi organise régulièrement des visites guidées avec ses élèves dans différents sites : le jardin botanique et zoologique, les aires protégées et les espaces aménagés pour les jeux et le recueillement. Certains de ces espaces (parcs nationaux) couvrent de Km2 de superficie et abritent une biodiversité endémique et protégée. Ils attirent beaucoup des visiteurs venant de partout à travers le monde. L’enseignant de SVT sollicite à son collègue des TIC la possibilité de numériser ces données. En classe, profitant de sa séquence didactique sur les formulaires, l’enseignant des TIC demande à ses élèves de la 3e année des humanités scientifiques de constituer une base des données qui enregistre les données de chaque site, les espèces animales et végétales, les visiteurs, les fréquences des visites, d’ajouter des fonctions qui affichent les espèces rares, les espèces en voie d’extinction et de déterminer l’importance des sites en fonction des visites. Espèces Site Visiteurs Visiter Identifiant Référence Codevisiteur Numvisite Appellation Nom Noms Date Catégorie Adresse Qualité Heure Endémique Datecréation Nationalité Codevisiteur Rareté Superficie Sexe Tarification Extinction …. …… Site
+- activites_eleve:
+  - 1. Généralités
+  - Actions de l’élève
+  - Contenus sur lesquels portent les actions
+  - Restituer la définition des concepts : formulaire, sousformulaire, masque de saisie…
+  - Énumérer quelques types des formulaires les différents modes de création des formulaires les différents modes d’affichage et d’enregistrement des données les différentes parties d’un formulaire
+  - Identifier les différents types d’objet, champs ou contrôles sur un formulaire
+  - Expliquer le rôle de chaque partie d’un formulaire le rôle des objets, champs ou contrôles d’un formulaire
+  - 2. Création des formulaires à partir des tables (ou requêtes)
+  - Actions de l’élève
+  - Contenus sur lesquels portent les actions
+  - Créer la base de données « Espèces dans les parcs » les tables avec leurs propriétés les relations entre les tables des requêtes qui affichent les espèces selon leur catégorie, leur site, la rareté, la menace d’extinction, etc.
+  - Cliquer sur l’onglet « créer » pour afficher les objets (icônes) et leurs modes de création sur le bouton « Assistant formulaire » du groupe
+  - Formulaire de l’onglet « créer » pour sélectionner les tables (ou requêtes) et les différents champs sur le bouton « suivant » pour définir les différentes dispositions du formulaire (colonne simple, tabulaire, feuille de données, justifié) sur la case d’options « afficher le formulaire » sur le bouton « terminer » pour afficher le formulaire
+  - (masque de saisie)
+  - Observer la présentation du formulaire
+  - Cliquer sur le nom du formulaire avec le bouton droit de la souris pour l’ouvrir en mode création afin d’apporter des modifications
+  - Modifier les parties « entête, détail et pied » des formulaires avec les informations appropriées (logo, adresse, coordonnées, statistiques des visites)
+  - Ouvrir les formulaires en « mode formulaire » pour afficher la présentation
+  - Enregistrer les données dans la base de données à partir des formulaires
+  - Écrire un algorithme qui décrit le traitement complet de cette situation
+- evaluation_items: 1. Citer les différents modes d’ouverture d’un formulaire et expliquer 2. Donner l’importance du formulaire dans une base de données 3. Citer les différentes parties d’un formulaire et leurs rôles
+- evaluation_situation: L’enseignant de SVT du Lycée Motema Mpiko organise ces dix dernières années des visites au jardin botanique de Kisantu et au site de Bonobo de Kinshasa. A chaque visite au site de Bonobo, il demande aux élèves de relever les informations utiles par rapport aux efforts fournis par les gestionnaires du site dans la protection de l’espèce Bonobo en voie d’extinction. Vu la quantité d’informations, les élèves en collaboration avec leur enseignant des TIC sont appelés à créer : - une base des données (tables, requêtes) suivant les données du site - des formulaires (masques de saisie) pour l’enregistrement des données du site, la date et les circonstances de récupération de chaque Bonobo, le temps mis pour son conditionnement et la date de sa remise dans son milieu naturel.
+
+### MTIC5.4 — Les états
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: les états 3e-HUM ; cours les états 3e année des Humanités (5e secondaire) RDC ; exercices les états 3e-HUM
+- savoirs_essentiels: Les états
+- competence: Traiter des situations faisant appel à : Les états.
+- exemple_situation: L’élève Widia Kankwenda de la 3e année des humanités scientifiques du Collège Boboto à Kinshasa discute avec son grand père qui se plaint de la chaleur exagérée due au changement climatique. Pour en savoir plus, elle pose la question à son enseignant de physique qui lui demande de visiter avec ses amis les services météorologiques pour consulter les données des températures (moyenne, min, max) et d’humidités journalières des années 2010 à 2020. Après la visite à la METELSAT, les élèves reviennent avec les données au format Excel. L’enseignant sollicite l’implication de son collègue des TIC. Ce dernier demande aux élèves de créer une base des données, d’importer les données, de produire des rapports comparatifs des cinq premières cinq années ; d’exporter les données vers un fichier Word, un fichier PDF et enfin de sécuriser cette base des données. Données météo 2000-2020 Num Date TempératureMoyenne TempératureMax TempératureMin HumiditéMoyenne
+- activites_eleve:
+  - 1. Généralités
+  - Actions de l’élève
+  - Contenus sur lesquels portent les actions
+  - Restituer la définition des concepts : état, rapport, étiquette de rapport, « champ ajouter », « champ calculé »,
+  - « champ de synthèse », importation et exportation des données, sécurité d’une base des données …
+  - Indiquer les différents types d’états les différents modes de création des états la structure d’un état les différents styles et dispositions
+  - Expliquer le rôle d’un état les différentes modalités et options d’impression
+  - Différencier un état d’un formulaire
+  - Énumérer quelques sources d’importation de données et cibles d’exportation de données
+  - Expliquer les exigences ou les contraintes liées à l’importation et l’exportation de données
+  - Donner les avantages et les inconvénients liés à l’importation et à l’exportation de données
+  - 2. Importation de données
+  - Actions de l’élève
+  - Contenus sur lesquels portent les actions
+  - Créer la base de données « Données météo 2000-2020 » les requêtes qui extraient les données des 5 premières années et des 5 dernières années
+  - Cliquer successivement sur :
+  - - le menu « données externes »
+  - - le bouton « nouvelle source de données » du groupe « importer et lier »
+  - - le sous-menu « à partir d’un fichier » et
+  - - « Excel » pour afficher la boîte de dialogue
+  - « données externes - Feuille de calcul
+  - Excel »
+  - - le bouton « parcourir » pour choisir le fichier à partir de son emplacement
+  - Choisir les paramètres d’importation (emplacement du fichier, format) et cliquer sur le bouton « Ok » de la boîte de dialogue « Assistant importation de feuille de calcul »
+  - Suivre les instructions des boîtes de dialogue successives jusqu’à la fin de l’importation
+  - Observer le nom de la table des données importées dans le volet objet
+  - Ouvrir la table en mode création et ajouter un champ
+  - « Décennie »
+  - Saisir une série de 1 à 5 comme valeur correspond à chaque quinquennat (1=série 2005, 2= série 2010…
+  - 5=série 2020)
+  - 3. Exportation de données
+  - Actions de l’élève
+  - Contenus sur lesquels portent les actions
+  - Cliquer sur le menu « données externes » sur le bouton « Word » de la zone de liste « Plus » du groupe « exporter » pour afficher la boîte de dialogue
+  - « Exportation-Fichier RTF »
+  - Définir les options d’exportation (emplacement, format)
+  - Cliquer sur le bouton « Ok » pour fermer la boîte de dialogue
+  - Ouvrir le fichier exporté à partir de son emplacement et son nom
+  - Cliquer sur le bouton « Pdf » ou « xps » pour ouvrir la boîte de dialogue « Publier »
+  - Définir les options de publication (emplacement, format, taille, …)
+  - Cliquer sur le bouton « envoyer par courrier électronique » pour ouvrir la boîte de dialogue « envoyer l’objet comme » sur l’un des formats (xls, pdf, texte, …) et sur le bouton « ok »
+  - Observer l’ouverture soit du navigateur, soit d’un gestionnaire de messagerie par défaut pour envoyer le document via e-mail
+  - 4. Sécurité de la base des données
+  - Actions de l’élève
+  - Contenus sur lesquels portent les actions
+  - Démarrer Ms Access
+  - Cliquer ▪ sur le menu fichier et choisir la commande
+  - « ouvrir »
+  - ▪ sur le bouton « parcourir » pour afficher la boîte de dialogue « ouvrir »
+  - Choisir sur la boîte de dialogue qui s’affiche la base de données à partir de son emplacement et la commande ouvrir en mode exclusif de la liste déroulante « ouvrir »
+  - Cliquer sur le bouton « chiffrer avec mot de passe » de la commande « information » du menu fichier
+  - Saisir le mot de passe dans la boîte de dialogue qui s’affiche. confirmer
+  - Fermer la boîte de dialogue la base de données
+  - Ouvrir la base de données pour tester le mot de passe
+  - 5. Création des états
+  - Actions de l’élève
+  - Contenus sur lesquels portent les actions
+  - Cliquer sur l’onglet « créer » pour afficher les objets (icônes) et leurs modes de création sur l’icône « Assistant états » du groupe « états » pour afficher la boîte de dialogue « assistant état »
+  - Sélectionner la table (requête) concernée à partir de la liste déroulante tables/requêtes les champs de la zone de liste « champs disponibles » pour les faire passer dans la zone de liste « champs sélectionnés » ou sur le bouton >> pour faire passer tous les champs
+  - Cliquer sur le bouton « suivant » pour afficher les options de niveau de regroupement des données sur le champ « Quinquennat » du volet gauche pour le faire passer dans le volet droit comme 1er niveau de regroupement
+  - « Suivant » pour définir les options de tri et de synthèse des données sur le bouton « options de synthèse » pour calculer les valeurs moyennes, max et min par quinquennat
+  - Définir les options d’affichage (disposition + orientation)
+  - Cliquer sur le bouton « Suivant » pour enregistrer l’état sous un nom et choisir le mode d’affichage sur le bouton « terminer » pour fermer la boîte de dialogue « assistant état »
+  - Observer le nom de l’état qui apparaît dans le volet « objet »
+  - Cliquer avec le bouton droit de la souris sur le nom de l’état pour l’afficher en mode état (page, création, aperçu avant impression)
+  - Reprendre la procédure pour les autres états à créer
+  - Afficher l’état en mode « aperçu avant impression » pour définir les marges, l’orientation, le format de papier et les modalités d’impression
+  - Cliquer sur le bouton « imprimer » pour imprimer l’état.
+  - Écrire un algorithme qui décrit la procédure complète liée au traitement de cette activité
+- evaluation_items: - Restituer la définition des concepts : état, rapport, contrôle, « champ calculé», « champ de synthèse » - Donner les différents objets d’un état. - Restituer la définition des concepts : exportation de données et importation de données - Énumérer quelques formats d’importation et d’exportation de données dans une base de données
+- evaluation_situation: Les élèves du collège Alingba de Kamponde ont du mal à faire leur devoir car disent-ils, la bibliothèque est pauvre en documentation, très vétuste et n’a pas des documents récents sur le nouveau programme de SPTIC du DAS. La direction veut répondre à ce besoin et confie la tâche à l’enseignant des TIC de la 3e année des humanités scientifiques lui demandant d’informatiser la bibliothèque. Ce dernier demande aux élèves de répertorier tous les documents de la bibliothèque en spécifiant leur catégorie, l’auteur, la maison d’édition, l’année d’édition, la date d’acquisition, le nombre d’exemplaires et enfin de créer une base des données avec des formulaires pour entrer toutes ces données et des états pour produire le rapport permettant à la direction d’acquérir les nouveaux documents.
+
+### MTIC5.5 — Intelligence artificielle
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: intelligence artificielle 3e-HUM ; cours intelligence artificielle 3e année des Humanités (5e secondaire) RDC ; exercices intelligence artificielle 3e-HUM ; système expert
+- savoirs_essentiels: Système expert
+- competence: Traiter des situations faisant appel à : Système Expert.
+- exemple_situation: Pour aider son collègue de Mathématiques d’aborder la notion des polygones étudiée en géométrie en 7ème et 8ème année de l’EB, l’enseignant des TIC de 3ème année des humanités scientifiques demande à ses élèves d’écrire un algorithme permettant, en fonction des caractéristiques sur la forme (nombre de côtés, forme d’angles, …), de déterminer le nom d’un polygone sachant que l’ordre d’un polygone correspond au nombre de ses côtés. Les élèves sont appelés à utiliser les notions d’algorithmiques et créer un système expert permettant d’identifier et nommer un polygone.
+- activites_eleve:
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actionsds)
+  - Restituer la définition des concepts : polygone, intelligence, expert, algorithme, intelligence artificielle, système expert, cerveau, cerveau animal, cerveau humain
+  - Différencier
+  - - le cerveau animal du cerveau humain
+  - - l’intelligence humaine de l’intelligence animale, l’intelligence humaine de l’intelligence machine, si elles existent
+  - - l’algorithmique classique de l’intelligence artificielle
+  - - un programme simple d’un système expert
+  - Identifier dans son milieu, un domaine de la vie courante faisant usage de l’IA (représentation des formes, formalisation du raisonnement, apprentissage automatique, système expert, reconnaissance des formes, codes postaux, traduction linguistique, compréhension de la parole, …)
+  - Citer
+  - 3 exemples dans le règne animal et végétal où l’on observe un comportement (presque ou apparemment) intelligent.
+  - Expliquer les caractéristiques de l’intelligence humaine les caractéristiques de l’intelligence-machine
+  - Nommer le contenu d’un système expert (base de règles, base de faits, moteur d’inférences, interface d’utilisateur)
+  - Restituer la définition des concepts : base de règles, base de faits, moteur d’inférences, interface d’utilisateur d’un système expert
+  - Etablir la syntaxe d’une base de règles (SI (ensemble des conditions) ALORS (nouvelle connaissance))
+  - Ecrire un algorithme nommant un polygone dont l’ordre est 3 connaissant le nombre de côtés égaux et d’angles droits
+  - Dessiner l’ordinogramme traduisant cet algorithme
+- evaluation_items: - Donner un exemple de système expert dans les domaines ci-après : banque, médecine, industrie - Définir : intelligence artificielle, l’intelligence machine
+- evaluation_situation: Situation similaire Créer un système expert permettant de reconnaître la faune d’une forêt, de rechercher à quelle famille appartient un insecte trouvé partant de ses caractéristiques (ailes, volant, rampant, …).
+
+### MTIC5.6 — Apprentissage automatique
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: apprentissage automatique 3e-HUM ; cours apprentissage automatique 3e année des Humanités (5e secondaire) RDC ; exercices apprentissage automatique 3e-HUM
+- savoirs_essentiels: Apprentissage automatique
+- competence: Traiter des situations faisant appel à : Apprentissage automatique.
+- exemple_situation: L’enseignant de SVT de la 3e année des humanités scientifiques du collège Boboto à Kinshasa veut mettre en place un système expert permettant de reconnaître dans la faune et la flore d’une forêt, un animal trouvé partant de ses caractéristiques (règne, ordre, famille et genre). Il fait recours à son collègue des TIC, enseignant de la 3e année des humanités scientifiques, de l’aider à créer un système expert pouvant détecter et nommer un animal connaissant ses caractéristiques. L’enseignant des TIC à son tour demande aux élèves de cette classe d’écrire un algorithme permettant d’identifier et de nommer un animal trouvé dans la faune d’une forêt connaissant ses caractéristiques. Les élèves sont appelés à utiliser les notions d’algorithmique apprises depuis la 8e année de l’EB et créer un système expert permettant d’identifier et nommer un animal.
+- activites_eleve:
+  - Actions (de l’élève)
+  - Restituer la définition des concepts : intelligence artificielle, robot, robotique, robot pensant, e-learning, Apprentissage automatique (Machine Learning), Deep-learning, la domotique
+  - Différencier entre eux les concepts : e-learning, Apprentissage automatique, Machine learning, Deep-learning, système autonome la robotique de l’IA
+  - Rechercher sur internet 3 domaines de la vie courante de son milieu qui utilisent la robotique et expliquer
+  - 3 exemples de films qui font allusion à l’Intelligence
+  - Artificielle ou aux robots pensants
+  - 3 exemples de romans qui font allusion à l’IA ou aux robots pensants
+  - Établir le schéma d’un apprentissage normal par un homme les étapes d’apprentissage-machine par un ordinateur (Base d’entrainement, algorithme d’apprentissage, fonction de prédiction, erreur moyenne, exemples étiquetés (label) ou base de tests)
+  - Restituer la définition des concepts : Base d’entrainement, algorithme d’apprentissage, fonction de prédiction, erreur moyenne, exemple étiqueté ou base de tests dans le cadre de l’apprentissage-machine
+  - Écrire un algorithme qui explique le processus d’identification
+  - (d’apprentissage) et de classification de nouvelles espèces végétales par l’ordinateur
+  - Écrire un algorithme identifiant et nommant un animal trouvé dans la faune d’une forêt connaissant ses caractéristiques
+  - Dessiner l’ordinogramme traduisant cet algorithme
+- evaluation_items: - Citer 3 exemples des systèmes qui utilisent l’apprentissagemachine - Définir l’apprentissage automatique pour une machine
+- evaluation_situation: Créer un système expert permettant de reconnaître, de rechercher et de nommer dans la faune et la flore d’une forêt, dans quelle famille appartient un insecte trouvé partant de ses caractéristiques (ailes, volant, rampant, …).
+
+### MTIC5.7 — ALGORITHME DE RECHERCHE MinMax
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: algorithme de recherche minmax 3e-HUM ; cours algorithme de recherche minmax 3e année des Humanités (5e secondaire) RDC ; exercices algorithme de recherche minmax 3e-HUM
+- savoirs_essentiels: Algorithme de recherche MinMax
+- competence: Traiter des situations faisant appel à : Algorithmes de recherche MinMax.
+- exemple_situation: L’élève Junior Kankuenda de 3e année des humanités scientifiques au Collège Saint Georges de Kinshasa est un passionné du jeu de dame dans son quartier. Un jour, il décide de jouer à ce jeu dans l’ordinateur de la maison. A sa grande surprise, il n’arrive pas à franchir le niveau trois et battre l’ordinateur. Offusqué et voulant en savoir plus sur l’intelligence de l’ordinateur, il consulte l’internet pour savoir d’où vient l’intelligence de l’ordinateur et ne pige pas grandchose. Il décide de poser le problème à son enseignant des TIC pour lui expliquer le phénomène « Intelligence de l’ordinateur ». L’enseignant des TIC voyant sa passion, sa volonté et sa détermination à plus de connaissance, et faire profiter de la question autres élèves, leur remet le jeu du pendu dont l’explication ci-dessous. Il leur demande d’analyser le jeu pour le comprendre, de créer une maquette, d’écrire l’algorithme et de le programmer en langage Python ou en C. Jeu du pendu : deviner les mots Le but du jeu est de deviner en moins de 7 essais un mot que seul l'ordinateur connaît. Pour mener à bien votre mission, vous allez proposer une lettre : • si la lettre est correcte alors, celle‐ci s'affiche à sa place dans le mot à deviner ; • si la lettre est incorrecte, alors, votre nombre d'essais diminue de 1. Exemple : Supposons que le mot à deviner soit « bonjour ». Vous proposez la lettre « o », cette dernière se trouve dans le mot, l'ordinateur affiche donc *o**o**. Si vous proposez ensuite la lettre « u », l'ordinateur affiche : *o**ou*. Autrement dit : • lorsqu'une lettre est correcte, le nombre d'essais reste inchangé ; • lorsqu'une lettre est incorrecte, le nombre d'essais diminue de 1 ; • lorsque tout le mot a été deviné, vous avez gagné ; • lorsque le nombre d'essais est à zéro (0), vous avez perdu.
+- activites_eleve:
+  - Restituer la définition des concepts : intelligence artificielle,
+  - Algorithme de recherche MiniMax, Robotique, elearning, Apprentissage automatique (Machine
+  - Learning), Deep-learning, cerveau, réseaux de neurones, robot, robotique, robots pensant, ordinateur quantique, ordinateur pensant/intelligent
+  - Citer
+  - 3 exemples de jeux qui utilisent l’intelligence artificielle et/ ou système intelligent : Jeu d’Echec
+  - (Victoire de l’ordinateur contre X, du GO), 2 exemples de victoires de l’ordinateur sur l’humain dans les jeux
+  - Expliquer le concept « apprentissage » pour un humain le concept d’apprentissage pour une machine, un robot ou un ordinateur
+  - Différencier les robots usuels (de signalisation routière) des robots pensants, les ordinateurs actuels des ordinateurs quantiques et pensants
+  - Déterminer le fonctionnement des algorithmes de recherche
+  - MiniMax et MegaMax en programmation de jeu, leurs avantages et leurs limites
+  - Choisir un éditeur de code : C ou Python
+  - Identifier les différentes variables (Mot proposé, Mot cherché,) et fonctions
+  - Déclarer les différentes variables
+  - Définir les procédures et fonctions pour :
+  - ▪ la saisie d'un caractère
+  - ▪ l’initialisation des caractères correspondant dans le mot caché
+  - ▪ gérer le décompte du nombre d’essais en cas d’un caractère non correspondant
+  - ▪ la sanction ou l’issue du jeu (Si motProposer == motCherche GAGNE ;Si nombre d'essais == 0 PERDU)
+  - Écrire l’algorithme qui permet
+  - ▪ la saisie d'un caractère
+  - ▪ l’initialisation des caractères correspondant dans le mot caché
+  - ▪ de gérer le décompte du nombre d’essais en cas d’un caractère non correspondant
+  - ▪ la sanction à l’issue du jeu (Si motProposé
+  - == motCherché GAGNE ;Si nombre d'essais == 0 PERDU)
+  - Utiliser l’algorithme de recherche MiniMax pour le même jeu et le comparer avec l’algorithme classique
+  - Programmer le jeu en Python ou en C en intégrant la recherche
+  - MiniMax avec commentaires sur chaque partie importante du programme
+  - Compiler le code
+  - Observer les erreurs de syntaxe
+  - Corriger les erreurs de syntaxe
+  - Tester le programme et corriger les erreurs de logique
+  - Décrire le fonctionnement du jeu les contraintes et les grandes difficultés liées à la programmation de ce jeu les limites liées à cette programmation de jeu et les perspectives ou possibles futures améliorations
+  - (Algorithme de MinMax, MégaMax ou AlphaBéta) d’autres extensions et applications de ces algorithmes
+- evaluation_items: - Restituer la définition des concepts : fonction, procédure - Donner l’importance des procédures appelantes et appelées - Différencier les procédures des fonctions - Identifier les limites de l’algorithme de recherche MiniMax
+- evaluation_situation: Pour faire comprendre l’importance de la notion de repère à deux dimensions aux élèves du primaire, l’enseignant des TIC de la 3e année des humanités scientifiques demande à ses élèves de réaliser un programme qui permettrait de faire rebondir une balle sur les bords de l'écran de la figure cidessous (gauche). Afin de faciliter la programmation, il rajoute une couronne d'étoiles qui permettra de simplifier les tests lorsque la balle arrivera sur un bord (figure de droite). Figure 15.1 - Balle rebondissant La balle, qui est symbolisée par le caractère 'O' démarre à la position [4;4]. Elle part suivant le vecteur d'abscisse +1 et d'ordonnée +1. Lorsqu'elle arrive sur un bord vertical, il suffit d'inverser le sens de déplacement selon l'axe des ordonnées. De même, si la balle arrive sur un bord horizontal, on inverse le sens du déplacement selon l'axe des abscisses.
+
+### MTIC5.8 — Algorithmes appliqués en math, svt et spttic
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: algorithmes appliqués en math, svt et spttic 3e-HUM ; cours algorithmes appliqués en math, svt et spttic 3e année des Humanités (5e secondaire) RDC ; exercices algorithmes appliqués en math, svt et spttic 3e-HUM ; algorithmes appliqués en maths, svt et spttic
+- savoirs_essentiels: Algorithmes appliqués en MATHs, SVT et SPTTIC
+- competence: Traiter des situations faisant appel à : Algorithmes appliqués en MATHs, SVT et SPTIC.
+- exemple_situation: Le Collège Saint Cyprien de Kinshasa/Ngaliema dispose de deux laboratoires des MATHs, SPTIC et SVT équipés d’un matériel diversifié. Pour assurer un meilleur suivi et archivage des manipulations de laboratoires d’année en année, l’enseignant des TIC de la 3e année des humanités scientifiques désire numériser les modes opératoires des différentes manipulations partant des notices et inscriptions portées sur chaque équipement. Il regroupe ses élèves en fonction de trois sous-domaines et leur demande : - de répertorier les différentes manipulations effectuées par les élèves de la 7e année de l’EB ainsi que leurs modes opératoires (5 manipulations pertinentes) - de créer des algorithmes qui automatisent les protocoles et les modes opératoires de ces différentes manipulations.
+- activites_eleve:
+  - Restituer la définition des concepts : intelligence artificielle, système expert, improvisation, entrainement et anticipation, adaptabilité, évolutivité
+  - Identifier les domaines de la vie courante faisant appel à l’IA
+  - (synthèse vocale, reconnaissance des formes, traitement de signal et d’image, représentation de la perception, reproduction du vivant, traduction et interprétation, la reconnaissance vocale, la reconnaissance visuelle/faciale
+  - Citer
+  - 3 exemples de systèmes experts en mathématique
+  - 3 exemples de systèmes experts en physique
+  - 3 exemples de systèmes experts en chimie
+  - 3 exemples de systèmes experts en SVT
+  - 3 exemples de jeux dotés d’un système intelligent
+  - 3 exemples de films qui font la promotion de l’IA
+  - 3 exemples d’appareils qui utilisent l’IA (Téléphone androïde, Smartphone, IPhone, TV Samsung
+  - QLED)
+  - 3 exemples de plateformes qui utilisent l’IA, Google,
+  - Facebook,
+  - 3 langages de programmation dotés de modules pour l’IA
+  - Créer la base de données du matériel pour les labos de
+  - SPTIC avec ses différents objets : tables, requêtes, formulaires, états
+  - Recenser les fiches de différentes manipulations de 7e par discipline/ sous-domaine
+  - Dessiner l’ordinogramme traduisant le mode opératoire de chaque manipulation
+  - Créer les algorithmes qui traduisent le mode opératoire de chaque manipulation
+  - Programmer les différentes manipulations en Python ou en C
+  - Compiler le programme et corriger les erreurs de syntaxe
+  - Exécuter le programme et corriger les erreurs de logiques
+- evaluation_items: - Citer un système expert dans les domaines ci-après : banque, médecine, industrie - Expliquer le concept d’apprentissage pour un algorithme, un programme ou une machine
+- evaluation_situation: Situation similaire Créer des systèmes experts permettant de reconnaître la faune et la flore d’une forêt, de rechercher à quelle famille appartient un insecte trouvé partant de ses caractéristiques (ailes, volant, rampant, …)
