@@ -1,0 +1,1008 @@
+---
+layout: default
+title: "Sciences de la vie et de la terre — 4e année des Humanités (6e secondaire) — Humanités scientifiques"
+description: "Programme officiel RDC : Sciences de la vie et de la terre — 4e année des Humanités (6e secondaire) — Humanités scientifiques. Matrices : savoirs essentiels, compétence, situation, activités, évaluation."
+titre: "Sciences de la vie et de la terre — 4e année des Humanités (6e secondaire) — Humanités scientifiques"
+matiere: Sciences de la vie et de la terre
+pays: RDC
+langue: fr
+niveau: 4e-HUM
+option: Humanités scientifiques
+type_contenu: "programme officiel (matrices : savoirs essentiels, compétence, situation, activités, évaluation)"
+base: programme_officiel
+source: "Programme éducatif officiel RDC (MEPST / DIPROMAD), mis en forme par ECOLIA — https://ecolia-course.pages.dev"
+nb_matrices: 30
+---
+
+# Sciences de la vie et de la terre — 4e année des Humanités (6e secondaire) — Humanités scientifiques
+
+Chaque bloc `###` est autonome : il correspond à une matrice du programme officiel (code officiel dans le titre).
+Contenu repris du programme ; aucune correction ni résolution n'y est ajoutée.
+
+## Index
+
+- `MSVT6.1` Cytologie
+- `MSVT6.2` Cytologie
+- `MSVT6.3` Cytologie
+- `MSVT6.4` Cytologie
+- `MSVT6.5` Cytologie
+- `MSVT6.6` Physiologie
+- `MSVT6.7` Physiologie humaine
+- `MSVT6.8` Physiologie humaine
+- `MSVT6.9` Génétique
+- `MSVT6.10` Génétique
+- `MSVT6.11` Génétique
+- `MSVT6.12` Génétique
+- `MSVT6.13` . : génétique
+- `MSVT6.14` . génétique humaine
+- `MSVT6.15` Génétique humaine
+- `MSVT6.16` Hérédité
+- `MSVT6.17` Hérédité
+- `MSVT6.18` Hérédité
+- `MSVT6.19` Hérédité
+- `MSVT6.20` Génétique
+- `MSVT6.21` Évolution
+- `MSVT6.22` Geologie
+- `MSVT6.23` Écologie
+- `MSVT6.24` Écologie
+- `MSVT6.25` Ecologie
+- `MSVT6.27` Ecologie
+- `MSVT6.28` Ecologie
+- `MSVT6.30` Ecologie
+- `MSVT6.32` Ecologie
+- `MSVT6.33` Ecologie
+
+---
+### MSVT6.1 — Cytologie
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: cytologie 4e-HUM ; cours cytologie 4e année des Humanités (6e secondaire) RDC ; exercices cytologie 4e-HUM ; cycle cellulaire
+- savoirs_essentiels: Cycle cellulaire
+- competence: Traiter des situations faisant appel à : Cycle cellulaire.
+- exemple_situation: Les élèves de la 4ème année des Humanités Scientifiques au Complexe Scolaire GOMBELE sont butés à un problème ayant trait à la formation et à la division cellulaire. Se rappelant que la cellule représente l’unité structurelle, fonctionnelle et reproductrice, bon nombre d’entre eux se posent la question sur le moment exact où la cellule se forme et se divise. L’enseignant lève l’équivoque en affirmant que la cellule subit une série des transformations entre l’instant où elle est formée et le moment où elle se divise. Il soumet ses apprenants à un travail au cours duquel ils doivent distinguer et expliquer les différentes étapes et événements qui ont lieu lors de ces transformations.
+- activites_eleve:
+  - Description de la cellule
+  - Distinguer les différents compartiments d’une cellule.
+  - Caractériser une cellule qui renferme un noyau entouré par une membrane.
+  - Identifier la structure caractéristique d’un noyau cellulaire entouré par une membrane.
+  - Étapes du cycle cellulaire : Interphase l’élève)
+  - Expliquer l’expression : « la cellule au repos ».
+  - Caractériser une cellule au repos.
+  - Distinguer les différentes phases d’une cellule au repos.
+  - Décrire chaque phase d’une cellule au repos.
+  - Nommer la phase de repos d’une cellule.
+  - Étapes du cycle cellulaire : Mitose
+  - Relever le principe fondamental de la mitose.
+  - Distinguer les différentes phases de la mitose.
+  - Caractériser
+  - Etablir le bilan (résultat) de la mitose
+  - Déterminer les rôles de la mitose chez les animaux les rôles de la mitose chez les végétaux.
+  - Identifier les facteurs d’altération de la mitose.
+  - Comparer la mitose animale et la mitose végétale.
+  - Expliquer le processus de la mort cellulaire.
+  - Représenter le graphique du cycle cellulaire.
+  - Interpréter
+  - Méiose
+  - Actions (de l’élève)
+  - Expliciter le terme « méiose ».
+  - Identifier les cellules produites lors la méiose.
+  - le siège du déroulement de la méiose dans l’organisme.
+  - les différentes divisions de la méiose.
+  - Décrire chaque phase de la méiose.
+  - Caractériser
+  - Identifier les produits de la méiose.
+  - Etablir le bilan (le résultat) de la méiose.
+  - les conséquences génétiques de la méiose.
+  - Distinguer les caractéristiques des produits de la méiose.
+- evaluation_items: 1. Exemples d’items a. Restituer la définition des termes : cycle cellulaire ; interphase ; mitose ; méiose. b. Enumérer, dans l’ordre chronologique, les différentes phases du cycle cellulaire. c. Établir la différence entre une cellule au « repos » et une cellule en division. 2. Situation similaire à traiter Etablir un tableau de comparaison entre la mitose et la méiose.
+
+### MSVT6.2 — Cytologie
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: cytologie 4e-HUM ; cours cytologie 4e année des Humanités (6e secondaire) RDC ; exercices cytologie 4e-HUM ; anomalies chromosomiques
+- savoirs_essentiels: Anomalies chromosomiques
+- competence: Traiter des situations faisant appel à : Anomalies chromosomiques.
+- exemple_situation: Un couple avait tenté de se séparer, aussitôt après la naissance d’un garçonnet qui présentait diverses malformations physiques. La présence d’une fille, élève de la 4ème année des Humanités Scientifiques, a permis de dissiper le malentendu. En effet, s’étant référée à ses notes des SVT en la matière, elle a porté à la connaissance du couple et de quelques membres de la famille que les signes présentés par l’enfant étaient la conséquence des erreurs des cellules sexuelles des parents lors d’un processus de la division cellulaire appelée méiose. Ces erreurs sont d’ordre génétique et se nomment anomalies chromosomiques. Elles sont souvent causées par une modification brusque et spontanée du génome, d’une cellule, du tissu ou d’un organisme.
+- activites_eleve:
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions de l’élève)
+  - Identifier l’origine des anomalies chromosomiques.
+  - Nommer ces modifications brusques et spontanées.
+  - les différents types d’anomalies chromosomiques. Caractériser
+  - Énumérer quelques cas d’anomalies chromosomiques humaines.
+  - Distinguer les signes physiques d’un sujet atteint du mongolisme.
+  - Déterminer conséquences des anomalies chromosomiques chez les humains.
+- evaluation_items: 1. Exemples d’items a. Quelles sont les origines des anomalies chromosomiques ? b. Distinguer et différencier les principaux types d’anomalies chromosomiques. 2. Situation similaire à traiter Choisir une anomalie chromosomique humaine, parmi celles-ci proposées : syndrome de Down ; syndrome de Klinefelter ; syndrome de Turner ; syndrome du cri de chat ; syndrome de l’X-fragile, et la décrire (origine, causes, signes cliniques, conséquences, possibilités de traitement, prise en charge des malades).
+
+### MSVT6.3 — Cytologie
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: cytologie 4e-HUM ; cours cytologie 4e année des Humanités (6e secondaire) RDC ; exercices cytologie 4e-HUM ; reproduction
+- savoirs_essentiels: Reproduction
+- competence: Traiter des situations faisant appel à : Reproduction.
+- exemple_situation: A l’issue d’un débat organisé dans la salle de classe par l’enseignant des SVT de la 4ème année d’une école secondaire de la place, et ayant porté sur une théorie biologique selon laquelle tout être vivant ne peut provenir que d’un autre être vivant qui lui ressemble, les élèves ont été appelés à réaliser une série des travaux sur plusieurs thèmes relatifs au processus de la reproduction.
+- activites_eleve:
+  - Reproduction asexuée
+  - Expliquer le concept « reproduction ».
+  - Distinguer les principaux types de reproduction.
+  - Relever le principe fondamental de la reproduction asexuée.
+  - Identifier les différentes formes de la reproduction asexuée.
+  - les avantages de la reproduction asexuée.
+  - les inconvénients de la reproduction asexuée.
+  - Nommer les produits de la reproduction asexuée
+  - Caractériser
+  - Reproduction sexuée : Sexe et caractères sexuels
+  - Actions (de l’élève)
+  - Expliciter le terme « sexe ».
+  - Différencier les types de sexe.
+  - Identifier les caractères sexuels primaires chez les pubères.
+  - les caractères sexuels secondaires chez les pubères.
+  - Reproduction sexuée :
+  - Fonctions des organes de l’appareil génital mâle
+  - Actions (de l’élève)
+  - Distinguer les différents organes de l’appareil génital mâle.
+  - Identifier le rôle de chaque organe de l’appareil génital mâle.
+  - Schématiser l’appareil génital mâle.
+  - Reproduction sexuée : Régulation du fonctionnement de l’appareil reproducteur mâle
+  - Établir le lien entre le cerveau et les glandes sexuelles.
+  - Identifier les régions du cerveau productrices des hormones liées à la sexualité.
+  - le(s) site(s) d’élaboration des hormones sexuelles masculines.
+  - les hormones sexuelles masculines.
+  - Distinguer les actions exercées par les hormones sexuelles sur la sexualité masculine.
+  - Énumérer les conséquences de manque et d’excès d’hormones chez le mâle.
+  - Reproduction sexuée : Troubles sexuels l’élève)
+  - Identifier les différents troubles sexuels chez l’homme.
+  - les conséquences des troubles sexuels chez l’homme.
+  - Proposer quelques remèdes en cas des troubles sexuels chez l’homme.
+  - Distinguer les signes caractéristiques de l’andropause.
+  - 6. Reproduction sexuée : Fonctions des organes de l’appareil génital femelle l’élève)
+  - Distinguer les différents organes de l’appareil génital femelle
+  - Identifier le rôle de chaque organe de l’appareil génital femelle
+  - Schématiser l’appareil génital femelle.
+  - 7. Reproduction sexuée : Régulation du fonctionnement de l’appareil génital femelle l’élève)
+  - Identifier les régions du cerveau productrices des hormones liées à la sexualité.
+  - le(s) site(s) de production des hormones sexuelles femelles.
+  - Catégoriser les hormones sexuelles féminines.
+  - Distinguer les actions exercées par les hormones sexuelles sur la sexualité féminine.
+  - Énumérer les conséquences de manque et d’excès d’hormones chez la femelle.
+  - . Reproduction sexuée : Spermatogenèse
+  - Actions (de l’élève)
+  - Distinguer les principaux phénomènes nucléaires de la reproduction sexuée.
+  - les différentes phases de la spermatogenèse.
+  - les principaux stades cellulaires de la spermatogenèse.
+  - Nommer le processus de la formation des spermatozoïdes.
+  - les organes qui assurent le processus de la formation des spermatozoïdes.
+  - Établir le bilan de la spermatogenèse.
+  - Reproduction sexuée : Sperme et spermatozoïdes
+  - Actions (de l’élève)
+  - Différencier le sperme de spermatozoïde.
+  - Identifier les sites de production du sperme.
+  - le site de formation des spermatozoïdes.
+  - Relever la composition chimique du sperme la composition structurale du spermatozoïde.
+  - Préciser le rôle du sperme le rôle des spermatozoïdes
+  - Identifier les anomalies du sperme et de spermatozoïde.
+  - Schématiser le spermatozoïde.
+  - 10.
+  - Reproduction sexuée : Ovogenèse
+  - Actions (de l’élève)
+  - Distinguer les principaux processus de la production des gamètes femelles.
+  - Identifier l’organe d’élaboration des gamètes femelles.
+  - les différentes périodes d’élaboration des gamètes femelles.
+  - Caractériser les différentes phases d’élaboration des gamètes femelles.
+  - Établir le bilan de la production des gamètes femelles..
+- evaluation_items: 1. Exemples d’items a. Distinguer les différentes formes de reproduction asexuée. b. Donner les avantages et les inconvénients de la reproduction asexuée. c. Comparer la spermatogenèse et l’ovogenèse. 2. Situation similaire à traiter Compléter le tableau suivant tel que demandé. ANIMAUX VEGETAUX MALES FEMELLES MALES FEMELLES Gamétogenèse Glandes sexuelles Cellules germinales diploïdes Cellules germinales haploïdes
+
+### MSVT6.4 — Cytologie
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: cytologie 4e-HUM ; cours cytologie 4e année des Humanités (6e secondaire) RDC ; exercices cytologie 4e-HUM ; cycle menstruel
+- savoirs_essentiels: Cycle menstruel
+- competence: Traiter des situations faisant appel à : Cycle menstruel.
+- exemple_situation: Une dame enceinte s’interroge à propos de la date à laquelle elle a eu la grossesse. Son mari pense que la fécondation a eu lieu dès leur premier rapport sexuel Selon les dates en rapport avec les règles, l’utilisation de contraceptif que la dame notait sur un calendrier ; ce couple a eu des rapports sexuels les jours suivants : 3 décembre, 15 janvier ,7 février ,13 février et 20 février. L’enseignant de SVT de la 4ème année des humanités scientifiques présente la situation de ce couple en classe et demande à ses élèves de déterminer la durée du cycle menstruel de cette dame et la date probable de la conception.
+- activites_eleve:
+  - Cycle ovarien
+  - Décrire les caractéristiques du cycle ovarien.
+  - les différentes phases du cycle ovarien.
+  - Expliquer chaque phase.
+  - Schématiser les différentes phases.
+  - Exploiter le calendrier
+  - Déterminer la période de fécondation.
+  - la durée du cycle la date probable de la conception
+  - Cycle utérin
+  - Actions (de l’élève)
+  - Décrire la structure de la paroi de l’utérus.
+  - la couche superficielle de la paroi de l’utérus.
+  - l’aspect de l’endomètre durant la phase folliculaire et la phase lutéale.
+  - Déterminer le rôle physiologique de la glaire cervicale.
+  - les caractéristiques des cycles : court, moyen, long.
+  - Enumérer les différentes hormones chez la femme.
+  - Indiquer le rôle de l’œstradiol.
+  - le rôle de la progestérone.
+  - Anomalies du cycle menstruel l’élève)
+  - Enumérer les anomalies du cycle menstruel.
+  - Rechercher les causes de la dysménorrhée, l’aménorrhée, la leucorrhée
+  - Expliquer la ménopause.
+  - Déterminer les symptômes en relation avec la ménopause.
+  - Enumérer les conséquences de la ménopause
+- evaluation_items: Quelles sont les caractéristiques du cycle ovarien ? Expliquer les différentes phases du cycle ovarien. Quels sont les rôles physiologiques de la glaire cervicale?
+- evaluation_situation: Le tableau ci-dessous, colorier en rouge les jours où un rapport sexuel peut entrainer une fécondation et en vert les jours où un rapport n’entraine généralement pas de fécondation.
+
+### MSVT6.5 — Cytologie
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: cytologie 4e-HUM ; cours cytologie 4e année des Humanités (6e secondaire) RDC ; exercices cytologie 4e-HUM ; fécondation
+- savoirs_essentiels: Fécondation
+- competence: Traiter des situations faisant appel à : Fécondation.
+- exemple_situation: Il existe plusieurs modes de reproduction chez les êtres vivants. Pour les êtres supérieurs, leur mode de reproduction le plus connu est la reproduction sexuée. La fécondation est un stade. Il en existe de deux types : externe et interne. Au cours de la fécondation externe, les deux gamètes mâles et femelles se rencontrent en dehors des appareils reproducteurs de géniteurs (cas de l’oursin); tandis qu’à la fécondation interne, les deux gamètes se rencontrent dans l’appareil reproducteur femelle (cas chez les humains). Pour développer ce concept « fécondation », l’enseignant donne un devoir à ses élèves de décrire les grandes étapes de ce phénomène, aussi bien chez les végétaux que chez les animaux.
+- activites_eleve:
+  - Fécondation interne et externe
+  - Expliquer l’expression chromosomique de la fécondation.
+  - Déterminer les sortes de fécondation.
+  - Différencier la fécondation interne de l’externe.
+  - Décrire les étapes de la fécondation interne et externe.
+  - Localiser le lieu de la fécondation interne.
+  - Expliquer le mécanisme de la fusion de deux gamètes.
+  - Nommer le produit de la fusion.
+  - Distinguer la caryogamie du zygote.
+  - Schématiser les étapes de la fécondation chez les mammifères.
+  - Fécondation artificielle
+  - Expliquer le principe de la fécondation artificielle.
+  - Distinguer les différents types de la fécondation artificielle.
+  - Identifier les différentes techniques de fécondation artificielle.
+  - Comparer
+  - Gestation (Période embryonnaire)
+  - Restituer la définition de la gestation.
+  - Donner quelques termes synonymes de la gestation.
+  - Distinguer les différentes périodes de la gestation.
+  - les différents stades de la période embryonnaire.
+  - Caractériser Chaque stade de la période embryonnaire.
+  - Schématiser les différentes étapes de la période embryonnaire.
+  - 4. Gestation (Nidation)
+  - Distinguer les différentes étapes de l’implantation de l’œuf fécondé dans la matrice.
+  - Relever les conséquences de l’implantation.
+  - Identifier les annexes embryonnaires.
+  - le rôle de chaque annexe embryonnaire.
+  - Schématiser les annexes embryonnaires.
+  - Organogenèse et Période fœtale
+  - Distinguer les différents feuillets embryonnaires.
+  - les différents tissus et organes selon l’origine du feuillet.
+  - Dresser un tableau du développement du fœtus de la première semaine à la dernière semaine de la grossesse.
+  - Distinguer les différents types de grossesses multiples.
+  - les différents types des jumeaux.
+  - Caractériser les vrais jumeaux.
+  - Identifier les grossesses pathologiques.
+  - Accouchement
+  - Action (de l’élève) Contenus (sur lesquels portent les actions de l’élève)
+  - Déterminer le temps qu’intervient l’accouchement.
+  - les différentes étapes du déroulement de l’accouchement.
+  - Caractériser chaque étape du déroulement de l’accouchement.
+  - Distinguer les techniques de surveillance et de prévention d’un accouchement normal.
+  - les techniques de surveillance et de prévention d’un accouchement compliqué.
+  - Relever les signes d’un accouchement prématuré.
+  - les causes d’un accouchement prématuré.
+  - Déterminer les différents moyens de traitement d’un accouchement prématuré.
+  - Méthodes contraceptives
+  - Distinguer les principaux types de moyens de contraception.
+  - Relever les avantages des moyens de contraception.
+  - les inconvénients des moyens de contraception.
+  - Dresser un tableau général comparatif des moyens de contraception.
+  - Gamétogenèse chez les végétaux à fleurs
+  - Décrire une fleur les étapes de la formation des cellules reproductrices mâles de la fleur.
+  - les étapes de la formation des cellules reproductrices femelles de la fleur.
+  - Nommer le processus de formation des cellules sexuelles mâles chez les végétaux à fleurs.
+  - le processus de formation des cellules femelles chez les végétaux à fleurs.
+  - les cellules sexuelles mâles et femelles des végétaux à fleurs.
+  - les végétaux à fleurs.
+  - Schématiser la gamétogénèse chez les végétaux à fleurs.
+  - Fécondation chez les végétaux à fleurs
+  - Nommer le processus de la fécondation chez les végétaux à fleurs.
+  - Identifier les facteurs exogènes qui interviennent dans la fécondation chez les végétaux à fleurs.
+  - Décrire le processus de la fécondation chez les végétaux à fleurs.
+  - Schématiser
+  - Distinguer les différents types de fécondation chez les végétaux à fleurs.
+- evaluation_items: 1. Exemples d’items a) Comparer les méthodes contraceptives masculines et féminines. b) Expliquer les étapes de la fécondation chez les plantes à fleurs. c) Quelle est la conséquence de la fécondation ? 2. Situation similaire à traiter Tableau à compléter en tenant compte de la fécondation interne ou externe Fécondation interne Fécondation externe Poisson Oursin Tortue
+
+### MSVT6.6 — Physiologie
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: physiologie 4e-HUM ; cours physiologie 4e année des Humanités (6e secondaire) RDC ; exercices physiologie 4e-HUM ; système immunitaire
+- savoirs_essentiels: Système immunitaire
+- competence: Traiter des situations faisant appel à : Système immunitaire.
+- exemple_situation: Les élèves de la 4èmeannée des humanités scientifiques ont appris que l’organisme humain évolue dans un environnement hétérogène. On y trouve une multitude d’éléments qui lui sont étrangers et qui peuvent être à l’origine des maladies diverses. Curieux de savoir comment l’organisme se défend contre l’agression microbienne afin de maintenir son intégrité, les élèves recourent à leur enseignant de SVT pour en savoir plus. Ce dernier leur explique qu’il existe des barrières naturelles qui défendent l’organisme. Il les envoie sur le Net pour les éléments qui constituent le système immunitaire.
+- activites_eleve:
+  - intégrité et immunité
+  - Actions (de l’élève)
+  - Identifier les barrières naturelles de l’organisme.
+  - les principales cellules immunitaires de l’organisme.
+  - Déterminer l’origine des cellules immunitaires.
+  - le rôle des anticorps, leucocytes, antigènes dans l’organisme.
+  - Identifier les éléments endogènes qui maintiennent l’organisme en état.
+  - les éléments exogènes qui déséquilibrent l’organisme.
+  - Différencier le soi et le non soi.
+  - Expliciter la spécificité de lymphocyte B et T.
+  - Déterminer la structure de récepteurs membranaires
+  - Réponses immunitaires
+  - Actions (de l’élève)
+  - Distinguer les différents types d’immunité.
+  - Décrire les étapes de la phagocytose (immunité non spécifique).
+  - Expliquer les mécanismes d’action d’une réponse spécifique à médiation cellulaire et humorale.
+  - les phases de la réponse spécifique à médiation cellulaire et humorale.
+  - les mécanismes aboutissant à la neutralisation et à l’élimination des antigènes.
+  - Schématiser la phagocytose.
+- evaluation_items: - Quelles sont les cellules responsables des réponses immunitaires ? - Indiquer l’origine des cellules immunitaires ? - Citer les mécanismes qui conduisent à l’élimination des antigènes ?
+- evaluation_situation: Après avoir maraudé dans le verger de l’école, Makola et Zimba élèves de l’institut Ntetembwa, à Matadi ont des écorchures aux jambes. Trois jours après, Zimba a des douleurs avec rougeurs et des pus au niveau des écorchures, qui semblent se fermer. Alors que chez Makola, les écorchures sèchent et se cicatrisent normalement, sans application de médicament et sans douleurs ni pus. Expliquer pourquoi les écorchures de Zimba sont douloureuses et celles de Makola sèchent et se cicatrisent.
+
+### MSVT6.7 — Physiologie humaine
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: physiologie humaine 4e-HUM ; cours physiologie humaine 4e année des Humanités (6e secondaire) RDC ; exercices physiologie humaine 4e-HUM ; dysfonctionnement du système immunitaire
+- savoirs_essentiels: Dysfonctionnement du système immunitaire
+- competence: Traiter des situations faisant appel à : Dysfonctionnement du système immunitaire.
+- exemple_situation: Les bactéries, les virus et les autres parasites sont des agresseurs potentiels de notre organisme. Ils sont définis comme éléments non soi. Ils se diffèrent des antigènes par le fait qu’ils sont des microorganismes pathogènes. L’enseignant de SVT de la 4ème année des humanités scientifiques demande à ses élèves de faire une recherche sur le Net pour identifier l’origine, les causes et les caractéristiques de la faiblesse du système immunitaire et d’en déterminer les conséquences.
+- activites_eleve:
+  - Déficit immunitaire
+  - Décrire l’immunodéficience.
+  - Déterminer l’origine de l’immunodéficience.
+  - Distinguer les types d’immunodéficiences selon l’origine.
+  - Expliquer les mécanismes d’allergie.
+  - les mécanismes des maladies auto-immunes.
+  - Déterminer les causes des maladies auto-immunes( diabète du type 1,…)
+  - Déficits immunitaires acquis (cas du SIDA)
+  - Décrire le virus du SIDA.
+  - Déterminer le mode de transmission du VIH.
+  - Expliquer le concept rétrovirus.
+  - les modes de transmission du VIH
+  - Indiquer les phases de l’infection par le VIH.
+  - les moyens de prévention du VIH/SIDA.
+  - la raison pour laquelle les lymphocytes T4 et les macrophages sont qualifiés de « réservoir à virus ».
+  - Expliquer l’affaiblissement du système immunitaire par le VIH.
+- evaluation_items: - Expliquer les concepts suivants : allergie, maladie auto-immune, rétrovirus - Représenter la carte d’identité du VIH. - Expliquer comment le VIH/SIDA affaiblit l’organisme ?
+- evaluation_situation: La maladie à virus Ebola sévit actuellement depuis quelques années à l’Est de la RD Congo. Un déficit immunitaire remarquable accentué par affaiblissement de l’organisme a entrainé des maladies et des décès. Les élèves sont appelés à établir le parallélisme entre le Sida et Ebola.
+
+### MSVT6.8 — Physiologie humaine
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: physiologie humaine 4e-HUM ; cours physiologie humaine 4e année des Humanités (6e secondaire) RDC ; exercices physiologie humaine 4e-HUM ; aides à la réponse immunitaire
+- savoirs_essentiels: Aides à la réponse immunitaire
+- competence: Traiter des situations faisant appel à : Aides à la réponse immunitaire.
+- exemple_situation: Malgré la complexité et la performance du système immunitaire pour lutter contre les agresseurs microbiens qui, pendant la période d’incubation, prolifèrent et affaiblissent le système immunitaire. L’organisme a besoin d’aide supplémentaire qui peut être préventive ou curative. Les élèves déterminent les différentes techniques (aides) médicales capables de restaurer le système immunitaire.
+- activites_eleve:
+  - Actions (de l’élève)
+  - Énumérer les techniques médicales permettant de lutter contre les agents pathogènes.
+  - Expliquer les principes de la vaccination.
+  - les principes de la sérothérapie.
+  - les principes de l’antibiothérapie.
+  - Déterminer les méthodes permettant de limiter les risques de contamination et d’infection.
+  - Différencier le vaccin du sérum.
+  - l’asepsie de l’antisepsie.
+- evaluation_items: Quelles sont les techniques médicales capables de restaurer le système immunitaire ?
+- evaluation_situation: Une maraichère âgée de 55 ans s’est blessée dans son jardin. Son dernier rappel de vaccination antitétanique date de plus de 10 ans. Son médecin traitant lui fait deux injections en deux endroits différents: - l’une de sérum humain contenant des anticorps antitétaniques ; l’autre d’un vaccin antitétanique contenant la toxine tétanique inactivée. Ces deux doses seront suivies plus tard par deux autres injections du vaccin. Le graphique présente les taux plasmatiques des AC antitétaniques dû au sérum et des AC antitétaniques dû au vaccin. Compléter le tableau de comparaison : vaccination et sérothérapie. VACCINATION SEROTHERAPIE Produit injecté Durée de la protection Type de traitement Production de lymphocytes Mémoires Intervention du système immunitaire de l’individu Immunité
+
+### MSVT6.9 — Génétique
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: génétique 4e-HUM ; cours génétique 4e année des Humanités (6e secondaire) RDC ; exercices génétique 4e-HUM ; historique de la génétique
+- savoirs_essentiels: Historique de la génétique
+- competence: Traiter des situations faisant appel à : Historique de la génétique.
+- exemple_situation: Passionné du jardinage, Gregor Mendel, moine Tchèque de son état a fait un constat sur la transmission de certains aspects observables des ascendants aux descendants. Curieux, il a conduit une série d’expérimentations sur le pois (Pisum). Il a montré comment on pouvait prédire la façon dont les caractères héréditaires sont transmis d’une génération à une autre. Mendel conclut que : - les caractères du pois comme son aspect lisse ou ridé, la hauteur de la tige ou encore la couleur de la fleur, dépendent des unités discrètes désignées aujourd’hui par le nom des Gènes. - les gènes dont dépendent ces caractères ou traits et leurs variations, existent sous forme des paires chez les organismes parentaux ». L’élève DONETE qui a lu cet extrait, tire une photocopie qu’elle présente à son enseignant de la 4ème année des humanités scientifique du CS Sainte Catherine aux fins d’avoir les éclaircissements. Celui-ci soumet la classe à un devoir de relever certains traits de ressemblance entre les parents et leurs enfants.
+- activites_eleve:
+  - 1. Historique de la génétique
+  - Expliquer le lien qui a entre les gènes et les éléments de la forme.
+  - Déterminer ce qui est observable.
+  - ce qui n’est pas observable.
+  - Nommer les aspects externes de la forme.
+  - les aspects internes de la forme.
+  - la branche de la SVT qui s’intéresse à l’hérédité
+  - Décrire le portrait du fondateur de la génétique.
+  - Préciser le succès des travaux de Mendel
+  - Citer les autres auteurs qui ont confirmé les travaux de Mendel et l’avancement de la science de l’hérédité.
+  - 2. Terminologie employée en génétique
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions de l’élève)
+  - Expliquer hérédité, génétique, allèle, notion d’espèce, gène, caractère, homozygote, hétérozygote, chromosome, linkage, hybridation, lignée pure, létalité d’allèles,…
+  - Différencier le phénotype de génotype.
+  - le gène de génome.
+  - la variété de la race.
+- evaluation_items: - Qui est le fondateur de la génétique ? - Restituer la définition de : génétique, phénotype, génotype
+- evaluation_situation: Compléter le tableau ci – dessous Années Auteurs Apports en génétique 1865 ? Établit les lois fondamentales de l’hérédité ? Sutton et Morgan Proposent une théorie chromosomique de l’hérédité 1904 De VRIES ?
+
+### MSVT6.10 — Génétique
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: génétique 4e-HUM ; cours génétique 4e année des Humanités (6e secondaire) RDC ; exercices génétique 4e-HUM ; transmission des caractères héréditaires
+- savoirs_essentiels: Transmission des caractères héréditaires
+- competence: Traiter des situations faisant appel à : Transmission des caractères héréditaires.
+- exemple_situation: Monsieur Kashimbo a semé deux variétés des maïs dans son champ : l’une de couleur jaune et l’autre de couleur rouge. A la récolte, il est surpris, tous les maïs sont jaunes. Son fils, élève KALEMA de 4ème année des humanités scientifiques lui pose la question suivante : Père, où sont partis les maïs de couleur rouge ? Moi aussi je ne sais pas. C’est alors que Kalema présentera ce problème à son enseignant de SVT qui demande aux élèves de tenter la même expérience dans le jardin scolaire et d’interpréter les résultats à la récolte.
+- activites_eleve:
+  - Monohybridisme avec dominance :
+  - croisement entre les parents P
+  - Identifier le phénotype des parents.
+  - Représenter les différents allèles de phénotypes des parents.
+  - Déterminer le génotype des parents et leurs allèles.
+  - le phénotype et le génotype des individus à la 1ere génération.
+  - Nommer les individus de la F1 ce type de croisement.
+  - Énoncer la 1ère loi de Mendel.
+  - Interpréter le résultat phénotypique et génotypique de la F1.
+  - 2. Monohybridisme avec dominance croisement entre hybrides F1
+  - Identifier les individus de la F1.
+  - Croiser les individus de la F1 entre eux.
+  - Déterminer le phénotype et le génotype des parents de la 2è génération.
+  - Énoncer la 2ème loi de Mendel.
+  - Interpréter le résultat phénotypique et génotypique des individus de la
+  - F2.
+  - Monohybridisme avec dominance rétrocroisement et test-cross
+  - Réaliser le croisement retour entre un hybride F1 et un type parental dominant.
+  - le croisement retour entre un hybride F1 et un type parental récessif.
+  - Déterminer les phénotypes et les génotypes des individus croisés.
+  - les phénotypes et les génotypes du back- cross.
+  - le phénotype et les génotypes du test- cross.
+  - Interpréter le résultat phénotypique et génotypique des individus du back- cross et test-cross.
+  - Montrer l’importance du test-cross.
+- evaluation_items: a) Expliquer ce concept : Lignée pure ; clone ; back-cross b) Énoncer la 1ere et la 2eme loi de Mendel
+- evaluation_situation: Le croisement entre deux souris de lignée pure ; l’une à poils gris, l’autre à poils blancs donne en F1, tous les individus à poils gris. Interpréter ce résultat.
+
+### MSVT6.11 — Génétique
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: génétique 4e-HUM ; cours génétique 4e année des Humanités (6e secondaire) RDC ; exercices génétique 4e-HUM ; transmission des caractères héréditaires
+- savoirs_essentiels: Transmission des caractères héréditaires
+- competence: Traiter des situations faisant appel à : Transmission des caractères héréditaires.
+- exemple_situation: On croise deux variétés de fleurs, l’une à pétales bleue et l’autre à pétales blancs. En F1 tous les individus sont à pétales orange. L’enseignant de SVT demande à ses élèves de la 4ème année des humanités scientifiques d’Interpréter cette image et de donner les résultats.
+- activites_eleve:
+  - Monohybridisme sans dominance :
+  - croisement entre les parents P
+  - Identifier le phénotype des parents.
+  - Représenter les différents allèles de phénotypes des parents.
+  - Déterminer le génotype des parents et leurs allèles.
+  - le phénotype et le génotype des individus à la 1ere génération.
+  - Réaliser le croisement.
+  - Nommer les individus de la F1.
+  - Caractériser les individus de la F1.
+  - Comparer les résultats obtenus par rapport à la 1ère loi de Mendel.
+  - Interpréter le résultat phénotypique et génotypique de la F1.
+  - Monohybridisme sans dominance : croisement entre hybrides F1
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions de l’élève)
+  - Identifier les individus de la F1.
+  - Déterminer le phénotype et les génotypes des parents (F1=P2 ).
+  - Réaliser le croisement.
+  - Interpréter le résultat phénotypique et génotypique des individus de la F2
+- evaluation_items: a) Quand parle-t-on de la codominance ? b) Déterminer les proportions phénotypiques et génotypiques de F2 de la codominance.
+- evaluation_situation: Observer et Interpréter ce schéma.
+
+### MSVT6.12 — Génétique
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: génétique 4e-HUM ; cours génétique 4e année des Humanités (6e secondaire) RDC ; exercices génétique 4e-HUM ; transmission des caractères héréditaires
+- savoirs_essentiels: Transmission des caractères héréditaires
+- competence: Traiter des situations faisant appel à : Transmission des caractères héréditaires.
+- exemple_situation: Mendel croise une variété pure de pois qui porte des graines jaune et lisse avec une variété pure qui porte des graines vertes et ridées. A la F1 tous les descendants portent des grains jaunes et lisses. L’autofécondation des plants F1 issus de ces graines donne la génération F2 dans laquelle on observe 9/16 de phénotypes jaune, lisse ; 3/16 de jaune, ridée ; 3/16 de vert, lisse et 1/16 de vert, ridée. L’enseignant de la 4ème année des humanités scientifiques demande à ses élèves d’interpréter ce résultat.
+- activites_eleve:
+  - 1. Di-hybridisme avec dominance
+  - Identifier le phénotype des parents.
+  - les allèles dominants et les allèles récessifs.
+  - Représenter les différents allèles de phénotypes des parents.
+  - Réaliser le croisement.
+  - Nommer le croisement et les individus obtenus.
+  - Déterminer le génotype des parents et leurs allèles.
+  - le phénotype et le génotype des individus à la 1ere génération.
+  - Interpréter le résultat phénotypique et génotypique de la F1.
+  - 2.Croisement entre di-hybrides : 2ème génération
+  - Identifier les individus de la F1.
+  - Déterminer le phénotype et le génotypes des parents (F1=P2 ).
+  - les gamètes des parents.
+  - Dresser le tableau de croisement des gamètes de Punnett ou échiquier.
+  - Tracer la diagonale des homozygotes doubles.
+  - la diagonale des hétérozygotes doubles.
+  - Interpréter le résultat phénotypique et génotypique des individus de la
+  - F2.
+  - Énoncer la 3ème loi de Mendel.
+  - Réaliser le test- cross dans l’analyse de deux caractères.
+  - 3. Dihybridisme avec codominance
+  - Réaliser le croisement entre deux plantes : l’une à fleurs jaunes et graines lisses (caractères dominants) et l’autre à fleurs vertes et graines ridées (caractères dominants).
+  - Déterminer les proportions phénotypiques et génotypiques en F1
+  - Réaliser l’autofécondation
+  - Interpréter le résultat F2.
+  - Dominance pour une paire d’allèles et codominance pour l’autre paire
+  - Réaliser le croisement entre maïs à grains ronds et violets (RR, VV) avec un autre parent à grains plats et jaunes (dd, JJ).
+  - Déterminer les proportions phénotypiques et génotypiques des hybrides en F1 les proportions phénotypiques et génotypiques en F2
+  - Interpréter le résultat phénotypique et génotypique
+  - Comparer les proportions statistiques avec celles du Dihybridisme avec dominance
+- evaluation_items: - Énoncer la 3ème loi de Mendel - Déterminer les proportions phénotypiques du : a) Dihybridisme avec dominance b) Dihybridisme avec dominance pour une paire d’allèle.
+- evaluation_situation: Un éleveur croise 2 races pures de lapin, l’une à poils noirs et pattes longues et l’autre à poils blancs et pattes courtes. Les descendants en F1 sont croisés entre eux et ont constitués une suite de :185 lapins à poils noirs et pattes longues,62 lapins à poils noirs et pattes courtes, 61 lapins à poils blancs et pattes longues,22 lapins à poils blancs et pattes courtes. Les élèves sont appelés à interpréter les différents chiffres
+
+### MSVT6.13 — . : génétique
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: . : génétique 4e-HUM ; cours . : génétique 4e année des Humanités (6e secondaire) RDC ; exercices . : génétique 4e-HUM ; transmission des caractères héréditaires.
+- savoirs_essentiels: Transmission des caractères héréditaires.
+- competence: Traiter des situations faisant appel à : Transmission des caractères héréditaires.
+- exemple_situation: En 1910, BATESON croisa deux lignées pures de pois de senteur à fleurs blanches et obtint en F1 100% de plantes à fleurs pourpres ! Et lorsqu'il croisa les F1, il observa en F2 les proportions caractéristiques du dihybridisme : 9/16 ;7/16. Il en déduisit que la couleur des fleurs de cette espèce est déterminée par deux gènes dont les allèles de l'un peuvent agir sur l'expression des allèles de l'autre. L’enseignant voudrait que les élèves expliquent pourquoi les allèles d’une des fleurs masquent l’expression des allèles de l’autre.
+- activites_eleve:
+  - 1. Interaction entre gènes : Épistasie
+  - Expliquer les concepts : épistasie, pléiotropie, gène permissif.
+  - Vérifier la règle un gène = un caractère.
+  - Déterminer les proportions statistiques de ce croisement.
+  - Comparer Ces proportions à celles de Dihybridisme avec dominance.
+  - 2. Cas de polyallélisme
+  - Identifier les allèles poly alléliques de chinchilla et d’Himalaya.
+  - Effectuer le croisement entre chinchilla et Himalaya.
+  - Déterminer
+  - Identifier le phénotype des parents.
+  - les allèles dominants et les allèles récessifs.
+  - Déterminer le génotype des parents et leurs allèles.
+  - le phénotype et le génotype des individus à la 1ere génération.
+  - Interpréter le résultat phénotypique et génotypique de la F2.
+  - Montrer les différents caractères qui sont l’expression d’un même gène.
+- evaluation_items: Expliquer les concepts suivants : Pléiotropie, Polyallèlie
+- evaluation_situation: Si une souris de lignée pure agouti AANN est croisée avec une albinos aann les F1 sont tous Aa, Nn et de phénotype agouti, mais les F2 sont constitués de 9/16 d'agoutis, 3/16 de noires et 4/16 d'albinos. Analyser les résultats par rapport aux ; 9, 3, 3, 1
+
+### MSVT6.14 — . génétique humaine
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: . génétique humaine 4e-HUM ; cours . génétique humaine 4e année des Humanités (6e secondaire) RDC ; exercices . génétique humaine 4e-HUM ; hérédité liée au sexe
+- savoirs_essentiels: Hérédité liée au sexe
+- competence: Traiter des situations faisant appel à : Hérédité liée au sexe.
+- exemple_situation: L’élève Jean MUNGANGA, de la 4ème année des Humanités Scientifiques à l’Institut de la GOMBE 2 a lu un passage dans un manuel de Génétique dans lequel il a été retracé la généalogie de la Reine Victoria d’Angleterre, dont plusieurs membres, en particulier, les hommes, souffraient d’une maladie due au manque de coagulation sanguine : l’hémophilie et à une confusion des couleurs. Sa curiosité était le fait que, pour l’hémophilie, aucune femme n’en souffrait, mais portait la tare dans les gènes, tandis que les hommes étaient, soit sains, soit malades. Quant à la confusion des couleurs, les hommes étaient plus atteints que les femmes. En exposant le problème à son enseignant, il sera édifié sur le mode de transmission de ces maladies, qualifiées de « maladies héréditaires liées au sexe » évitables avant le mariage. Ainsi, un travail a été demandé aux élèves d’étudier le mode de transmission de ces genres de maladies dans l’espèce humaine.
+- activites_eleve:
+  - Hémophilie
+  - Représenter les chromosomes sexuelles mâles et femelles.
+  - l’anomalie génétique du manque de coagulation du sang.
+  - Identifier les individus les plus touchés.
+  - Déterminer le génotype de chaque individu.
+  - les allèles dominants et récessifs.
+  - les homozygotes et les hétérozygotes.
+  - Effectuer les différentes possibilités de croisements.
+  - Interpréter les résultats obtenus.
+  - Déconseiller le mariage entre les homozygotes et hétérozygotes porteurs.
+  - Décrire les méthodes de dépistage de l’hémophilie.
+  - Daltonisme
+  - Identifier l’ anomalie génétique de la confusion des couleurs..
+  - les individus les plus touchés.
+  - Déterminer le génotype de chaque individu.
+  - les allèles dominants et récessifs.
+  - les homozygotes et les hétérozygotes.
+  - Effectuer les différentes possibilités de croisements.
+  - Interpréter les résultats obtenus.
+  - Déconseiller le mariage entre les homozygotes et hétérozygotes porteurs.
+  - Décrire les méthodes de dépistage du daltonisme.
+- evaluation_items: 1. Exemples d’items a. Comment se transmet un caractère (normal ou pathologique) lié au sexe ? b. Quels sont les génotypes possibles d’un homme et d’une femme par rapport à l’hémophilie ? 2. Situation similaire à traiter Comparer le mode de transmission des caractères héréditaires liés au sexe dominants et récessifs à l’aide des croisements.
+
+### MSVT6.15 — Génétique humaine
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: génétique humaine 4e-HUM ; cours génétique humaine 4e année des Humanités (6e secondaire) RDC ; exercices génétique humaine 4e-HUM ; hérédité autosomale.
+- savoirs_essentiels: Hérédité autosomale.
+- competence: Traiter des situations faisant appel à : Hérédité autosomale.
+- exemple_situation: L’élève BITONDO de la 4ème des Humanités scientifiques apprend de son enseignant qu’il existe certaines maladies non microbiennes mais qui se transmettent des parents aux enfants sans distinction de sexe. D’autres se manifestent chez les individus issus des mariages consanguins ou encore lors de la transfusion sanguine. C’est alors que BITONDO, se rappellera des cas des malades présentant des signes divers : corps pâle, yeux jaunes pour certains ; absence de pigmentation de la peau et diminution du sang pour d’autres. Comme devoir, l’enseignant recommande à ses élèves d’inventorier chacun ces cas chacun dans son milieu.
+- activites_eleve:
+  - Anémie falciforme (anémie SS)
+  - Identifier les différents éléments du sang les caractéristiques de l’hémoglobine du sang.
+  - les types génétiques de l’hémoglobine du sang.
+  - les types des hémoglobines anormaux.
+  - le test médical de la mise en évidence de la qualité et quantité des hémoglobines du sang.
+  - Nommer l’anomalie (maladie) génétique de la qualité des hémoglobines du sang.
+  - Décrire les symptômes de la maladie.
+  - Déterminer les allèles des différents individus.
+  - Effectuer les différents croisements.
+  - interpréter les résultats obtenus
+  - Distinguer les génotypes des individus sains et atteints de la maladie les mariages : tolérés, à risque, haut risque et à déconseiller.
+  - Proposer une thérapie contre la maladie les mesures de la prévention contre la maladie.
+  - les mesures de la prise en charge des malades.
+  - Albinisme
+  - Identifier le pigment caractéristique de la coloration de la peau.
+  - l’anomalie génétique due au manque de la pigmentation de la peau.
+  - Distinguer les différents symptômes de la maladie.
+  - les génotypes des individus sains et atteints de l’anomalie.
+  - les mariages à risque.
+  - les différents types d’albinisme.
+  - Déterminer le(s) moyens(s) de dépistage de l’anomalie.
+  - Proposer une thérapie contre la maladie.
+  - les mesures de la prise en charge.
+- evaluation_items: 1.Exemples d’items a. Comment se transmet l’anémie SS ? b. Quels sont les mariages à risque pour cette maladie ? 2.Situation similaire à traiter Comparer les résultats d’un croisement entre un homme anémique et albinos et une femme porteuse de la tare d’anémie et de la tare d’albinisme et du croisement inverse (homme porteur de la tare d’anémie et de la tare d’albinisme et femme anémique et albinos).
+
+### MSVT6.16 — Hérédité
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: hérédité 4e-HUM ; cours hérédité 4e année des Humanités (6e secondaire) RDC ; exercices hérédité 4e-HUM ; hérédité autosomale
+- savoirs_essentiels: Hérédité autosomale
+- competence: Traiter des situations faisant appel à : Hérédité autosomale.
+- exemple_situation: Un cas d’incompatibilité, lors d’une transfusion sanguine vient d’être signalé dans un centre hospitalier où l’élève Nzeza de la 4ème année des Humanités commerciales passe son stage. En effet, le sujet malade, du groupe sanguin A, a subi une crise qui a failli l’emporter lorsqu’il a été transfusé avec du sang du même groupe. L’infirmier signale que lors de la première transfusion, aucun problème n’avait été constaté. L’élève Nzeza se rabat à son père, enseignant des SVT au Collège BOBOTO, pour en savoir un peu plus. L’enseignant ramène la situation en classe et demande à ses élèves de la 4ème année des Humanités Scientifiques de répondre à la préoccupation de sa fille.
+- activites_eleve:
+  - Groupes sanguins
+  - Identifier le test médical de la détermination des groupes sanguins les antigènes relatifs aux groupes sanguins.
+  - les anticorps relatifs aux groupes sanguins.
+  - Déterminer les principaux groupes sanguins.
+  - le groupe sanguin le plus rare le groupe sanguin universel.
+  - le groupe sanguin le plus répandu.
+  - Distinguer les différents cas d’incompatibilité dans la transfusion sanguine.
+  - Réaliser le schéma universel de la transfusion sanguine.
+  - Restituer la définition des groupes sanguins.
+  - Nommer la réaction d’incompatibilité lors de la transfusion sanguine.
+  - Facteur rhésus
+  - Identifier la cause de la crise présentée par le sujet ayant reçu le sang du même groupe que le donneur le facteur absent chez les receveurs et présent chez le donneur.
+  - Distinguer les différents cas d’incompatibilité du facteur rhésus.
+  - les différents groupes sanguins associés au facteur rhésus.
+- evaluation_items: 1. Exemples d’items Compléter le tableau suivant de compatibilité (+) et d’incompatibilité (-) entre le donneur et le receveur lors de la transfusion sanguine Le receveur d’organe est du groupe sanguin Le donneur d’organe est du groupe sanguin A B AB O A B AB O 3. Situation similaire à traiter Compléter le tableau suivant de compatibilité (+) et d’incompatibilité (-) entre le donneur et le receveur lors de la transfusion sanguine. RECEVEUR DONNEUR TYPE A+ A- B+ B- AB+ AB- O+ O- A+ A- B+ B- AB+ AB-
+
+### MSVT6.17 — Hérédité
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: hérédité 4e-HUM ; cours hérédité 4e année des Humanités (6e secondaire) RDC ; exercices hérédité 4e-HUM ; notions de probabilité
+- savoirs_essentiels: Notions de probabilité
+- competence: Traiter des situations faisant appel à : Notions de Probabilité.
+- exemple_situation: Lors de la résolution d’un exercice de génétique portant sur l’anémie falciforme en classe, quelques élèves ont éprouvé des difficultés pour comprendre comment un couple normal pouvait disposer de 25% de chance d’avoir quelques enfants anémiques contre 75% d’enfants normaux. L’enseignant a, par l’occasion, tenu informé à ses apprenants qu’un tel couple pouvait avoir le malheur de n’engendrer que les enfants anémiques. Ainsi, il a pu mettre à leur disposition de ces apprenants quelques cas des problèmes de probabilité à traiter.
+- activites_eleve:
+  - Considérations générales
+  - Calculer la « chance » de tirer une carte de 10 de cœur dans un jeu de
+  - 52.
+  - la « chance » de tirer une craie blanche dans une boîte qui contient 5 craies rouges ; 3 craies blanches et 2 craies jaunes.
+  - la « chance » d’obtenir, en seul jet, la face « 2 » sur un dé (jeu de six).
+  - la « chance » d’avoir une fille dans une famille lors de l’accouchement de la femme de trois enfants.
+  - Distinguer les différents éléments ou facteurs qui interviennent dans le calcul de probabilité.
+  - Donner la formule de détermination de probabilité.
+  - Probabilités d’une combinaison d’événements
+  - Calculer la probabilité de tirer, l’un après l’autre, avec remise, deux boules (rouge et verte) dans une boîte qui renferme 10 boules rouges ; 5 boules vertes ; 3 boules jaunes et 2 boules noires.
+  - la probabilité d’avoir un lapereau mâle blanc à l’issue d’un croisement entre deux lapins noirs.
+  - Donner la formule de détermination de probabilité de deux événements indépendants.
+  - Probabilité d’une combinaison d’événements éventuels
+  - Calculer la probabilité, en un seul jet, d’obtenir un nombre pair à partir d’un dé (jeu de six).
+  - la probabilité d’avoir un garçon ou une fille dans une famille.
+  - Donner la formule de détermination de probabilité des événements éventuels.
+  - Probabilité d’une combinaison d’événements indépendants et éventuels
+  - Calculer la probabilité d’obtenir, en un seul jet, la somme de 10 avec deux dés.
+  - la probabilité, pour un couple hétérozygote noir, d’obtenir trois enfants, dont deux noirs et un blanc.
+  - Donner la formule de détermination de probabilité d’événements combinés et éventuels.
+- evaluation_items: 1. Exemples d’items a. Définir la notion de probabilité. b. Donner les différents facteurs qui interviennent dans le calcul de probabilité. c. Donner : • la formule générale de la probabilité ; • la formule de probabilité des événements indépendants ; • la formule de probabilité des événements éventuels ; • la formule de probabilité des événements indépendants et éventuels. 2. Situation similaire à traiter a. L’époux est issu d’un père hétérozygote pour l’albinisme et d’une mère homozygote normale. Son épouse est dans le même cas : issue d’un père hétérozygote et d’une mère homozygote normale. Epoux et épouse ont un enfant. Quelle est la probabilité que ce dernier soit une fille normalement pigmentée ? b. Le daltonisme est une affection héréditaire liée au sexe. Il consiste en un trouble de la vision des couleurs : l’allèle commandant l’affection est récessif par rapport à l’allèle normal. Une femme conductrice du daltonisme épouse un homme sain, si le foyer a quatre enfants, quelle est la probabilité qu’aucun enfant ne soit daltonien ?
+
+### MSVT6.18 — Hérédité
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: hérédité 4e-HUM ; cours hérédité 4e année des Humanités (6e secondaire) RDC ; exercices hérédité 4e-HUM ; notions de probabilité
+- savoirs_essentiels: Notions de probabilité
+- competence: Traiter des situations faisant appel à : Notions de Probabilité.
+- exemple_situation: Partant du principe sur les différents modes de transmission des caractères héréditaires, l’enseignant des SVT de la 4ème année des Humanités Scientifiques demande à ses élèves de déterminer le taux de transmission de quelques caractères héréditaires (normaux ou pathologiques) à partir d’un arbre généalogique.
+- activites_eleve:
+  - Construction d’un arbre généalogique
+  - Actions
+  - (de l’élève)
+  - Contenus
+  - (sur lesquels portent les actions de l’élève)
+  - Distinguer les différents symboles utilisés dans un arbre généalogique.
+  - Préciser la signification de chaque symbole.
+  - Indiquer les croisements entre les différents membres de la famille et couples à travers les générations.
+  - Interprétation d’un arbre généalogique
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions de l’élève)
+  - Indiquer les individus de sexe mâles les individus de sexe femelle le(s) génotype(s) de chaque individu.
+  - Déterminer la probabilité que l’individu III1 soit noir homozygote.
+- evaluation_items: 1. Exemples d’items a. Quels symboles utilise-t-on pour la construction d’un arbre généalogique ? b. Comment représente-t-on : • une personne décédée ; • deux jumeaux univitellins ; • deux jumeaux bivitellins. 2. Situation similaire à traiter Chez le cochon d’Inde, la coloration noire du pelage est due à la présence d’un allèle B, tandis que l’homozygote bb est blanc. Supposons qu’II1 et II4 soient des noirs homozygotes, quelle est la probabilité qu’un produit du croisement III1 x III2 soit un mâle blanc.
+
+### MSVT6.19 — Hérédité
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: hérédité 4e-HUM ; cours hérédité 4e année des Humanités (6e secondaire) RDC ; exercices hérédité 4e-HUM ; notions de probabilité (khi-carré)
+- savoirs_essentiels: Notions de Probabilité (Khi-carré)
+- competence: Traiter des situations faisant appel à : Notions de Probabilité.
+- exemple_situation: Un recensement fait sur 160 familles à Kinshasa ayant 4 enfants, par les élèves de la 4ème année des Humanités Scientifiques du CS Scolaire MWENGE WA TAIFA, a donné des résultats ci-dessous : Filles 4 3 2 1 0 Garçons 0 1 2 3 4 Familles 7 50 55 32 16 L’enseignant des SVT a demandé à ses élèves de rallier ces résultats observés aux résultats attendus ou théoriques.
+- activites_eleve:
+  - Calculer la probabilité d’avoir 3 garçons et 1 fille.
+  - Déterminer le nombre théorique ou attendus des enfants dans chaque famille.
+  - la différence entre le nombre observé et le nombre attendu d’enfants pour chaque famille.
+  - Elever le résultat de la différence ci-dessus au carré.
+  - Diviser chaque résultat élevé au carré par la valeur attendue.
+  - Calculer la somme totale.
+  - Déterminer le degré de liberté (ddl)
+  - Confronter le résultat obtenu aux valeurs du tableau de khi-carré.
+  - Tirer la conclusion.
+  - Tableau de 2 pour des valeurs définies de ddl et de p
+  - Ddl Probabilité
+  - 0,95 0,90 0,80 0,70 0,50 0,30 0,20 0,10 0,05 0,01 0,01
+  - 1 0,004 0,02 0,06 0,15 0,46 1,07 1,64 2,71 3,84 6,64 10,83
+  - 2 0,10 0,21 0,45 0,71 1,39 2,41 3,22 4,60 5,99 9,21 13,82
+  - 3 0,35 0,58 1,01 1,42 2,27 3,66 4,64 6,25 7,82 11,34 16,27
+  - 4 0,71 1,06 1,65 2,20 3,36 4,88 5,99 7,78 9,49 13,28 18,47
+  - 5 1,14 1,61 2,34 3,00 4,35 6,06 7,29 9,24 11,07 15,09 20,52
+  - 6 1,63 2,20 3,07 3,83 5,35 7,23 8,56 10,64 12,59 16,81 22,46
+  - 7 2,17 2,83 3,82 4,67 6,35 8,38 9,80 12,02 14,07 18,48 24,32
+  - 8 2,73 3,49 4,59 5,53 7,34 9,52 11,03 13,36 15,51 20,09 26,12
+  - 9 3,32 4,17 5,38 6,39 8,34 10,66 12,24 14,68 16,92 21,67 27,88
+  - 10 3,94 4,86 6,18 7,21 9,34 11,78 13,44 15,99 18,31 23,21 29,59
+  - NON SIGNIFICATF SIGNIFICATIF
+- evaluation_items: 1. Exemples d’items a. Quelle différence établit-on entre une valeur observée et une valeur attendue ? b. Comment détermine-t-on le degré de liberté (ddl) ? 2. Situation similaire Une étudiante en génétique croise une souche de drosophile aux ailes normales longues et un mutant aux ailes courtes qu’elle pense être de phénotype récessif. En F1, 100% des individus sont des phénotypes sauvages et 208 de phénotype mutant. L’étudiante teste, par un 2, son hypothèse selon laquelle la différence génétique entre les deux souches conduisant à la différence phénotypique pour le caractère longueur de l’aile, porte sur un seul gène. (a) Quels résultats s’attendait-on à obtenir ? (b) Y-a-t-il conformité entre les résultats attendus et ceux observés ? Justifier
+
+### MSVT6.20 — Génétique
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: génétique 4e-HUM ; cours génétique 4e année des Humanités (6e secondaire) RDC ; exercices génétique 4e-HUM ; théorie chromosomique de l’hérédité
+- savoirs_essentiels: Théorie chromosomique de l’hérédité
+- competence: Traiter des situations faisant appel à : Théorie chromosomique de l’hérédité.
+- exemple_situation: Chaque espèce vivante contient dans le noyau de ses cellules somatiques un nombre de chromosome qui lui est spécifique. La corrélation entre le comportement des facteurs génétiques unitaires et les comportements des chromosomes montre à suffisance que les gènes sont localisés sur le chromosome et présents sous une forme allélique sur chaque chromosome. Morgan croise deux lignées pures des drosophiles ; l’une à corps gris et ailes longues, l’autre avec un corps noir et des ailes atrophiées (vestigiales) apparemment, il s’agit d’un cas simple de d’hybridisme. En F1, toutes les drosophiles sont grises avec des ailes longues. Mais en F2 les résultats sont inattendus : 3/4 du type (Gris –Long) et ¼ du type (noir –vestigial).Ce sont les proportions du mono hybridisme. On se serait normalement à obtenir : 9/16 Gris-Long, 3/16 Gris- Vestigial ,3/16 Noir-Long,1/16 Noir- Vestigial. Interpréter ce résultat
+- activites_eleve:
+  - 1. Gène et chromosome
+  - Localiser le gène par rapport au chromosome
+  - Nommer la position qu’occupe un gène sur un chromosome.
+  - Établir le parallélisme entre gène et chromosome. la relation ADN-Gène-Chromosome.
+  - Déterminer le rôle des gènes.
+  - Liaison entre gène ou Linkage
+  - Déterminer les gènes qui sont liés.
+  - les gènes qui sont éloignés.
+  - les génotypes des parents.
+  - les phénotypes et les génotypes deF1
+  - Nommer le processus d’échanges d’une fraction de matériels génétiques des chromosomes homologues.
+  - Calculer le taux de recombinaison entre les gènes.
+  - la fréquence de recombinaison entre les gènes éloignés et proches.
+  - Comparer le résultat du monohybridisme (gènes libres) à celui de dihybridisme (gènes liés).
+  - Rupture de Liaison par crossing-over
+  - Effectuer un croisement entre un hybride gris - long avec un type parental récessif.
+  - Déterminer les proportions phénotypiques et génotypiques des résultats attendus.
+  - les proportions phénotypiques et génotypiques des résultats obtenus.
+  - Différencier le linkage partiel et linkage absolu.
+  - La carte factorielle ou chromosomique
+  - Déterminer l’importance de la carte chromosomique.
+  - l’unité de mesure entre gènes.
+  - la conséquence de gènes situés des loci très voisins.
+  - Schématiser un cas de crossing – over simple un cas de crossing – over double.
+  - Calculer la fréquence de crossing –over entre les gènes.
+- evaluation_items: Expliquer : linkage, locus, crossing - over
+- evaluation_situation: Déterminer l’importance de la carte factorielle 2. Situation similaire à traiter Les élèves de la 4ème année des humanités scientifiques sont appelés à déterminer les différents génotypes des parents et des individus de la F1
+
+### MSVT6.21 — Évolution
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: évolution 4e-HUM ; cours évolution 4e année des Humanités (6e secondaire) RDC ; exercices évolution 4e-HUM ; les grands courants de l’évolution
+- savoirs_essentiels: Les grands courants de l’évolution
+- competence: Traiter des situations faisant appel à : Les grands courants de l’évolution.
+- exemple_situation: « OMNIA VIVA E CELLULA » ou « OMNIA VIVA E CELLULIS » est une des théories biologiques qui affirme que le passage de la matière à la vie, il y a de cela 4 milliards d’années, a commencé par les êtres minuscules, d’où sont sortis tous les êtres vivants de tous les temps ultérieurs. Cette théorie a amené l’enseignant des SVT du Complexe Scolaire MALAIKA à remettre un travail dirigé à ses apprenants de la 4ème année des Humanités Scientifiques sur les origines des êtres vivants, les différentes théories de l’évolution, les ancêtres précurseurs des autres êtres vivants, et l’évolution de l’Homme
+- activites_eleve:
+  - Grands courants de l’histoire de l’évolution et théorie évolutionnistes
+  - Distinguer les grandes étapes des origines de la vie.
+  - les grands courants de l’histoire de l’évolution.
+  - les différentes théories de l’évolution.
+  - Donner les différents arguments en faveur de l’évolution.
+  - le principe fondamental de chaque théorie de l’évolution.
+  - Étapes de l’évolution de l’Homme
+  - Situer l’apparition de l’Homme dans le temps géologique.
+  - Distinguer les différentes étapes de l’évolution de l’Homme.
+  - Caractériser chaque étape de l’évolution de l’Homme.
+  - Identifier les différentes industries dans l’histoire de l’évolution de l’Homme.
+  - les différents outils artistiques des hommes fossiles.
+- evaluation_items: 1. Exemples d’items a. Restituer la définition de l’évolution biologique. b. Quelles sont les différentes théories évolutionnistes et les auteurs ? c. Retracer l’histoire de l’évolution de l’Homme. 2. Situation similaire à traiter Comparer l’histoire de l’évolution du singe à celle de l’Homme.
+
+### MSVT6.22 — Geologie
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: geologie 4e-HUM ; cours geologie 4e année des Humanités (6e secondaire) RDC ; exercices geologie 4e-HUM ; échelles des temps géologiques
+- savoirs_essentiels: Échelles des temps géologiques
+- competence: Traiter des situations faisant appel à : Échelles des temps géologiques.
+- exemple_situation: Répondant à une question lui posé par son enseignant des SVT, en 4ème année des Humanités Scientifiques sur les différentes classes des Vertébrés, l’élève Jean KASONGO répond : les mammifères, les oiseaux, les reptiles, les amphibiens, et les poissons. L’enseignant, tout en validant la réponse de l’apprenant, lui fait savoir qu’il devait tenir compte de l’ordre dans lequel sont apparus ces classes : poissons, amphibiens, reptiles, oiseaux, mammifères. De cette observation, l’enseignant a demandé à tous les élèves de la classe de se regrouper par 5 pour retracer les différents moments d’apparition des êtres vivants sur la Terre.
+- activites_eleve:
+  - Distinguer les différents types de datation des objets et événements géologiques.
+  - Donner l’unité de calcul des temps géologiques.
+  - Identifier le(s) moyen(s) d’étude des êtres vivants du passé.
+  - quelques fossiles des temps géologiques.
+  - Distinguer les éons des temps géologiques.
+  - les différentes périodes et sous-périodes des temps géologiques.
+  - les différentes apparitions végétales et animales de chaque ère géologique.
+  - Dresser un tableau sur l’échelle des temps géologiques.
+  - Nommer la science qui étudie les êtres vivants des temps géologiques.
+- evaluation_items: 1. Exemples d’items a. Quels sont les différents types de datation des objets et événements des temps géologiques ? b. Quel(s) moyen(s) permet (tent) l’étude des êtres vivants du passé ? c. Quelles sont les différentes unités et durées des temps géologiques ? 2. Situation similaire à traiter Situer chacun des événements suivants dans l’ère et la période correspondantes du temps géologique : a. Apparition des premiers vertébrés terrestres. b. Apparition des algues. c. Multiplication des mammifères. d. Formation des premières forêts. e. Formation des premières roches
+
+### MSVT6.23 — Écologie
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: écologie 4e-HUM ; cours écologie 4e année des Humanités (6e secondaire) RDC ; exercices écologie 4e-HUM ; concepts écologiques
+- savoirs_essentiels: Concepts écologiques
+- competence: Traiter des situations faisant appel à : Concepts écologiques.
+- exemple_situation: Monsieur Yav est enseignant de SVT en 4ème année des humanités scientifiques à l’Institut de Lualaba. Il introduit son cours d’écologie en démontrant que la survie des végétaux ou animaux dans un écosystème dépend en grande partie de leur comportement par rapport aux différentes variations des conditions qui caractérisent celui-ci et de la présence d’autres êtres qui s’y trouvent. Comme devoir de recherche sur le Net, Yav demande à ses élèves de présenter dans un tableau à deux colonnes le nom écologique de chaque espèce selon qu’elle supporte ces variations soit : totalement, faiblement soit en développant ou non des caractères héréditaires pour s’installer.
+- activites_eleve:
+  - Identifier les conditions compatibles à la vie dans un milieu.
+  - les conditions incompatibles à la vie dans un milieu.
+  - Expliquer la valence écologique.
+  - Déterminer les caractéristiques de : Sténoèce par rapport à leur tolérance ou non des conditions dans un écosystème.
+  - les caractéristiques de Euryèce par rapport à leur tolérance ou non des conditions dans un
+  - Décrire l’accommodation par rapport à l’hérédité.
+  - l’adaptation par rapport à l’hérédité.
+  - Expliquer les sténotherme, sténophage, Sténohalin, Sténotope.
+  - les eurytherme, euryphage, euryhalin, eurytope.
+  - Décoder le préfixe sténo et eury.
+  - Expliquer la tolérance graduelle pour une espèce.
+  - Présenter les résultats de la recherche en les motivant.
+- evaluation_items: Qu’appelle-t-on : a) valence écologique ? b) Sténoèce ? c) Euryèce ? d) Ecophène? e) Ecocline? f) Ecotypes ?
+- evaluation_situation: Sur le plan génétique, différencier l’accommodation de l’adaptation.
+
+### MSVT6.24 — Écologie
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: écologie 4e-HUM ; cours écologie 4e année des Humanités (6e secondaire) RDC ; exercices écologie 4e-HUM ; adaptabilité et survie des espèces
+- savoirs_essentiels: Adaptabilité et survie des espèces
+- competence: Traiter des situations faisant appel à : Adaptabilité et survie des espèces.
+- exemple_situation: Dans un élevage des volailles, un éleveur dispose des canes, des cannetons, des poules et des poussins. Il tente une expérience inédite pour lui en plaçant tous ces volailles dans un étang. Au bout de quelques temps, il constate que les cannes et les cannetons se portent mieux dans cet écosystème que les poules et les poussins dont un grand nombre n’ont pu résister aux conditions de l’étang après une journée. Il a réussi à sauver quelques-uns en les faisant sortir de l’eau. L’enseignant de SVT en 4ème année des humanités scientifiques qui a suivi cette expérience avec ses élèves leur demande d’expliquer les causes de cette perte.
+- activites_eleve:
+  - Identifier les besoins des espèces pour leur survie
+  - Déterminer les raisons de l’adaptation des cannes et des cannetons.
+  - les causes de la mort des poules et des poussins.
+  - les éléments qui commandent la croissance et la physiologie des êtres vivants.
+  - Situer les espèces en présence en fonction de conditions du milieu...
+  - Analyser les conditions du milieu pour l’exploitation des espèces.
+- evaluation_items: 1. Exemples d’items • Indiquer la cause de la mort des poules et poussins. • Pourquoi les cannes et les cannetons vivent-ils dans l’eau et sur terre ferme ? 2. Situation similaire à traiter - Dégager les bonnes conditions de l’élevage des volailles
+
+### MSVT6.25 — Ecologie
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: ecologie 4e-HUM ; cours ecologie 4e année des Humanités (6e secondaire) RDC ; exercices ecologie 4e-HUM ; interactions entre l’écologie et les autres sciences. les écosystèmes 
+- savoirs_essentiels: Interactions entre l’écologie et les autres sciences. Les écosystèmes et cannetons
+- competence: Traiter des situations faisant appel à : Interactions entre l’écologie et les autres sciences.
+- exemple_situation: Toute discipline scientifique qui a des liens soit avec la vie des êtres soit avec le milieu de vie est en rapport avec l’Ecologie. L’écologie est une science biologique qui a des ramifications avec les autres sciences dont la génétique des populations, l’éthologie et les sciences de l'évolution. L’écologie a aussi des liens avec les sciences abiotiques comme : la géologie, la pédologie, la climatologie, ainsi que la géographie humaine et physique. En classe, l’enseignant de la 4ème année des humanités scientifiques demande à ses élèves de dégager le contexte clé qui lie ces sciences avec l’écologie. Un lac ou une mare sont des écosystèmes riches en variétés d’espèces qui y vivent. Ce sont des habitats lentiques. L’Institut Bomengo s’apprête à vider son étang situé à quelques 500 m de l’école. L’enseignant de la 4ème année des humanités scientifiques mobilise ses élèves pour accomplir cette tâche. Il leur donne des consignes suivantes avant d’évacuer l’eau. 1. Inventorier toute la biocénose et tout le Biotope observables à la surface de l’eau et aux alentours de l’étang ; 2. Estimer la profondeur à des différents endroits ; 3. Identifier tout le biotope et toute la biocénose, observables après avoir vidé l’eau ; enfin 4. Déterminer les zones et les variétés qui y vivent.
+- activites_eleve:
+  - Sciences liées à la vie
+  - Décrire l’hérédité.
+  - la physiologie.
+  - l’éthologie l’évolution.
+  - la génétique des populations l’évolution.
+  - Sciences liées au milieu
+  - Décrire la pédologie.
+  - la climatologie.
+  - la géographie.
+  - la géologie.
+  - Habitats lentiques
+  - Observer la végétation autour et dans la mare.
+  - la biocénose de la mare.
+  - Décrire les variétés de biotope observable.
+  - les variétés de la biocénose observable.
+  - Estimer la profondeur d’une mare à des différents endroits.
+  - Vider l’eau.
+  - Identifier le biotope et la biocénose de différentes zones d’un étang.
+  - Schématiser un étang.
+  - Zones de répartition
+  - Observer le long de la rive.
+  - Décrire les variétés dominantes du long de la rive.
+  - Situer l’endroit où se déroule la photosynthèse.
+  - l’espace dominé par l’eau chaude et moins dense. .
+  - l’espace où se déroule la décomposition des organismes.
+- evaluation_items: 1. Exemples d’items • Qu’appelle-on physio écologie ? • La science qui étudie le sol est appelée : • Décrie la géographie humaine et physique. 2. Situation similaire à traiter L’écologie se fonde sur le milieu et les êtres vivants ; tandis que l’éthologie s’intéresse au comportement des êtres vivants. Les élèves s’exercent à dégager la complémentarité entre ces deux sciences. MSVT 6. 26: ÉCOLOGIE 1. Exemples d’items • Citer cinq variétés qui dominent le long d’un lac ou d’une mare. • Nommer le végétal qui forme une couverture flottante à la surface de l’eau. 2. Situation similaire à traiter Comparer l’eau de l’étang et celle d’une rivière en termes de concentration des variétés d’espèces qui y vivent.
+
+### MSVT6.27 — Ecologie
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: ecologie 4e-HUM ; cours ecologie 4e année des Humanités (6e secondaire) RDC ; exercices ecologie 4e-HUM ; interdépendance entre les espèces dans un écosystème
+- savoirs_essentiels: Interdépendance entre les espèces dans un écosystème
+- competence: Traiter des situations faisant appel à : Interdépendance entre les espèces dans un écosystème.
+- exemple_situation: Après avoir répertorié la diversité des espèces qui vivent dans un lac ou une mare, les apprenants poursuivent leur questionnement sur la survie de cette multitude d’êtres vivants dans un endroit si limité où chaque individu arrive à satisfaire ses besoins alimentaires au profit ou au détriment de l’autre. Pour répondre à cette préoccupation, leur enseignant de SVT de la 4ème année des humanités affirme par ailleurs que tout être vivant dans un écosystème vit au dépend de l’autre. Il leur demande alors de chercher sur le Net le lien de coexistence entre les espèces.
+- activites_eleve:
+  - Chaîne alimentaire
+  - Identifier les besoins des espèces pour leur survie dans un écosystème.
+  - Décrire la cause principale de l’interdépendance entre le biotope et la biocénose.
+  - Expliquer l’expression « manger et être mangé ».
+  - Déterminer le mécanisme d’autorégulation alimentaire dans un écosystème.
+  - Identifier les « décomposeurs » dans un écosystème.
+  - les « producteurs » dans un écosystème.
+  - les « consommateurs du 1e ordre dans un écosystème.
+  - les « consommateurs du 2e ordre dans un écosystème.
+  - Indiquer la nourriture d’une grenouille dans une mare.
+  - Etablir la chaîne trophique dans un lac ou une mare.
+  - Interdépendance positive
+  - Décrire quelques cas de commensalisme.
+  - quelques cas de mutualisme.
+  - quelques cas de symbiose.
+  - Interdépendance négative
+  - Décrire les cas de parasitisme.
+  - les cas de prédation.
+  - les cas de compétition.
+  - les cas de coévolution.
+- evaluation_items: 1. Exemples d’items • Représenter une chaîne trophique qui s’établit entre les espèces suivantes vivant dans une mare : bactéries, algues, herbes, grenouilles, oiseaux, serpents. • Expliquer : a) le commensalisme ; b) la prédation. 2. Situation similaire à traiter Au laboratoire de biologie, les apprenants s’attèlent à ouvrir le ventre d’un serpent qu’ils ont tué dans une mare. A l’intérieur, ils trouvent une grenouille fraichement avalée. Dans le tube digestif de celle-ci, ils ont identifié : une boue, les larves des insectes quelques débris des herbes et traces des algues. L’enseignant leur demande d’établir la chaîne trophique de la survie des espèces identifiées lors des différentes dissections.
+
+### MSVT6.28 — Ecologie
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: ecologie 4e-HUM ; cours ecologie 4e année des Humanités (6e secondaire) RDC ; exercices ecologie 4e-HUM ; limites d’un écosystème. dynamique des écosystèmes
+- savoirs_essentiels: Limites d’un écosystème. Dynamique des écosystèmes
+- competence: Traiter des situations faisant appel à : Limites d’un écosystème.
+- exemple_situation: Lorsqu’on observe au loin un paysage complexe, on peut percevoir un relief qui décrit parfois une forêt un lac, une savane, une prairie etc… Toutes ces structures ayant subi une pression anthropique ressortent un gradient entre deux écosystèmes voisins. Les variations s’observent au niveau de la taille et de leurs contenus. L’enseignant de SVT de la 4ème année des humanités scientifiques de l’Institut scientifiques de Kisenso à Kinshasa, exerce ses élèves à une recherche sur le Net afin de déterminer les critères et les indicateurs de délimitation des différents écosystèmes observés dans ce paysage complexe. Les écosystèmes dans leur ensemble ne sont pas statiques, ils subissent des variations qui entraînent des modifications de leur état originel. A la base de ces modifications, il y a l’homme actuel et son ancêtre Homo sapiens sapiens avait introduit la technologie. C’est toujours l’homme qui, à la recherche de la satisfaction des besoins primaires surtout alimentaires, l’occupation des terres et autres exerce une pression sur son milieu de vie. La pollution atmosphérique a engendré le Réchauffement climatique (gaz à effet de serre, trou de la couche d’ozone, formation des pluies acides). Les pratiques agropastorales agissent sur le fonctionnement des communautés végétales, des écosystèmes de montagne et les rendent dynamiques et les déséquilibrent, L’enseignant, soumet ses élèves à un exercice d’identification de ces accusations dans leur milieu et de proposer des stratégies de remédiation.
+- activites_eleve:
+  - Taille d’un écosystème
+  - Estimer l’étendue d’une souche d’arbres, l’étendue d’une forêt ou une praire.
+  - l’étendue d’un océan, d’une forêt, d’une savane, d’un désert.
+  - Décrire un micro écosystème.
+  - un méso écosystème.
+  - une macro écosystème.
+  - Biocénose
+  - Identifier la biocénose de la forêt, de la savane, du désert, de l’océan.
+  - la biocénose correspondante au micro-écosystème :
+  - Décrire la synusie du micro-écosystème.
+  - la communauté du méso-écosystème.
+  - le biome de macro-écosystème.
+  - l’écotone (zone de transition entre deux écosystèmes…),
+  - Déterminer l’origine de la matière organique fabriquée dans un écosystème.
+  - Écosystème et homme
+  - Décrire la biocénose originelle.
+  - la biocénose potentielle.
+  - la biocénose réelle ou climacique.
+  - la forêt vierge.
+  - Facteurs de déséquilibre dans un écosystème
+  - Observer les paysages.
+  - Décrire les différentes formations végétales du paysage.
+  - Nommer les différentes formations végétales du paysage.
+  - Déterminer les caractéristiques (structurelles, physiologiques, biochimiques et démographiques) à effet sur les individus et sur le fonctionnement des écosystèmes.
+  - Dégager le lien entre les divers niveaux d’organisation.
+  - Etablir le lien entre plante individuelle, population, communauté, écosystème, paysage.
+  - Identifier les facteurs climatiques qui modifient les écosystèmes.
+  - les activités agropastorales qui modifient les écosystèmes.
+  - Facteurs de changement
+  - Déterminer les facteurs directs (transformation des habitats, le changement climatique, les espèces envahissantes, la surexploitation et la pollution).
+  - les facteurs indirects (changements dans la démographie humaine, l'activité économique et la technologie, de même que les facteurs sociopolitiques et culturels).
+  - un élément de changement anthropique, naturel.
+  - Décrire le rythme qui perturbe les évolutions naturelles par les effets de serre.
+  - Déterminer l’échelle des écosystèmes : désert, savane, forêt tropicale.
+  - l’échelle des changements climatiques l’échelle des changements politiques
+  - Décrire les cinq facteurs de changement et leurs services (facteurs individuels, facteurs liés à la nature même du changement, facteurs stratégiques facteurs liés à l’agent du changement facteurs organisationnels et de groupes).
+  - Facteurs de changement et services
+  - Décrire les changements dans la population.
+  - les changements dans l'activité économique.
+  - les facteurs sociopolitiques.
+  - les facteurs culturels et religieux.
+  - la science et la technologie.
+- evaluation_items: 1. Exemples d’items Déterminer l’élément observable qui délimite deux écosystèmes voisins. Citer deux biocénoses caractéristiques du désert. Quelles sont les deux biocénoses des écosystèmes actuels. 2. Situation similaire à traiter Dans la nature, les limites de l'écosystème sont difficiles à déterminer, parce qu'il existe un gradient. Les élèves sont appelés à décrire les écosystèmes qui dominent leur milieu et d’indiquer l’, le (s) élément(s) majeur(s) qui le(s) délimite(nt) MSVT 6. 29 : ECOLOGIE 1. Exemples d’items • Nommer trois formations végétales observables dans un paysage. • Qu’appelle-t-on niveau d’organisation ? • Donner deux facteurs qui interviennent dans le déséquilibre d’un écosystème. 2. Situation similaire à traiter Le lac Tchad tend à disparaitre. Si on n’y prend garde ; il va céder sa place au dessert qui avance et le rétrécit. Les apprenants devront identifier les facteurs écologiques qui sont à la base de ce fléau à dimension planétaire et d’en établir les responsabilités.
+
+### MSVT6.30 — Ecologie
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: ecologie 4e-HUM ; cours ecologie 4e année des Humanités (6e secondaire) RDC ; exercices ecologie 4e-HUM ; cycles biogéochimiques formations végétales ou biomes
+- savoirs_essentiels: Cycles biogéochimiques Formations végétales ou Biomes
+- competence: Traiter des situations faisant appel à : Cycles biogéochimiques.
+- exemple_situation: Dans la nature un certain nombre d’éléments chimiques subissent une transformation cyclique. Continuellement, ils se trouvent sous plusieurs formes dans le monde vivant, dans le sol, dans l’air, dans l’eau. Naturellement leurs flux s’équilibrent et leurs stocks varient dans l’espace et dans le temps. Ainsi, le besoin en énergie est primordial dans la cohabitation des espèces de deux règnes. En conséquence, les activités humaines sont à l’origine de la circulation de ces éléments. En classe de 4ème année des humanités scientifiques du G S la Sagesse, l’enseignant de SVT demande à ses élèves d’expliquer les différents processus de circulation du carbone, de l'hydrogène, de l'oxygène, de l'azote, du phosphore et du soufre dans la biosphère. L’Équateur constitue une ligne autour de laquelle s’alignent parallèlement certains types de formations végétales. D’autres comme les montagnes et la prairie ne sont pas disposés en bandes parallèles par rapport à l’Équateur. Ce constat est en relation avec leur adaptabilité aux types de climat, de sol, de la température, de la pluviosité, de.la physiologie et les formes de chaque formation végétale. L‘enseignant de SVT en 4ème année des Humanités scientifiques d’une école située dans une région dominée par la forêt tropicale envoie ses élèves sur le Net afin d’identifier et de décrire d’autres formations végétales ou biomes à travers le monde.
+- activites_eleve:
+  - Déroulement
+  - Identifier la source de l’énergie pour l’univers.
+  - la source de l’énergie transformée pour la vie.
+  - Expliquer le mécanisme de transformation de l’énergie solaire en d’autres formes.
+  - Déterminer les étapes de la transformation de la matière organique en matière minérale.
+  - Décrire les cycles de l’azote et du carbone dans la chaîne alimentaire.
+  - Déterminer l’importance de l’énergie dans la vie des espèces.
+  - Étapes du déroulement
+  - Observer la décomposition des végétaux, des animaux et bactéries.
+  - Déterminer les produits nutritifs obtenus (nitrates, gaz carboniques assimilables par les végétaux).
+  - Décrire la circulation des éléments nutritifs dans des chaînes alimentaires.
+  - Déterminer la décomposition de ces matières nutritives après la mort des végétaux et des animaux qui les refermaient.
+  - . Cycle de l’Azote (N)
+  - Déterminer l’état physique de l’azote atmosphérique.
+  - le rôle biologique de l’azote par rapport aux azotobacters.
+  - le rôle de la pluie dans le cycle de l’azote.
+  - l’importance de l’azote par rapport aux acides aminés et aux protéines.
+  - le passage de l’azote du monde vivant à l’atmosphère.
+  - Indiquer les molécules assimilables obtenues.
+  - le rôle des végétaux dans l’assimilation des nitrates et des sels minéraux.
+  - les tissus des végétaux qui assimilent ces substances.
+  - Démontrer le devenir de l’azote incorporé dans les tissus des herbivores.
+  - Cycle de carbone (C)
+  - Déterminer l’état physique du carbone dans la nature.
+  - Expliquer
+  - Décrire l’assimilation du gaz carbonique présent dans l'atmosphère par les végétaux et les phytoplanctons.
+  - la transformation en glucides, protéines et lipides.
+  - le phénomène de destruction des résidus par la respiration.
+  - le retour immédiat dans l'atmosphère ou dans l'eau sous la forme de gaz carbonique.
+  - le passage des : glucides, protéines et lipides végétaux vers animaux herbivores.
+  - Nommer le phénomène physiologique par lequel les animaux libèrent une partie de gaz carbonique.
+  - Déterminer le devenir de l’autre partie du CO2 restée dans les tissus des herbivores.
+  - Niveaux trophiques
+  - Identifier le niveau des plantes vertes ou les producteurs de matières organiques.
+  - le niveau des consommateurs de plantes vertes.
+  - le niveau des prédateurs primaires se nourrissant d'herbivores.
+  - le niveau des consommateurs à la fois de substances végétales et animales qui sont aux deuxième et troisième niveaux.
+  - le niveau des prédateurs se nourrissant des prédateurs.
+  - Chaîne trophique
+  - Identifier les matières animales et végétales sources d’énergie du monde vivant.
+  - Déterminer la source d’énergie pour les niveaux trophiques supérieurs des chaînes alimentaires des herbivores.
+  - les consommateurs de matières végétales et animales mortes.
+  - Identifier les facteurs climatiques qui déterminent en grande partie la répartition des formations végétales (forêts, savanes, steppe, toundra, etc.) à la surface de la planète.
+  - Localiser les biomes caractéristiques des différentes régions de la planète.
+  - Établir le lien de ces formations végétales par rapport au climat et au sol.
+  - Décrire la toundra, la taïga, les grands déserts chauds à végétation rare, la prairie,
+  - Différencier les steppes des savanes, les forêts tempérées d'arbres à feuilles caduques ou de conifères des forêts équatoriales humides ou forêts sempervirentes.
+- evaluation_items: 1. Exemples d’items Indiquer le rôle des produits nutritifs provenant de la décomposition des végétaux et des animaux. Etablir la relation entre les végétaux et CO2. Déterminer le niveau trophique des consommateurs des végétaux verts. 2. Situation similaire à traiter Exploitation et déroulement du cycle du soufre. MSVT 6. 31 : ECOLOGIE 1. Exemples d’Items a) Démontrer pourquoi les facteurs climatiques déterminent la répartition des biomes à la surface de la terre. b) Citer quelques biomes de votre milieu. 2. Situation similaire à traiter L’enseignant soumet ses élèves à une recherche sur le Net pour déterminer les biomes caractéristiques des provinces de l’ouest et du nord de la RD. Congo.
+
+### MSVT6.32 — Ecologie
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: ecologie 4e-HUM ; cours ecologie 4e année des Humanités (6e secondaire) RDC ; exercices ecologie 4e-HUM ; les énergies renouvelables
+- savoirs_essentiels: Les énergies renouvelables
+- competence: Traiter des situations faisant appel à : Les énergies renouvelables.
+- exemple_situation: La RD Congo dispose d’un des plus grands barrages hydroélectriques de l’Afrique. Pour sa réalisation le pays a consenti des sacrifices tant économiques qu’humains. Aux jours d’aujourd’hui, certaines turbines sont inactives. Des difficultés sont énormes même au niveau domestique. L’enseignant de SVT de l’Institut Inga dans Kongo central avec ses élèves visitent le barrage et constatent l’état de délabrement le plus avancé de ce patrimoine national. En classe, les élèves échangent sur des solutions de remédiation à envisager afin de palier à l’arrêt total du barrage. Les élèves devront alors chercher sur le Net pour d’autres sources d’énergie au coût minimisable et surtout moins polluantes.
+- activites_eleve:
+  - l’élève)
+  - Identifier les sources des énergies renouvelables.
+  - Énumérer ces sources (soleil, vent, chaleur de la terre, chutes d’eau, marées, source végétale).
+  - Nommer les énergies produites par rapport à leur source (solaire, éolienne)
+  - Décrire les types des énergies renouvelables.
+  - Dégager les avantages des énergies renouvelables par rapport à l’environnement.
+  - Sensibiliser les décideurs à privilégier les énergies renouvelables
+- evaluation_items: 1. Exemples d’items • Nommer les trois types des énergies renouvelables. • Quels sont les avantages des énergies renouvelables par rapport au milieu. 2. Situation similaire à traiter Identifier le type de biomasse des grandes agglomérations à traiter pour produire de l’énergie renouvelable.
+
+### MSVT6.33 — Ecologie
+- type: matrice_programme | niveau: 4e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: ecologie 4e-HUM ; cours ecologie 4e année des Humanités (6e secondaire) RDC ; exercices ecologie 4e-HUM ; biogéodiversité
+- savoirs_essentiels: Biogéodiversité
+- competence: Traiter des situations faisant appel à : Biogéodiversité.
+- exemple_situation: La RD Congo dispose d’un riche patrimoine en réserves naturelles et en parcs nationaux. Explorant leur milieu, les élèves de la 4ème année des humanités scientifiques de l’Institut de Sake, une cité située à quelques Kms du parc de Virunga au Nord Kivu, cherchent à savoir pourquoi ces vastes étendus d’espaces sont sécurisées. Les autochtones propriétaires des terres n’y accèdent qu’avec autorisation des autorités locales. Leur enseignant profite de cette préoccupation et leur demande de solliciter une rencontre avec le conservateur afin de découvrir le trésor qui y est caché.
+- activites_eleve:
+  - Déterminer les bio dans une réserve naturelle.
+  - les géo dans une réserve naturelle.
+  - Décrire la diversité biologique dans un parc.
+  - Dégager les missions d’une réserve naturelle ou un parc.
+  - Indiquer les espèces animales menacées de la RD Congo.
+  - Citer les neuf parcs de la RD. Congo.
+  - Déterminer une espèce animale spécifique de chaque parc.
+  - Localiser les parcs nationaux de la RD Congo.
+  - Différencier un parc d’un jardin botanique ou zoologique.
+- evaluation_items: 1. Exemples d’items • Expliquer le composé Biogéodiversité. • Quelles sont les espèces animales spécifiques du parc national de la Garamba, de la Salonga, de Kahuzi Biega, de Virunga ? 2. Situation similaire à traiter Les réserves naturelles régionales ont pour objectif de conserver la biogéodiversité, à travers trois missions indissociables : protéger, gérer et sensibiliser. Dans l’environnement où est située l’école, les élèves arrivent àidentifier des réserves naturelles pouvant avoir les mêmes missions et décrire en quelques mots comment la population protège et utilise ces patrimoines.
