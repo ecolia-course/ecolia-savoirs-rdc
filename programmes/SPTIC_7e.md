@@ -1,0 +1,1120 @@
+---
+layout: default
+title: "Sciences physiques, technologie et TIC — 7e année de l'Éducation de base"
+description: "Programme officiel RDC : Sciences physiques, technologie et TIC — 7e année de l'Éducation de base. Matrices : savoirs essentiels, compétence, situation, activités, évaluation."
+titre: "Sciences physiques, technologie et TIC — 7e année de l'Éducation de base"
+matiere: Sciences physiques, technologie et TIC
+pays: RDC
+langue: fr
+niveau: 7e
+type_contenu: "programme officiel (matrices : savoirs essentiels, compétence, situation, activités, évaluation)"
+base: programme_officiel
+source: "Programme éducatif officiel RDC (MEPST / DIPROMAD), mis en forme par ECOLIA — https://ecolia-course.pages.dev"
+nb_matrices: 40
+---
+
+# Sciences physiques, technologie et TIC — 7e année de l'Éducation de base
+
+Chaque bloc `###` est autonome : il correspond à une matrice du programme officiel (code officiel dans le titre).
+Contenu repris du programme ; aucune correction ni résolution n'y est ajoutée.
+
+## Index
+
+- `MSPC1.1` La matière et ses états physiques
+- `MSPC1.2` Des corps purs aux mélanges
+- `MSPC1.3` Étude et traitement de l'eau
+- `MSPC1.4` Étude de l'air
+- `MSP1.1` Grandeurs fondamentales
+- `MSP1.2` Grandeurs dérivées
+- `MSP1.3` Électrisation
+- `MSP1.4` Matériel électrique
+- `MSP1.5` Installation électrique
+- `MSP1.6` Effets du courant électrique
+- `MSP1.7` Sécurité électrique
+- `MT1.1` Fabrication des briques cuites
+- `MT1.2` Fabrication des blocs en ciment
+- `MT1.3` Choix du terrain
+- `MT1.4` Élaboration du plan
+- `MT1.5` Implantation du plan
+- `MT1.6` Maçonnerie
+- `MT1.7` Toiture
+- `MT1.8` Portes et fenêtres
+- `MT1.9` Crépissage
+- `MT1.10` Revêtement
+- `MT1.11` Le plafond
+- `MT1.12` Ameublement
+- `MT1.13` ± décoration
+- `MT1.14` Boucanage et séchage
+- `MT1.15` Congélation et salaison
+- `MT1.16` Entretien des habits
+- `MT1.17` Les divers métiers et leurs outils de travail
+- `MTIC1.1` Concepts généraux de l'informatique
+- `MTIC1.2` Présentation de l'ordinateur
+- `MTIC1.3` Les périphériques de base
+- `MTIC1.4` Fondamentaux de windows
+- `MTIC1.5` FICHIERS ET obmboqlfobp
+- `MTIC1.6` APERdU ET UTILISATION DE L'INTERNET
+- `MTIC1.7` Sites internet et catégories
+- `MTIC1.8` Navigateurs internet et moteurs de recherche
+- `MTIC1.9` Messagerie électronique
+- `MTIC1.10` Les pièces jointes
+- `MTIC1.11` APERÇU ET NOTIONS ELEMENTAIRES DE MICROSOFT tloa
+- `MTIC1.12` TRAITEMENT D'rk TEXTE AVEC MS tloa
+
+---
+### MSPC1.1 — La matière et ses états physiques
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: la matière et ses états physiques 7e ; cours la matière et ses états physiques 7e année de l'Éducation de base RDC ; exercices la matière et ses états physiques 7e ; matière
+- savoirs_essentiels: Matière
+- competence: Traiter des situations faisant appel à : Matière.
+- exemple_situation: En prévision de la prochaine leçon des Sciences Physiques en 7ème année de l'EB à l'institut de la Gombe à Kinshasa, l'enseignant Alain demande aux élèves d'apporter chacun un bloc de glaçon dans un récipient métallique pour une leçon prévue à la 1ère heure de la journée. A l'heure prévue, il demande d'abord aux élèves d'identifier, de nommer les différents objets dans la classe et d'en donner un nom générique. Il leur demande par la suite de casser une craie continuellement jusqu'au plus petit grain. Par la suite, il les organise en petits groupes, leur demande d'observer et de noter sur une fiche le contenu du récipient HQVXLWHFKDXIIHUFHOXLFLj&$ODILQODTXDQWLWpG¶HDXGDQVOHUpFLSLHQW a baissé. L'enseignant leur demande d'expliquer les phénomènes observés et de comparer les résultats obtenus.
+- activites_eleve:
+  - (i) Structure de la matière
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Restituer la définition de la matière
+  - Décomposer la matière
+  - Nommer les particules ultimes constitutives de la matière
+  - Nommer et symboliser quelques atomes
+  - Catégoriser les états physiques de la matière
+  - Caractériser les propriétés physiques des états de la matière
+  - (ii) Changement d'états physiques
+  - Matrices du programme de Sciences Physiques en 7ème année de l'EB PP
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Observer les différentes transformations du glaçon
+  - Noter les phénomènes observés
+  - Comparer les résultats au sein de différents groupes
+  - Expliquer les différentes modifications états physiques subies par la glace
+  - Nommer les différents changements d'états physiques
+- evaluation_items: 1 Exemple d'items -Nommer les particules ultimes constitutives de la matière. -Citer les différents états physiques de la matière. -Caractériser les propriétés des états physiques de la matière. 2 Traitement de la situation -Reproduire les différentes étapes subies par le glaçon pendant le traitement de cette situation. -Expliquer les changements de volumes liés au changement d'états physiques de l'eau.
+
+### MSPC1.2 — Des corps purs aux mélanges
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: des corps purs aux mélanges 7e ; cours des corps purs aux mélanges 7e année de l'Éducation de base RDC ; exercices des corps purs aux mélanges 7e ; substances
+- savoirs_essentiels: Substances
+- competence: Traiter des situations faisant appel à : Substances.
+- exemple_situation: A la veille de la leçon sur les substances en Sciences Physiques, l'enseignant Lumbu de la 7ème année de l'EB de l'institut Muzo, territoire d'Idiofa, organise ses élèves en quatre groupes. Il demande aux groupes 1,2,3,4 d'apporter respectivement une certaine quantité de substances suivantes eau et alcool, eau et pétrole, sucre et sel, eau et sel. A l'heure de la leçon, il demande à chaque groupe d'observer ces différentes substances séparément. Par la suite, il leur demande de prendre de petites quantités et de les mélanger
+- activites_eleve:
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Restituer la définition d'un corps pur et d'un mélange
+  - Enumérer les constantes physiques d'un corps pur
+  - Différencier un corps pur d'un mélange
+  - Réaliser des mélanges
+  - Observer les mélanges réalisés
+  - Distinguer un mélange homogène d'un mélange hétérogène
+  - Caractériser les deux types de mélanges
+  - Consigner Les observations sur une fiche de manipulation préétablie
+- evaluation_items: 1 Exemple d'items -Etablir la différence entre un corps pur et un mélange. -Citer et définir les deux types de mélanges. 2 Traitement de la situation -Décrire les différents mélanges effectués dans le traitement de la situation -Réaliser les mélanges eau-huile d'arachide, riz-haricot, glycérine-alcool et indiquer le type de mélange pour chaque cas.
+
+### MSPC1.3 — Étude et traitement de l'eau
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: étude et traitement de l'eau 7e ; cours étude et traitement de l'eau 7e année de l'Éducation de base RDC ; exercices étude et traitement de l'eau 7e ; eau
+- savoirs_essentiels: Eau
+- competence: Traiter des situations faisant appel à : Eau.
+- exemple_situation: Matrices du programme de Sciences Physiques en 7ème année de l'EB PR Dans le territoire d'Idiofa, province du Kwilu, la population connait une sérieuse pénurie en eau potable. Soucieux d'apporter une solution à ce problème, les élèves de la 7ème année de l'EB de l'institut Muzo, sous l'encadrement de leur enseignant des Sciences Physiques, décident de répertorier les différentes sources d'eau de la contrée, d'en connaitre les origines et de proposer des techniques de traitement pour rendre l'eau propre à la consommation. A la fin, ils vont élaborer une cartographie et formuler des recommandations sur Word à soumettre à la municipalité pour une sensibilisation auprès de la population sur le traitement de l'eau.
+- activites_eleve:
+  - (i) Traitement des eaux
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Déterminer les qualités et constantes physiques de l'eau
+  - Répertorier les sources d'eau du milieu et leurs origines
+  - Prélever des échantillons d'eaux de différentes sources
+  - Déterminer la qualité de ces eaux
+  - Traiter les échantillons d'eau au laboratoire
+  - Combattre les agents responsables des maladies hydriques
+  - Assainir les sources d'eau
+  - Expliquer le cycle de l'eau
+  - (ii) Sensibilisation
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Elaborer une cartographie de différentes sources d'eau du territoire d'Idiofa sur Word
+  - Rédiger les messages de sensibilisation sur Word
+  - Reproduire les images de sensibilisation sur des planches
+  - Contacter la municipalité
+  - ET TRAITEMENTDE
+  - PS Matrices du programme de Sciences Physiques en 7ème année de l'EB
+  - S'entretenir avec les ménages
+  - Expliquer les différents procédés de purification de l'eau auprès de la population
+  - Déterminer les techniques de traitement de l'eau adaptées au milieu
+  - Evaluer l'impact de la sensibilisation partant du taux de prévalence des maladies hydriques
+- evaluation_items: 1 Exemple d'items -Citer les qualités d'une eau potable. -Reproduire le cycle de l'eau. -Enumérer les différentes techniques de traitement de l'eau. 2 Traitement de la situation -Décrire les différentes étapes de la situation traitée -Produire de l'eau distillée à partir des eaux de pluie
+
+### MSPC1.4 — Étude de l'air
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: physique-chimie | base: programme_officiel
+- requetes_cibles: étude de l'air 7e ; cours étude de l'air 7e année de l'Éducation de base RDC ; exercices étude de l'air 7e ; air
+- savoirs_essentiels: Air
+- competence: Traiter des situations faisant appel à : Air.
+- exemple_situation: Dans la contrée de Mbakana, commune urbano-rurale de la N'sele à Kinshasa, les élèves de la 7ème année de l'EB de l'institut pédagogique Lufimi, constatent la pol- lution de l'air, le réchauffement climatique et une diminution de la pluviosité dans leur milieu. En effectuant des recherches sur le Net, ils découvrent que cette situation serait due notamment à l'abattage abusif des arbres pour la production du charbon et au feu de brousse pratiques régulières dans cette contrée et dans les villages environnants. C'est ainsi qu'avec l'encadrement de leur enseignant des Sciences Physiques, ils étu- dient le problème et y envisagent des solutions. Matrices du programme de Sciences Physiques en 7ème année de l'EB PT
+- activites_eleve:
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Analyser le problème climatique que connait la commune
+  - Rechercher les causes de la pollution de l'air, du réchauffement climatique,«
+  - Déterminer la composition de l'air
+  - Enumérer les propriétés physiques de l'air
+  - Expliquer la combustion
+  - Interpréter l'effet de serre
+  - Sensibiliser la population au reboisement, contre l'abattage abusif des arbres et le feu de brousse
+- evaluation_items: 1 Exemple d'items -Enumérer les composants de l'air. -Citer les propriétés physiques de l'air. -Expliquer l'effet de serre. 2 Traitement de la situation -Déterminer les principales étapes de la situation traitée. -Traiter le cas de pollution de l'air dans une mine à ciel ouvert à Kolwezi.
+
+### MSP1.1 — Grandeurs fondamentales
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: grandeurs fondamentales 7e ; cours grandeurs fondamentales 7e année de l'Éducation de base RDC ; exercices grandeurs fondamentales 7e ; grandeurs physiques
+- savoirs_essentiels: Grandeurs physiques
+- competence: Traiter des situations faisant appel à : Grandeurs physiques.
+- exemple_situation: Dans sa politique d'amélioration de la qualité de l'enseignement, le ministère de l'EPSP octroie à l'Institut de Nyanga, dans le territoire de Tshikapa, un lot de matériel contenant des mètres-rubans, des chaînes d'ar penteur, des balances, des chronomètres, des ampèremètres, des thermomètres et des luxmètres. A l'occasion de la journée Ecole Ouverte, l'enseignant des Sciences Physiques repartit ses élèves de 7e année de l'EB en petits groupes et donne à chaque groupe un matériel dont il doit suivre le pro tocole, 38 0 QLID HXT HXTDKF HSXRUJ HXWFHIIH DO HUXVHP pLFRVVD HO .leirétam O, UXHO etnesérp HWLXVQH étitnauqal HG ,erèitam WQDKFDV li'uq VVHWVH VHFLUWD XG emmargorp HG secneicS V\K3 H HG DO UXHGQDUJ HPDGQRI H QX XDHFURP HG HVLDUE ID tnemelleitnes éutitsnoc HG VHXTLV QH 7 HPq HpQQD BE'led HODWQ j WVHHOOHXTDO QLI ne'd renimretéd H .enobrac HUWq0 - QDEXU HQLDK& ruetnepra'd ecnalaB HUWqP[X/ HGVQR evèlé'l ,reruse UXHGQDUJ UXHG nemadnof - QRLWDYUHVER D. sétivviitticA : sonctiA HG evèlé'l snuetonC UXV VOHXTVHO seltnetrop RLWFD UHOODEp' HO OHLUpWDP HULUFp' UHWLROS[( HO elocotorp rennoitceléS tejbbjo'l j UHUXVHP UHXWFHII( DO HUXVHP HG DO UXHGQDUJ elatnemadnof j HP HLVLRKF UXV tejbbjo'l .xe WHMEEMR narg,erdnilyC HODW HLVLRKF ertèmaid XR UXHWXDK ⟦'de hcifenurusr en gisnocselteserusemsel⟧ E. onittiualvaE : 1 HOSPH[( smeti'd - VOHX4 slierappa XG WRO HG OHLUpWDP WXHS - QR UHVLOLWX UXRS HUXVHP D DO HVVDP " E DO UXHXJQRO " F DO HpUXG G étisnetni'l XG WQDUXRF euqirtcelé " H DO erutarépmet I étisnetni'l HG DO HUqLPXO " J DO étitnauq HG - UHVLOLW8 VHF [XHG sédécorp UXRS reicérppa DO HOOLDW enu'd QRVUHS HUGQHW( VHO VDUE WH UHUXVHP DO ecnatsid WQDOOD XG WHPPRV XG UH H " HUqLWDP HQQ ruejaajm WLRUG j LXOHF HPPDUUDJRUUR3 fiiftiacudé XG ' ⟦egassiistinerreppA''Adeniinamo⟧ VHGGH secneiiecS XG ruejaajm HKFXDJ Matrices du programme de Sciences Physiques en 7ème année de l'EB PV Mesurer la distance allant de la plante du pied au cuir chevelu. Comparer ces deux distances. 2 Traitement de la situation L'enseignant demande aux groupes d'élèves de reprendre l'expérience en échan- geant les instruments de mesure.
+
+### MSP1.2 — Grandeurs dérivées
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: grandeurs dérivées 7e ; cours grandeurs dérivées 7e année de l'Éducation de base RDC ; exercices grandeurs dérivées 7e ; grandeurs physiques
+- savoirs_essentiels: Grandeurs physiques
+- competence: Traiter des situations faisant appel à : Grandeurs physiques.
+- exemple_situation: Madame Ebène Kanene place deux casseroles cylindriques sur deux plaques de deux réchauds électriques identiques. Les deux casseroles sont en même métal, de même volume, mais de surfaces différentes. Elles contiennent chacune un litre d'eau qu'elle veut porter à l'ébullition. Elle branche les réchauds sur le courant du secteur et les allume. Elle constate que le temps d'ébullition de l'eau de deux casseroles n'est pas le même. Etant à deux kilomètres de l'Institut Bondoyi de la Province de Lomami qu'elle peut atteindre après trente minutes de marche, elle décide d'y aller. Dans l'entretemps sa voisine Délic Muswamba désire déterminer le volume du tonnelet utilisé pour le partage du thé, se servant de la barrique graduée de la maison. Les deux dames se livrent à l'enseignant des Sciences Physiques de la 7e année en vue de trouver des solutions appropriées à leurs préoccupations. Elles désirent en outre savoir à quelle vitesse elles se sont ainsi déplacées.
+- activites_eleve:
+  - (i) Surface
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Disposer de deux casseroles de même volume et de surfaces de base différentes
+  - Verser un litre d'eau dans la première casserole un litre d'eau dans la deuxième casserole
+  - Poser les deux casseroles sur les deux plaques identiques de deux réchauds
+  - Brancher les réchauds
+  - Noter les temps d'ébullition de deux quantités d'eau de casseroles
+  - Identifier toutes les variables ayant un impact réel sur le temps d'ébullition de l'eau
+  - Calculer et comparer les surfaces de base en contact avec les plaques chauffantes pour justifier la différence des temps d'ébullition
+  - (ii) Volume
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Verser l'eau dans la barrique jusqu'à atteindre une graduation donnée de la barrique
+  - Noter la graduation V atteinte par l'eau 1
+  - Enfoncer le tonnelet
+  - IHUPp dans l'eau de la barrique
+  - Noter la nouvelle graduation V atteinte par l'eau 2
+  - Exprimer le volume du tonnelet par la différence V - V 2 1
+  - Matrices du programme de Sciences Physiques en 7ème année de l'EB QN
+  - Analyser les résultats de l'observation
+  - Elaborer une fiche d'observation
+  - (iii) Vitesse
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Repérer
+  - PDUTXHU le temps du départ à la montre le temps d'arrivée
+  - Trouver la différence entre ces deux temps la durée
+  - Calculer la vitesse
+  - , quotient de la division de la distance par la durée de parcours v x / t
+  - Exprimer numériquement le résultat obtenu en km/h
+  - Comparer la vitesse obtenue à la vitesse du son dans l'air dans les condi- tions normales de température et de pression
+  - 340 m/s
+- evaluation_items: 1 Exemple d'items -Mesurer les rayons de deux casseroles circulaires différentes -Calculer les surfaces de ces casseroles dont les fonds sont circulaires -Déterminer le volume du tonnelet par l'expression mathématique V SH, partant du diamètre du tonnelet -Sachant que la longueur a pour dimension L et le temps la dimension T, déterminer sous forme d'un produit de ces deux grandeurs fondamentales la dimension [v] de la vitesse à partir de son expression v x/t. 2 Traitement de la situation Reprendre la même procédure que celle de la situation traitée, mais avec schéma à l'appui. QO Matrices du programme de Sciences Physiques en 7ème année de l'EB
+
+### MSP1.3 — Électrisation
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: électrisation 7e ; cours électrisation 7e année de l'Éducation de base RDC ; exercices électrisation 7e ; electrostatique
+- savoirs_essentiels: Electrostatique
+- competence: Traiter des situations faisant appel à : Electrostatique.
+- exemple_situation: L'élève ADOLPHINE NDJOKO du Complexe Scolaire Saint Tharcisse, dans la commune de Mont-Ngafula à Kinshasa, vient de vivre deux phénomènes -En ôtant sa blouse en matière synthétique collée à sa peau, elle entend de petits crépitements. -En déposant un peigne en plastique fraîchement utilisé, celui-ci attire quelques cheveux tombés sur sa table de travail. Elle s'exclame et raconte ces faits à un profes- seur des Sciences Physiques. Le même jour, un fort orage s'abat sur la ville, il cause d'innombrables dégâts matériels et humains que les élèves viennent de constater pendant la récréation. Eu égard à ces situations, l'enseignant met ses élèves en garde contre les lieux tels que points saillants, maisons non protégées, endroits et objets dangereux, etc. Il les repartit en petits groupes, en vue de réaliser les expériences sur l'électrisation par frottement, par contact et par influence ou induction. Il leur demande en outre de décrire les effets observés, dus à l'orage brûlures internes ou externes, incendies, explosions, fibrillation auriculaire ou ventriculaire, traumatisme, etc. et de consulter un expert en vue d'identifier les causes des accidents et de proposer des précautions à prendre contre des risques en situations analogues ultérieures paraton- nerres, règles pratiques à observer, etc . Matrices du programme de Sciences Physiques en 7ème année de l'EB QP
+- activites_eleve:
+  - (i) Electrisation : frottement, contact, influence
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions
+  - Frotter la règle en plastique dans sa chevelure
+  - Approcher de plus ou moins 5mm l'extrémité de la règle en plastique des petits morceaux de papier.
+  - Décrire le comportement de petits morceaux de papier devant l'extrémité de la règle en plastique.
+  - Toucher largement les deux boules d'aluminium avec la règle en plastique
+  - Donner le sens suivi par chacune de deux boules.
+  - 7R XF K HU cette fois les deux boules d'aluminium, l'une avec la règle en plastique et l'autre avec un tube de stylo.
+  - Déterminer le sens suivi par chaque boule d'aluminium dans ce dernier cas.
+  - Suspendre une boule de sureau à un fil de soie
+  - Frotter une baguette contre une peau de chat
+  - Approcher la baguette frottée de la boule de sureau
+  - Décrire le comportement de la boule de sureau
+  - Analyser les comportements observés de la boule et différents écartements de la baguette
+  - Formuler des hypothèses sur la variation de l'attraction
+  - Remplir une fiche d'observation
+  - QQ Matrices du programme de Sciences Physiques en 7ème année de l'EB
+  - (ii) Electricité atmosphérique
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Décrire l'environnement physique de chaque cas d'accident l'ampleur de chaque dégât dû à l'orage
+  - Déterminer les causes des dégâts
+  - Décrire un paratonnerre Installer
+  - Proposer aux concernés des précautions à prendre avant la prochaine pluie
+- evaluation_items: 1 Exemple d'items -Citer les types de charges électriques que vous connaissez. -Quel corps possède un défaut d'électrons et lequel possède un excès d'électrons ? -Quand peut-on parler d'attraction et de répulsion des corps électrisés ? -Décrire les effets de la foudre. -Dire pourquoi, pendant la pluie, on doit s'éloigner des points culminants, saillants comme des antennes des réseaux de communication, des arbres, etc. 2 Traitement de la situation L'élève MANASSE de l'institut Bakidi de Matete constate qu'un stylo frotté contre son pantalon attire des bouts de papier. Sur son chemin de retour de l'école il est surpris par l'orage. Son enseignant demande aux élèves -d'expliquer l'attraction des bouts de papier -de dire où leur condisciple devrait s'abriter
+
+### MSP1.4 — Matériel électrique
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: matériel électrique 7e ; cours matériel électrique 7e année de l'Éducation de base RDC ; exercices matériel électrique 7e ; circuit électrique
+- savoirs_essentiels: Circuit électrique
+- competence: Traiter des situations faisant appel à : Circuit électrique.
+- exemple_situation: Dans la salle de classe de la 7ème année de l'EB de l'Institut Bondoyi de Mwene-Ditu dans le Kasaw Oriental, il fait toujours sombre en temps de pluie, ce qui ne permet pas aux élèves de prendre des notes du tableau. Pour remédier à cette situation, l'enseignant invite ses élèves à associer un expert en électricité à l'élaboration d'un projet d'éclairage schéma, évaluation et acquisition de PDWpULHO de leur salle de classe. Ils peuvent se procurer le matériel électrique dans la quincaillerie la plus proche.
+- activites_eleve:
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Prospecter le site salle de classe
+  - Elaborer une grille complète du matériel électrique
+  - Etablir l'état des besoins
+  - Elaborer un devis
+  - Tester et acquérir le matériel dans une quincaillerie
+  - Conserver le matériel en lieu sûr à l'école
+- evaluation_items: 1 Exemple d'items -Inventorier les matériels électriques utiles au montage d'un système d'éclairage d'une salle de classe. 2 Traitement de la situation -Réaliser un schéma d'éclairage avec les matériels cités.
+
+### MSP1.5 — Installation électrique
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: installation électrique 7e ; cours installation électrique 7e année de l'Éducation de base RDC ; exercices installation électrique 7e ; circuit électrique
+- savoirs_essentiels: Circuit électrique
+- competence: Traiter des situations faisant appel à : Circuit électrique.
+- exemple_situation: Pour remédier au manque d'éclairage d'une classe de 7e année de l'EB de l'Insti- tut Bondoyi dans la province du Kasaw oriental, l'enseignant sollicite l'expertise d'un électricien pour qu'il aide les élèves à réaliser le montage d'un système d'éclairage dans leur salle de classe, à l'aide du schéma normalisé et du matériel électrique déjà disponibles à l'école.
+- activites_eleve:
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Etudier le schéma normalisé
+  - Installer le matériel électrique fils conducteurs, interrupteurs, lampes électriques, prises, etc.
+  - en exploitant le schéma normalisé.
+  - Fermer le circuit électrique
+  - Allumer le générateur
+  - Tester le circuit installé allumage des lampes, etc.
+- evaluation_items: 1 Exemple d'items -Justifier, sur le schéma normalisé, l'emplacement des interrupteurs et des prises. 2 Traitement de la situation -Partir du même schéma et réaliser un système d'éclairage dans une autre salle de classe identique.
+
+### MSP1.6 — Effets du courant électrique
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: effets du courant électrique 7e ; cours effets du courant électrique 7e année de l'Éducation de base RDC ; exercices effets du courant électrique 7e ; circuit électrique
+- savoirs_essentiels: Circuit électrique
+- competence: Traiter des situations faisant appel à : Circuit électrique.
+- exemple_situation: Au laboratoire de physique du Groupe Scolaire Aurore de Kintambo à Kinshasa, l'élève Matrices du programme de Sciences Physiques en 7ème année de l'EB QT APPAREIL EFFET Ventilateur Fer à repasser Réchaud Pile Maranatha Mwamba monte un circuit électrique à l'aide d'une pile plate, d'une petite lampe électrique, d'une aiguille aimantée placée au-dessus du fil conducteur, des fils conducteurs et d'un interrupteur. Quelques secondes après la fermeture du circuit, il constate que la petite lampe s'allume et s'échauffe, l'aiguille aimantée dévie. Emerveillé, il invite tous ses amis à son expérience. L'intérêt général est à son comble. L'enseignant demande aux élèves de reprendre l'expérience en y ajoutant un voltamètre et un petit ventilateur, de justifier les effets observés et quelques-unes de leurs applications. Il leur remet un protocole d'expérience. Pile Plate Lampe électrique Fil conducteur Aiguille aimantée Interrupteur Voltamètre sentillateuê
+- activites_eleve:
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Monter le circuit électrique comprenant les éléments de la situation
+  - Fermer le circuit à l'aide de l'interrupteur
+  - Observer les effets du courant électrique
+  - Décrire ces effets
+  - Justifier ces effets
+  - Elaborer un rapport détaillé de l'expérience réalisée
+- evaluation_items: 1Exemple d'items Compléter le tableau suivant QU Matrices du pro gramme de Sciences Physiques en 7ème année de l'EB 2Traitement de la situationL'enseignant place les élèves en petits groupes et leur présente le matériel suivant des piles plates, de petites lampes électriques, de petits ventilateurs, des voltamètres,des fils conducteurs, des aiguilles aimantées et des interrupteurs.Il leur demande de JRéaliser un montage électrique avec tous les éléments présentés.JFaire un rapport détaillé des effets observés.
+
+### MSP1.7 — Sécurité électrique
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: sciences physiques | base: programme_officiel
+- requetes_cibles: sécurité électrique 7e ; cours sécurité électrique 7e année de l'Éducation de base RDC ; exercices sécurité électrique 7e ; circuit électrique
+- savoirs_essentiels: Circuit électrique
+- competence: Traiter des situations faisant appel à : Circuit électrique.
+- exemple_situation: Madame Nadine Matadi vient de connaître des décharges électriques en touchant sa cuisinière électrique et de voir une fumée se dégager de son téléviseur. Elle va vite chercher conseil auprès de son voisin, enseignant des Sciences Physiques de l'institut Dikoleshenu dans la ville de Tshikapa. L'enseignant lui dira qu'il s'était agi d'un court-circuit, car son installation électrique n'était pas sécurisée manque de fusibles, de disjoncteurs, de fil de terre, etc. . En vue de remédier à ce désagrément, l'enseignant associe un électricien à l'équipe de travail comprenant aussi ses élèves.
+- activites_eleve:
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Analyser le circuit électrique préexistant
+  - Détecter la cause du problème court-circuit
+  - Etablir un devis
+  - Acquérir les disjoncteurs et les fusibles
+  - Installer
+  - Réaliser le fil de terre
+  - Matrices du programme de Sciences Physiques en 7ème année de l'EB QV
+  - Fermer le circuit
+  - Tester l'installation
+  - Elaborer et afficher une fiche d'instructions sécuritaires au mur
+- evaluation_items: 1Exemple d'items -A partir du schéma donné ci-dessous, imaginer un schéma du court-circuit etexpliquer pourquoi il y a court-circuit.pchémadDun circuit électêièue pchéma avec cçuêtJciêcuit 2Traitement de la situation-On vient d'éteindre un incendie dû à un court-circuit dans un atelier. Aidez le pro-priétaire de l'atelier à remédier à cette situation Correction du circuit.
+
+### MT1.1 — Fabrication des briques cuites
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: technologie | base: programme_officiel
+- requetes_cibles: fabrication des briques cuites 7e ; cours fabrication des briques cuites 7e année de l'Éducation de base RDC ; exercices fabrication des briques cuites 7e ; maison
+- savoirs_essentiels: MAISON
+- competence: Traiter des situations faisant appel à : maison.
+- exemple_situation: La famille Ndongala qui habite Mbanza-Ngungu décide de se construire une grande maison. Comme le ciment coûte cher, le père Ndongala demande à ses fils de fabriquer des briques cuites. Ses fils Tandu et Landu de la 7ème de l'EB demandent à leur enseignant de Technologie de leur apprendre la technique pour fabriquer des briques cuites. Quelles sont la démarche et les étapes à suivre pour fabriquer les briques cuites ?
+- activites_eleve:
+  - (i) Fabrication des briques
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Choisir la terre appropriée notamment argileuse
+  - Extraire la terre suivant la proportion de 80% d'argile et 20% de sable.
+  - Mouiller la terre avec de l'eau
+  - Pétrir le mortier
+  - Construire un moule
+  - Fabriquer les briques
+  - Sécher les briques au soleil
+  - RR Matrices du programmes de Technologie 7ème année de l'EB
+  - (ii) Dispositif du four
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Disposer les briques à la manière des pyramides l'intérieur est creux
+  - Aménager une travée par où mettre le feu
+  - Disponibiliser le bois nécessaire et suffisant pour cuire les briques de l'intérieur vers l'extérieur
+  - Allumer le bois dans le four
+  - Respecter le temps de cuisson
+  - Tester la solidité des briques
+  - Utiliser les briques cuites
+- evaluation_items: 1 Exemples d'items -Comment les briques doivent-elles être disposées dans un four ? -Où faut-il allumer le feu ? -Quelle est la nécessité de respecter le temps de cuisson ? 2 Traitement de la situation -Les voisins de Ndongala veulent recommencer la fabrication des briques. -Expliquez - leur ce qui fait la solidité des briques cuites et comment les tester.
+
+### MT1.2 — Fabrication des blocs en ciment
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: technologie | base: programme_officiel
+- requetes_cibles: fabrication des blocs en ciment 7e ; cours fabrication des blocs en ciment 7e année de l'Éducation de base RDC ; exercices fabrication des blocs en ciment 7e ; maison
+- savoirs_essentiels: MAISON
+- competence: Traiter des situations faisant appel à : maison.
+- exemple_situation: La famille Funda qui habite Mbanza Ngungu décide de se construire une grande maison en blocs ciment. Ses fils Tandu et Nlandu élèves de la 7ère de l'EB sollicitent le concours de leur enseignant de Technologie pour les aider à fabriquer les blocs en ciment.
+- activites_eleve:
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Acquérir le ciment et des moules avec des dimensions requises.
+  - Extraire du sable
+  - Puiser de l'eau pour le mélange
+  - Prélever dans les normes, du ciment, du sable et de l'eau.
+  - 1 sac de ciment, 4 brouettes de sable et 100 litres d'eau
+  - Mélanger le ciment, le sable et l'eau pour obtenir le mortier
+  - Fabriquer les blocs grâce aux moules
+  - Asperger l'eau sur les blocs pendant 2 ou 3 jours
+  - Exposer les blocs à l'air libre et au soleil
+  - Entreposer les blocs à un endroit sécurisé
+- evaluation_items: 1 Exemples d'items -Quelles sont les différentes étapes de fabrication de blocs en ciment ? -Dans quelle proportion fait-on le mélange ciment-sable-eau pour obtenir le mortier de bonne qualité ? 2 Traitement de la situation -Le voisin de la famille Funda veut construire aussi sa maison. Comment va-t-il s'y prendre ? RT Matrices du programmes de Technologie 7ème année de l'EB
+
+### MT1.3 — Choix du terrain
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: technologie | base: programme_officiel
+- requetes_cibles: choix du terrain 7e ; cours choix du terrain 7e année de l'Éducation de base RDC ; exercices choix du terrain 7e ; maison
+- savoirs_essentiels: MAISON
+- competence: Traiter des situations faisant appel à : maison.
+- exemple_situation: Le père de l'élève Djengo, de la 7ème année de l'EB décide d'acquérir un terrain pour construire une maison. Pour cela, il a ciblé le site dans lequel se trouve l'école de la commune de Mont-Ngafula où étudie sa fille Djengo. Il consulte l'enseignant de Technologie de sa fille pour l'aider à réaliser un bon choix du terrain. Cette préoccupation donne l'occasion à l'enseignant d'emmener ses élèves en classe promenade pour opérer un choix judicieux du terrain. Comment les élèves doivent-ils procéder pour que le père de l'élève Djengo choisisse la parcelle de terrain qui corresponde le mieux à ses besoins ?
+- activites_eleve:
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Prospecter le site
+  - Visiter chaque terrain proposé
+  - Etudier la stabilité du sol la faisabilité de l'ouvrage
+  - Déterminer la forme géométrique du terrain souhaité
+  - Sélectionner un terrain parmi tant d'autres en tenant compte de certains critères aspect du sol, relief du terrain, accessibilité, évacuation des déchets, existence des commodités, eau, électricité etc.
+  - Mesurer tous les côtés du terrain
+  - Calculer l'aire du terrain
+  - Négocier le prix en fonction des critères
+  - RU Matrices du programmes de Technologie 7ème année de l'EB
+- evaluation_items: 1 Exemple d'items -Quels sont les préalables au choix d'un terrain ? -Quels sont les critères de sélection d'un bon terrain pour construire une maison ? -Comment calculer la superficie du terrain ? 2 Traitement de la situation Le père de Djengo avait préféré un terrain sablonneux, l'enseignant de Technologie le lui déconseille. Il demande à ses élèves de sélectionner un terrain. Quels sont les critères et la démarche à suivre ?
+
+### MT1.4 — Élaboration du plan
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: technologie | base: programme_officiel
+- requetes_cibles: élaboration du plan 7e ; cours élaboration du plan 7e année de l'Éducation de base RDC ; exercices élaboration du plan 7e ; maison
+- savoirs_essentiels: MAISON
+- competence: Traiter des situations faisant appel à : maison.
+- exemple_situation: Le père Ndongala, insatisfait des conditions de logement veut bâtir une maison pour sa famille. Il parle de ce projet à ses 2 fils Tandu et Landu, élèves en 7ème année de l'EB à l'Institut Kola, car il ne sait pas par où commencer, ni combien cela coûterait. Interrogé, l'enseignant de Technologie leur explique qu'il faut d'abord élaborer un plan. En classe, l'enseignant demande à ses élèves d'identifier les éléments nécessaires pour l'élaboration d'un plan de construction d'une maison.
+- activites_eleve:
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Choisir les instruments appropriés pour tracer le plan
+  - Connaître les dimensions souhaitées
+  - Calculer l'échelle dimension réduite sur le plan / dimension réelle de la maison 1 cm sur le plan correspond à 1m sur le terrain
+  - Déterminer le nombre de pièces, leur fonction et leur dimension.
+  - Tracer dessiner le plan et tous les profils de la maison suivant un modèle choisi au préalable.
+  - RV Matrices du programmes de Technologie 7ème année de l'EB
+  - Prévoir l'aération de la maison par une bonne orientation et la prévision des trous d'aération
+  - Orienter la maison de façon à éviter les intempéries pluie, vent, soleil
+  - Positionner la façade principale au Sud en évitant le concept façade tournée vers la rue
+  - Faire établir le plan cadastral du terrain en partant des mesures retenues.
+- evaluation_items: 1 Exemples d'items -De quoi as-tu besoin pour dessiner le plan de ta future maison ? -Comment vas-tu porter les mesures de la maison sur le papier ? -Combien de profils dois-tu tracer pour que le plan soit complet ? -Dessiner une maison modèle de son choix. 2 Traitement de la situation L'enseignant demande à ses élèves de tracer le plan du bâtiment de l'école à main libre.
+
+### MT1.5 — Implantation du plan
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: technologie | base: programme_officiel
+- requetes_cibles: implantation du plan 7e ; cours implantation du plan 7e année de l'Éducation de base RDC ; exercices implantation du plan 7e ; maison
+- savoirs_essentiels: maison
+- competence: Traiter des situations faisant appel à : maison.
+- exemple_situation: Monsieur Nkoyo s'est procuré un terrain en vue de se construire une maison. Il a fait établir le plan de construction. Ce plan de la maison prévoit une salle de séjour VDORQ , une cuisine, une véranda, trois chambres à coucher et une salle de bain desservis par un couloir. Ne comprenant pas comment transposer le plan tracé sur le papier sur son terrain, il sollicite les lumières de l'enseignant de Technologie qui est son voisin. Ce dernier forme des équipes de travail avec ses élèves accompagnés d'un architecte qui leur explique les différentes étapes de l'implantation du plan et leur demande de l'effectuer eux-mêmes.
+- activites_eleve:
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Faire la différence entre le plan de la maison et le plan du terrain
+  - SM Matrices du programmes de Technologie 7ème année de l'EB
+  - Calculer le coefficient de conversion pFKHOOH
+  - Comparer le plan de la maison avec le plan du terrain.
+  - Situer le plan de la maison sur le terrain.
+  - Identifier des repères pour pouvoir tracer le plan de la maison directement sur le terrain.
+  - Etablir les dimensions réelles de la maison.
+  - Rassembler le matériel pour tracer le plan de la maison sur le terrain.
+  - Nettoyer le terrain pour pouvoir tracer le plan sur le terrain.
+  - Obtenir l'autorisation de bâtir
+  - Conserver les documents d'autorisation de bâtir et les récépissés des frais payés.
+- evaluation_items: 1 Exemple d'items -Quelle différence devez-vous établir entre le plan du terrain et le plan de la maison ? -Comment effectuez-vous le dimensionnement à l'échelle des longueurs et des aires ? -De quelle façon portez-vous les dimensions naturelles sur le terrain ? -Comment apprêtez-vous les déblais de la fondation avant que ne commence la maçonnerie ? 2 Traitement de la situation Votre père achète un terrain en pente pour y construire une maison. Le plan est prêt. Dites comment vous allez l'implanter sur le terrain.
+
+### MT1.6 — Maçonnerie
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: technologie | base: programme_officiel
+- requetes_cibles: maçonnerie 7e ; cours maçonnerie 7e année de l'Éducation de base RDC ; exercices maçonnerie 7e ; maison
+- savoirs_essentiels: MAISON
+- competence: Traiter des situations faisant appel à : maison.
+- exemple_situation: Papa Wetshi tient à construire sa maison et poursuit les démarches pour y aboutir. Il a amassé pierres, briques, sacs de ciment, etc. Il est en possession du plan de la maison, mais il ne sait que faire avec ces matériaux. Il fait de nouveau appel à l'enseignant de Technologie de ses enfants Loma, Nkasa, élèves à l'institut Nkoyi à Kole, en 7mre année SN Matrices du programmes de Technologie 7ème année de l'EB de l'EB pour avoir d'autres conseils. L'enseignant lui dit qu'il faut un bon maçon pour commencer la maçonnerie. L'enseignant demande enfin à ses élèves d'identifier les éléments nécessaires pour commencer la maçonnerie.
+- activites_eleve:
+  - (i) Taches préliminaires.
+  - Inviter un maçon
+  - Identifier les outils équerre, fil à plomb, truelle, niveau, bèche
+  - Préciser leur fonction
+  - Déterminer La quantité de ciment et de sable proportion
+  - Mélanger ciment, sable et eau
+  - PRUWLHU
+  - (ii) La maçonnerie
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Utiliser Une équerre, un fil à plomb et le niveau pour dresser le mur afin qu'il soit perpendiculaire.
+  - Emboiter les briques pour que le mur soit stable
+  - Ranger les pierres
+  - Poser les briques de manière à éviter les joints verticaux élévation des murs
+- evaluation_items: 1Exemples d'items -Comment peut-on poser les briques pour construire un mur de la maison ?-Enumérez les instruments de travail d'un maçon-Comment obtient-on un mortier ?2Traitement de la situation Le voisin de Papa Wetshi construit sa maison, mais le maçon n'a pas d'équerre,de fil à plomb ni de niveau. Comment doit-il pro céder ?
+
+### MT1.7 — Toiture
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: technologie | base: programme_officiel
+- requetes_cibles: toiture 7e ; cours toiture 7e année de l'Éducation de base RDC ; exercices toiture 7e ; maison
+- savoirs_essentiels: MAISON
+- competence: Traiter des situations faisant appel à : Maison.
+- exemple_situation: L'élévation des murs de la maison de la famille Ndongala est terminée. Il faut la couvrir d'une toiture. Tandu et Landu vont contacter leur enseignant de Technologie à ce sujet et celui-ci va les accompagner dans un chantier pour y effectuer une visite guidée auprès d'un char- pentier puis auprès d'un couvreur. Ces derniers leur expliquent comment procéder pour poser la toiture d'une maison.
+- activites_eleve:
+  - (i) Acquisition des matériaux
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Choisir les matériaux bois, clous, fer feuillard, tôles, gouttières, traverses métalliques etc.
+  - Consulter le plan
+  - Mesurer les dimensions des murs déjà élevés
+  - Etablir le devis
+  - Acquérir les matériaux
+  - (ii) Dimensionnement
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Mesurer le bois madriers, chevrons
+  - , les traverses métalliques.
+  - Déterminer la forme des angles.
+  - Calculer les angles, les longueurs, les largeurs et l'espace des angles.
+  - SP Matrices du programmes de Technologie 7ème année de l'EB
+  - Couper le bois, les traverses métalliques
+  - Assembler les différentes pièces en fermes
+  - (iii) Pose de la charpente
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Poser la charpente
+  - Renforcer la toiture à l'aide de fer feuillard ou une barre de fer de
+  - 6 mm de diamètre
+  - Badigeonner la charpente avec le peint à bois
+  - Tôler la charpente
+  - Faire l'étanchéité
+- evaluation_items: 1 Exemples d'items -Que dois-tu faire avant de couper le bois ? -Que fabriques-tu avec les pièces de bois découpées. -Quels matériaux dois-tu choisir pour couvrir décemment la maison? -Comment vas-tu établir le devis ? -Où achètes-tu ces matériaux ? -La charpente est posée, comment la protèges-tu ? -Après le tôlage que peux-tu encore faire ? 2 Traitement de la situation La toiture de la classe de 7ère année de l'EB goutte et fuit. L'enseignant de Technologie demande à ses élèves d'expliquer comment ils vont procéder pour réparer ce toit.
+
+### MT1.8 — Portes et fenêtres
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: technologie | base: programme_officiel
+- requetes_cibles: portes et fenêtres 7e ; cours portes et fenêtres 7e année de l'Éducation de base RDC ; exercices portes et fenêtres 7e ; maison
+- savoirs_essentiels: MAISON
+- competence: Traiter des situations faisant appel à : Maison.
+- exemple_situation: Dès la fin des travaux de construction de sa maison, Papa Kanda et sa famille l'ont occupée sans qu'il y soit posé des portes et des fenêtres. Ces ouvertures étaient provisoirement bouchées par des panneaux de triplex. Maintenant, Papa Kanda veut utiliser sa gratification de fin d'année pour faire installer les portes et fenêtres à sa maison. Mais peu informé, il sollicite l'aide de l'enseignant de Technologie de son fils qui est en 7ème année de l'EB à l'Institut industriel de Bumbu. L'enseignant emmène sa classe chez un menuisier puis chez un ajusteur pour visiter la maison et relever tous les paramètres requis. Comment doivent-ils s'y prendre pour fabriquer les portes et les fenêtres et les poser?
+- activites_eleve:
+  - (i) Acquisition des matériaux
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Compter le nombre de portes et de fenêtres métalliques ou en bois à pourvoir
+  - Prélever les mesures des portes et fenêtres.
+  - Choisir les modèles des portes et des fenêtres parmi tant d'autres.
+  - Déterminer la nature de matériaux à utiliser bois, métal, vitre, mastic, etc.
+  - Etablir un devis de l'ensemble des matériaux
+  - Acquérir les matériaux nécessaires dans les quincailleries et les vitre- ries
+  - SR Matrices du programmes de Technologie 7ème année de l'EB
+  - (ii) Portes et fenêtres métalliques
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Scier - les cornières métalliques selon les dimensions requises
+  - - les extrémités des cornières en pointes pour former les angles lors de l'assemblage
+  - - les profils en bouteille également en pointe pour les angles.
+  - Détailler les vitres en carreaux d'après les mesures effectuées préalablement.
+  - Sécuriser les morceaux de vitres dans un pot approprié.
+  - Numéroter chaque pièce en y indiquant sa destination.
+  - Vérifier la justesse des dimensions et la droiture des angles de diverses pièces avec l'équerre, le niveau à bulle d'air et le mètre ruban.
+  - Souder les cornières de 40 et ''les profils en bouteille'' pour former les cadres des portes et les cornières de 25 pour les cadres des fenêtres des fixateurs
+  - ©GRFNVª sur les flancs des deux ou trois côtés des encadrements le fer T devant accueillir les carreaux, les charnières en plaçant les cylindres creux sur l'encadrement tandis que le cylindre muni de la tige ira sur les flancs des battants.
+  - Poncer toutes les structures avec une meleûse.
+  - Peindre les portes et fenêtres avec de la peinture antirouille.
+  - Ajuster les tubes antivols sur les encadrements des fenêtres et des portes.
+  - Visser les clenches et les poignets sur les fenêtres ainsi que leurs cals sur l'encadrement
+  - Perforer les trous qui recevront les serrures sur les portes.
+  - Souder les anneaux qui recevront les cadenas et les fixateurs.
+  - Poser les portes et fenêtres ainsi assemblées à leur place en introduisant les fixateurs dans les entailles pratiquées dans les murs à cet effet.
+  - SS Matrices du programmes de Technologie 7ème année de l'EB
+  - Combler les entailles dans les murs avec le mortier fait de ciment et de caillasse.
+  - Laisser sécher pendant quelques jours
+  - 2 ou 3
+  - Poser chaque carreau de vitre à la place prévue
+  - Fixer les carreaux avec du mastic pour les consolider et les stabiliser
+  - Egaliser le tracé du mastic
+  - Laisser sécher le tout
+  - Poser les serrures
+  - Tester en fermant et en ouvrant les portes et les fenêtres pour déceler les défauts
+  - (iii) Portes et fenêtres en bois
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Couper ou scier les pièces de bois selon les dimensions choisies.
+  - Raboter les différentes pièces.
+  - Coller les extrémités des pièces à assembler
+  - Poncer toutes les structures avec du papier émeri
+  - Perforer les portes pour fixer les serrures
+  - Vernir les portes et fenètres
+- evaluation_items: 1 Exemples d'items -Sur base de quels éléments va-t-on établir le devis des portes et fenêtres d'une maison ? -De quoi doit-on tenir compte dans le découpage des matériaux d'ajustage des portes et fenêtres ? -Comment fixe-t-on les portes et fenêtres aux embrasures ? 2 Traitement de la situation Maman MWIKA souhaite faire fabriquer des portes et fenêtres en bois pour sa maison. Quelles sont les étapes et les actions à mener ? Réalisez ce projet avec vos camarades. ST Matrices du programmes de Technologie 7ème année de l'EB
+
+### MT1.9 — Crépissage
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: technologie | base: programme_officiel
+- requetes_cibles: crépissage 7e ; cours crépissage 7e année de l'Éducation de base RDC ; exercices crépissage 7e ; maison
+- savoirs_essentiels: MAISON
+- competence: Traiter des situations faisant appel à : maison.
+- exemple_situation: La famille Mwamba constate que les eaux de pluie s'infiltrent par les joints des murs dans leur maison provoquant de plus en plus de l'humidité ainsi que des plaques de moisis- sures. Voulant trouver une solution à cette préoccupation, il va consulter un enseignant de Technologie qui trouve qu'il y a intérêt d'organiser une visite guidée avec les élèves auprès des professionnels. Ceux-ci leur conseillent une technique de crépissage.
+- activites_eleve:
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Identifier les matériaux ciment, sable, eau
+  - Etablir le devis des matériaux
+  - Acquérir les matériaux
+  - Mélanger le ciment, le sable et l'eau pour préparer le mortier
+  - Déterminer les proportions des matériaux dans le mélange
+  - 1 sac de ciment, 4 brouettes de sable et 100 litres d'eau
+  - Crépir les murs Peindre
+  - Carreler
+- evaluation_items: 1Exemples d'items -Quels sont les matériaux indispensables au crépissage des murs ?-Où faut-il te pro curer les matériaux pour le crépissage ?-Comment prépares-tu le mortier ?-Dans quelles pro portions fais-tu le mélange pour obtenir un bon mortier ?
+
+### MT1.10 — Revêtement
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: technologie | base: programme_officiel
+- requetes_cibles: revêtement 7e ; cours revêtement 7e année de l'Éducation de base RDC ; exercices revêtement 7e ; maison
+- savoirs_essentiels: maison
+- competence: Traiter des situations faisant appel à : maison.
+- exemple_situation: La famille Mbuta a terminé le crépissage de sa maison. Mais elle constate que le sol de la maison est humide. C'est un problème qui met la famille mal à l'aise. Papa Mbuta décide finalement de poursuivre les finitions de sa maison. Ne sachant comment faire, il va s'intéresser à l'enseignant de Technologie de 7è année de l'EB à l'Institut Ngolo de Lisala pour avoir des renseignements. Celui-ci prend ses élèves les conduit auprès d'un carreleur. Comment procéder ?
+- activites_eleve:
+  - (i) Devis de matériaux
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Prospecter le marché
+  - Identifier les différents articles de revêtement les carreaux, les ciments gris et blanc, la raclette, la coupeuse de céramique, la pince de carreleur..
+  - Inviter un carreleur
+  - Déterminer les formes des pièces carrées ou rectangulaires
+  - Calculer l'aire de chaque pièce à paver, ainsi que l'aire de chaque car- reau
+  - Choisir la bonne qualité des carreaux
+  - SV Matrices du programmes de Technologie 7ème année de l'EB
+  - Connaître les dimensions des carreaux
+  - Calculer le nombre de carreaux pour chaque pièce de la maison
+  - Faire le devis en tenant compte de la main-d'°uvre des carreleurs
+  - Acquérir les matériaux
+  - (ii) Carrelage
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Mélanger le ciment gris et eau le ciment blanc et eau
+  - Poser les carreaux
+  - Racler la surface des carreaux avec le ciment blanc
+  - (iii) Revêtement mural
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Enduire les murs de mastic
+  - Badigeonner les murs de peinture à eau ou à huile
+- evaluation_items: 1Exemples dDitems-Que faut-il faire pour combattre l'humidité au sol de la maison ?-Quels matériaux faut-il avoir pour ce travail ?-Comment s'y prendre pour poser les carreaux ?2Traitement de la situation-Le voisin de Papa Mbuta n'a pas demandé conseil auprès de connaisseurs.Il a coulé tout simplement du béton.-Quelle sera la conséquence ?
+
+### MT1.11 — Le plafond
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: technologie | base: programme_officiel
+- requetes_cibles: le plafond 7e ; cours le plafond 7e année de l'Éducation de base RDC ; exercices le plafond 7e ; maison
+- savoirs_essentiels: MAISON
+- competence: Traiter des situations faisant appel à : maison.
+- exemple_situation: L'Institut Kusadika nouvellement réhabilité accueille les élèves de la 7è année de l'EB dans une salle de classe non encore plafonnée. L'école consulte un plafonneur qui fait des propositions à l'enseignant. Celui-ci en fait une application du cours de Technologie pour la pose du plafond qui servira à stabiliser la température dans la salle en isolant la FKDOHXU . Il demande aux élèves de préparer et d'exécuter le projet.
+- activites_eleve:
+  - (i) Devis des matériaux.
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Consulter un plafonneur
+  - Calculer l'aire de la surface à plafonner le nombre et la longueur des lattes, des chevrons, et la superficie des carrés du damier.
+  - Connaître les matériaux appropriés chevrons, lattes, clous, triplex«
+  - Choisir les matériaux appropriés chevrons, lattes, clous, triplex, ...
+  - les matériaux de bonne qualité
+  - Evaluer le prix
+  - Etablir le devis
+  - Acquérir les matériaux
+  - TN Matrices du programmes de Technologie 7ème année de l'EB
+  - (ii) La pose du plafond
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Découper les matériaux selon les dimensions prévues
+  - Sceller des chevrons dans les murs de manière à former un damier.
+  - Clouer le plafond
+  - Visser les plaques qui formeront le plafond
+  - Poser le plafond
+  - Peindre
+- evaluation_items: 1 Exemples d'items -Comment lutter contre la chaleur à l'intérieur de la maison ? -Quels sont des matériels utilisés pour poser un plafond ? 2 Traitement de situation Une autre école utilise des nattes pour servir de plafond au lieu de triplex. Quel sera le résultat ?
+
+### MT1.12 — Ameublement
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: technologie | base: programme_officiel
+- requetes_cibles: ameublement 7e ; cours ameublement 7e année de l'Éducation de base RDC ; exercices ameublement 7e ; maison
+- savoirs_essentiels: MAISON
+- competence: Traiter des situations faisant appel à : Maison.
+- exemple_situation: Le père de l'élève MPIA de la 7è année de l'EB de l'Institut Molende à BUMBA souhaite meubler sa maison. Devant la multitude des meubles sur le marché fauteuil, chaise, table, ..., il se trouve dans l'embarras du choix. Il veut savoir sur quoi on peut se baser pour faire un bon choix des meubles. Il rencontre l'enseignant de Technologie de ses enfants de la 7è Année de l'EB pour avoir quelques renseignements. Celui-ci ayant trouvé la question intéressante, amène les élèves chez un menuisier pour acquérir des informations relatives à sa préoccupation.
+- activites_eleve:
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Mesurer les dimensions des différentes pièces de la maison
+  - Identifier le modèle des meubles à acheter
+  - Vérifier si les meubles sont pratiques, solides et faciles à entretenir
+  - Contrôler la qualité du bois utilisé
+  - Evaluer le prix d'achat des meubles
+  - Comparer le prix avec le montant disponible
+  - Opérer un choix
+  - Acquérir les meubles
+  - Classer les meubles dans la maison
+- evaluation_items: 1 Exemples d'items -Quelles sont les qualités d'un bon meuble pour une maison ? -Que faut-il faire avant de meubler la maison ? -Citez les sortes des meubles qu'on peut trouver dans la maison. 2 Traitement de la situation Maman DEBORAH TSHIELA veut renouveler les meubles de sa maison. Ne sachant quoi faire, elle sollicite le concours des élèves de la 7e année de l'EB de l'institut MOLENDE à BUMBA. TP Matrices du programmes de Technologie 7ème année de l'EB
+
+### MT1.13 — ± décoration
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: technologie | base: programme_officiel
+- requetes_cibles: ± décoration 7e ; cours ± décoration 7e année de l'Éducation de base RDC ; exercices ± décoration 7e ; maison
+- savoirs_essentiels: MAISON
+- competence: Traiter des situations faisant appel à : maison.
+- exemple_situation: Les finitions de la maison de Maman Musawu sont enfin terminées. Mais avant d'occuper sa maison, elle souhaite qu'elle soit dûment décorée. Elle prend conseil auprès de l'enseignant de Technologie de son fils. L'enseignant amène ses élèves explorer la maison. Le salon est petit et les ouvertures également. Le plafond est bas. L'éclairage est donc insuffisant. Guidés par leur enseignant, les élèves doivent proposer à cette dame une décoration qui pallie aux failles de la maison.
+- activites_eleve:
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Inviter un peintre facilitateur
+  - Sélectionner la peinture de teint clair qui donne l'impression d'espace le plâtre ou le bois vernis pour les murs etc.
+  - Habiller les meubles des tissus des matières de teinte claire pour donner l'illusion d'un grand espace
+  - Déterminer la grandeur des meubles en tenant compte des proportions de l'aire des pièces à meubler
+  - Placer les meubles de façon à ce qu'il n'y ait pas d'endroits vides, surchargés ou encombrés
+  - Augmenter l'éclairage grâce à la lumière artificielle et des objets d'art aux tons chauds
+  - FRORUpV
+  - Installer des appliques murales pour éclairer les objets d'arts sur les murs tableaux, statuts, portails, pour y attirer l'attention
+  - Dessiner des paysages ou des objets à encadrer et les pendre aux murs, etc.
+  - TQ Matrices du programmes de Technologie 7ème année de l'EB
+- evaluation_items: -Si une pièce est petite, quelles sont les couleurs qui doivent être utilisées ? -Comment peut-on augmenter l'éclairage naturelle dans une pièce ? -Quel est le principal critère pour choisir l'emplacement des meubles dans une pièce ? 2 Traitement de situation Comment pouvez-vous décorer une maison dont les pièces sont vastes ?
+
+### MT1.14 — Boucanage et séchage
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: technologie | base: programme_officiel
+- requetes_cibles: boucanage et séchage 7e ; cours boucanage et séchage 7e année de l'Éducation de base RDC ; exercices boucanage et séchage 7e ; aliments
+- savoirs_essentiels: Aliments
+- competence: Traiter des situations faisant appel à : Aliments.
+- exemple_situation: Maman TSHALA a reçu un grand colis en provenance de MBANDAKA. Son frère lui a envoyé du gibier et du poisson frais en grande quantité. Dans son quartier, le courant électrique est quasi inexistant. Comment conserver cette grande quantité de viande et des poissons ? Sa fille qui est élève de 7èmeannée de l'EB à l'Institut TUMBA lui conseille de consulter son enseignant de Technologie. Ce dernier mobilise sa classe et se rend chez la Maman TSHALA. L'enseignant déclare qu'à l'absence du courant pour congeler ces vivres, il faut les boucaner. Il demande à ses élèves de s'y mettre rapidement pour éviter le gâchis, comment doivent-ils procéder pour boucaner ces vivres ?
+- activites_eleve:
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Couper des branches d'arbres pour en faire des piquets avec la fourche
+  - Construire un séchoir d'environ 1m de hauteur
+  - Couvrir le séchoir si le temps est à la pluie, sinon rentrer les vivres en attendant le beau temps
+  - TR Matrices du programmes de Technologie 7ème année de l'EB
+  - Couper du bois de chauffe
+  - Vider le poisson, et le gibier s'il y a lieu
+  - Rincer le poisson et le gibier
+  - Disposer le poisson et la viande au-dessus du séchoir et le couvrir
+  - Allumer le feu de bois en dessous du séchoir
+  - Maintenir le feu pendant 2 jours tout en retournant les aliments sur toutes les faces
+  - Eviter de faire des flammes mais seulement la fumée qui doit monter jusqu'au poisson et à la viande
+  - Réduire le feu pour refroidir afin de retirer le poisson ou la viande
+  - Emballer la viande et le poisson dans des paniers secs
+- evaluation_items: 1 Exemples d'items -Dessiner un séchoir. -Qu'est ce qui boucane le poisson ou la viande ? -Combien de temps la viande ou le poisson doit rester exposer à la fumée pour être bien boucanés ? 2 Traitement de situation L'enseignant de Technologie de 7èmeannée de l'EB à l'Institut Kitumaini de Kalemie demande à ses élèves de sécher les petits fretins communément appelés ndakala , que vont-ils faire ?
+
+### MT1.15 — Congélation et salaison
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: technologie | base: programme_officiel
+- requetes_cibles: congélation et salaison 7e ; cours congélation et salaison 7e année de l'Éducation de base RDC ; exercices congélation et salaison 7e ; aliments
+- savoirs_essentiels: Aliments
+- competence: Traiter des situations faisant appel à : Aliments.
+- exemple_situation: Maman KAMA veut faire des provisions à la maison. Elle se pose la question de savoir comment conserver les aliments frais. Elle demande à ses deux enfants LOMA et ESAWU d'aller voir leur enseignant de Technologie de la 7è année de l'EB de l'Institut DJEKO pour acquérir des propositions sur cette matière. Alors l'enseignant dit à ses élèves de chercher une solution à la préoccupation de la maman.
+- activites_eleve:
+  - (i) Congélation
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Identifier les aliments
+  - Choisir la denrée
+  - Connaitre le prix
+  - Acquérir les aliments
+  - Laver les aliments
+  - Conditionner la denrée
+  - Placer dans le congélateur
+  - Démarrer le congélateur
+  - (ii) Salaison ou Salage
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Laver la denrée
+  - Trancher la viande ou les poissons
+  - Acquérir le sel de cuisine
+  - Opérer le salage
+  - Exposer la denrée au soleil
+  - TT Matrices du programmes de Technologie 7ème année de l'EB
+- evaluation_items: 1 Exemples d'items - Quels sont les différentes techniques de conservation des aliments que vous connaissez ? - Avec quel genre de sel doit-on saler les aliments à conserver ? - Quel genre d'aliments peut-on conserver ? 2 Traitement de situation La cousine de Maman KAMA procède autrement pour conserver ses aliments. Comparer les résultats.
+
+### MT1.16 — Entretien des habits
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: technologie | base: programme_officiel
+- requetes_cibles: entretien des habits 7e ; cours entretien des habits 7e année de l'Éducation de base RDC ; exercices entretien des habits 7e ; vêtements
+- savoirs_essentiels: Vêtements
+- competence: Traiter des situations faisant appel à : Vêtements.
+- exemple_situation: La tante de l'élève Mboo est venue de la Hollande pour passer ses vacances à Kinshasa. C'est le mois d'octobre et il fait extrê- mement chaud. La tante est très mal à l'aise, car elle porte des vêtements trop chauds et demande à sa nièce de l'aider dans le choix des vêtements plus appropriés au climat de Kinshasa. Alors, Mboo va contacter des commerçants et quelques mai- sons de couture pour découvrir les sortes de vêtements adap- tés au climat chaud et au climat froid. Dire en quelles fibres ont été fabriqués les vêtements que la tante portait en Europe par rapport à ceux qu'elle porterait à Kinshasa ?
+- activites_eleve:
+  - (i) Fibres textiles
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Comparer les vêtements des climats chaud et froid
+  - Nommer les différences constatées
+  - TU Matrices du programmes de Technologie 7ème année de l'EB
+  - Déterminer les vêtements le climat froid.
+  - à porter pendant le climat chaud et
+  - Identifier les fibres pour les vêtements chauds ou froids
+  - Enumérer les fibres d'origine naturelle, artificielle et synthétique
+  - Choisir les vêtements dont le tissu est adaptées au climat chaud ou froid.
+  - fabriqué en fibres
+  - (ii) Entretien des vêtements
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Identifier les habits
+  - YrWHPHQWV sales ou souillés les habits
+  - YrWHPHQWV déchirés
+  - Classer les vêtements selon leur teinture et leur couleur
+  - Faire l'expérience des vêtements qui ont déteint lorsqu'ils ont été trempés dans l'eau
+  - Laver séparément les habits d'après leur teinture
+  - Raccommoder éventuellement des habits déchirés
+  - Régler la température de repassage des vêtements
+  - Repasser les vêtements
+  - Ranger les vêtements dans la garde-robe ou dans la valise.
+- evaluation_items: 1 Exemples d'items -Déterminer la nature et l'origine des fibres textiles. -Quelles sont les caractéristiques de ces différentes fibres ? -Qu'est-ce qui détermine l'usage des vêtements fabriqués avec les différentes fibres ? -Pourquoi doit-on séparer les habits d'après leur teinture avant tout lavage ? -Quand est-ce qu'on peut raccommoder un habit ? -Quelle est l'importance du repassage d'un habit ? 2 Traitement de situation -Quels sont les vêtements que les gens portent en saison sèche ? Expliquer pourquoi ? TV Matrices du programmes de Technologie 7ème année de l'EB - Pouvez-vous déterminer le genre de fibres avec lesquelles sont confectionnés les habits d'hiver, dans l'hémisphère nord ? Justifiez votre réponse. - Madame Ngalula Kawaya constate qu'après lavage certains habits blancs portent des taches rouges et bleues elle a difficile à comprendre le pourquoi. Quel conseil pouvez-vous lui prodiguer ?
+
+### MT1.17 — Les divers métiers et leurs outils de travail
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: technologie | base: programme_officiel
+- requetes_cibles: les divers métiers et leurs outils de travail 7e ; cours les divers métiers et leurs outils de travail 7e année de l'Éducation de base RDC ; exercices les divers métiers et leurs outils de travail 7e ; les corps de métiers
+- savoirs_essentiels: Les corps de métiers
+- competence: Traiter des situations faisant appel à : les corps des métiers.
+- exemple_situation: Avec l'autorisation de la Direction de l'Institut Ndengeja de Mbuji-Mayi et celle des parents, l'Enseignant de Technologie organise des classes visite dans le polygone minier de la MIBA la Minière de Bakwanga. Cette entreprise a autorisé les élèves à visiter ses divers ateliers. L'enseignant a scindé sa classe en 4 groupes. Le premier groupe va visiter le garage des engins motorisés le second, l'atelier de menuiserie le troisième est affecté à un chantier de construction et le quatrième à l'atelier de soudure métallique. Tous les chefs d'atelier ont été prévenus et priés de satisfaire la curiosité des élèves. L'enseignant demande à ses élèves de poser des questions pour s'infor- mer sur le métier en relation avec les activités de l'atelier, les outils et machines utilisés. Après cette classe-visite, chaque groupe prépare un séminaire sur sa visite et expose devant toute la classe les métiers découverts et leurs instruments de travail. UM Matrices du pro grammes de Technologie 7ème année de l'EB
+- activites_eleve:
+  - (i) Les outils
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Citer les divers métiers découverts
+  - Identifier les outils de travail de chaque métier
+  - Dessiner les divers outils ou instruments utilisés pour chaque métier
+  - Faire correspondre sur des illustrations chaque outil à un métier
+  - Nommer le métier concerné par chaque objet fabriqué figurant sur une liste ou sur des croquis exemple 1 chaise, etc.
+  - Produire un petit commentaire de quelques lignes pour exprimer sa préférence d'un métier en justifiant son choix
+  - (ii) Fabrication d'une chaise
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Identifier les matériaux et les outils
+  - Etablir un devis des matériaux bois, clous, colle, ...
+  - Acquérir les matériaux et les outils
+  - Déterminer les mesures d'une chaise et de chacun de ses empiècements
+  - Débiter le bois en diverses pièces et selon les mesures requises
+  - Assembler les différentes pièces pour former la chaise
+  - Tester la solidité et la résistance de la chaise
+- evaluation_items: 1 Exemples d'items -Pour chaque atelier visité, nommer le V métier V y afférent V et les outils utilisés. -Dessiner quelques outils de travail et les nommer. 2 Traitement de la situation Dites quels sont les métiers qui contribuent à la construction d'une maison. Savoirs essentiels en TIC UN III. Technologies de l'information et de communication 3.1 Savoirs essentiels k° Catégories Sous - CatégorieV Savoirs essentiels Code d'activités 1 NOTIONS PReLIMI- NAIRES GeNeRALITeS DE L'INFORMA- TIQUE Les Concepts Généraux de l'Informatique MTIC 1.1 Présentation de l'ordinateur MTIC 1.2 Les périphériques de base MTIC 1.3 Fondamentaux de Windows MTIC 1.4 Fichiers et Répertoires MTIC 1.5 2 INTERNET ET COMMUNI- CATION UTILISATION DE L'INTERNET Aperçu et utilisation de l'Internet MTIC 1.6 Sites Internet et Catégories MTIC 1.7 Navigateurs Internet et Moteurs de recherche MTIC 1.8 COMMUNICA- TION La Messagerie électronique MTIC 1. Les Pièces Jointes MTIC 1.10 3 BUREAU- TIQUE APERdU DE MS OFFICE WORD Aperçu et notions élémentaires de Microsoft Word MTIC 1.11 Création, Saisie et Sauvegarde d'un document Word Les raccourcis - Clavier LE TRAITEMENT DE TEXTE AVEC MS WORD Les Options d'édition d'un document MTIC 1.12 Le Formatage d'un document
+
+### MTIC1.1 — Concepts généraux de l'informatique
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: concepts généraux de l'informatique 7e ; cours concepts généraux de l'informatique 7e année de l'Éducation de base RDC ; exercices concepts généraux de l'informatique 7e ; généralités de l'informatique les concepts généraux de l'informatique
+- savoirs_essentiels: Généralités de l'Informatique Les Concepts Généraux de l'Informatique
+- competence: Traiter des situations faisant appel à : Généralités de l'Informatique Les Concepts Généraux de l'Informatique.
+- exemple_situation: L'enseignant BOLA du CS KOLA à Mbanza-Ngungu, décide d'envoyer ses élèves de la 7ème année de l'EB dans trois différents services environnants et les répartis en trois sous- groupes. Il voudrait que les élèves se rendent compte de l'utilité de l'Informatique dans l'exercice des métiers. Avec un questionnaire d'enquête, les élèves sont appelés après échange, à expliquer l'importance de l'apprentissage de l'Informatique.
+- activites_eleve:
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Préparer un questionnaire d'enquête pour la visite
+  - Déployer les élèves dans les différents services environnant
+  - Interroger le personnel des différents services
+  - Noter les réponses aux questions posées
+  - Dépouiller les réponses obtenues
+  - Faire un résumé de l'activité
+  - Connaitre O historique de l
+  - Informatique
+  - Définir les concepts généraux d informatique
+  - Maitriser la terminologie ou le vocabulaire Informatique
+  - Expliquer l'importance de l'Informatique dans la vie courante
+- evaluation_items: 1 Exemple d'items -Ecrire la définition de l'Informatique. -Expliquer l'histoire de l'Informatique. -Expliquer les termes « HARDWARE » et « SOFTWARE », et en donner la différence. UR Matrices du programme des TIC en 7ème année de l'EB 2 Traitement de la situation La Direction de l'école organise une sensibilisation sur l'utilisation de l'Informatique à l'attention de tout le personnel de l'école, et demande aux élèves de la 7ème année de l'EB d'animer cette journée.
+
+### MTIC1.2 — Présentation de l'ordinateur
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: présentation de l'ordinateur 7e ; cours présentation de l'ordinateur 7e année de l'Éducation de base RDC ; exercices présentation de l'ordinateur 7e
+- savoirs_essentiels: Présentation de l'Ordinateur
+- competence: Traiter des situations faisant appel à : Présentation de l'Ordinateur.
+- exemple_situation: Dans le cadre de l'étude de l'ordinateur et de ses composants, l'enseignant des TIC KANAM de la 7ème année de l'EB au Collège Saint Antoine de KAPA NGA, envoie chacun de ses élèves dans les entreprises et services environnants collecter les vieux matériels informatiques déclassés en vue de constituer un laboratoire informatique pour l'école.
+- activites_eleve:
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Collecter les matériels
+  - Regrouper les matériels collectés par « types »
+  - Dresser la liste de tous les matériels collectés
+  - Décrire un ordinateur
+  - Citer les différentes générations d ordinateurs
+  - Donner les types d ordinateurs
+  - Citer les composants d un ordinateur
+  - Etablir la liste des matériels utiles pour l'école
+  - Tester les matériels choisis
+  - Prendre ceux qui sont encore en bon état
+- evaluation_items: 1Exemple d'items -Présenter les caractéristiques de la première génération dOrdinateurs.-Donner les avantages de la dernière génération des ordinateurs actuels. a Matrices du pro gramme des TIC en 7ème année de l'EB US -Etablir la différence entre un ordinateur portable et un ordinateur de bureau.-Expliquer le fonctionnement d'un pro cesseur2Traitement de la situation L'enseignant demande aux élèves de faire une étude comparative des générationsdes pro cesseurs, de la plus vielle à la plus récente.
+
+### MTIC1.3 — Les périphériques de base
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: les périphériques de base 7e ; cours les périphériques de base 7e année de l'Éducation de base RDC ; exercices les périphériques de base 7e
+- exemple_situation: L'enseignant de l'Informatique de la 7ème année de l'EB amène les élèves faire gratuitement l'entretien préventif des ordinateurs dans les entreprises environnantes. Il organise les élèves par groupes des trois par ordinateur à entretenir et leur demande de dépoussiérer les composantes déconnectées. D.Activités : Actions de l'élève Contenus sur lesquels portent les actions de l'élève Déconnecter tous les périphériques des unités centrales Ouvrir les unités centrales et imprimantes à l'aide des tournes-vis Dépoussiérer les composants et autres périphériques à l'aide d'un souffleur/aspirateur Nettoyer les composants et autres périphériques avec une serviette humide Refermer les unités centrales et imprimantes Remettre chaque composante à sa place Identifier les périphériques de base d un ordinateur Etablir la différence entre les Périphériques d Entrée et de Sortie Connecter les périphériques de base d un ordinateur Allumer l'ordinateur Identifier les différentes parties du clavier et de la souris Vérifier le bon fonctionnement de l'ordinateur Eteindre l'ordinateur UT Matrices du programme des TIC en 7ème année de l'EB
+- evaluation_items: -Citer les périphériques de base d'un Ordinateur. -Donner la différence qui existe entre Périphérique d'Entrée et Périphérique de Sortie. -L'imprimante se trouve dans quelle catégorie de périphériques ? Expliquer. -Donner la nécessité des touches des fonctions dans un clavier. 2 Traitement de la situation Décrire les périphériques de base d'un ordinateur, et comparer les GLIIpUHQWV groupes de touches d'un clavier.
+
+### MTIC1.4 — Fondamentaux de windows
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: fondamentaux de windows 7e ; cours fondamentaux de windows 7e année de l'Éducation de base RDC ; exercices fondamentaux de windows 7e
+- savoirs_essentiels: Fondamentaux de Windows
+- competence: Traiter des situations faisant appel à : Fondamentaux de Windows.
+- exemple_situation: Après une journée culturelle, le Directeur de l'école «la Rosée» remet l'appareil photo numérique aux élèves de la 7ème année de l'enseignement de base. Il leur demande de récupérer les photos et les mettre dans l'ordinateur du secrétariat. L'enseignant leur remet une clé USB parce qu'il veut aussi une copie de ces photos.
+- activites_eleve:
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Allumer O ordinateur
+  - Observer les objets
+  - LF{QHV sur l'écran de démarrage
+  - EXUHDX de Windows
+  - Identifier les icônes
+  - Corbeille, ordinateur, calendrier, horloge, Internet
+  - Explorer, Bouton « démarrer », bouton Windows « média
+  - Player »,«.
+  - Connecter O appareil photo
+  - Créer XQQRXYHDXUp SHUWRLUHGDQVOHUpSHUWRLUH0HV,PDJHV
+  - Copier les photos de l appareil photo vers le nouveau répertoire créé
+  - Matrices du programme des TIC en 7ème année de l'EB UU
+  - Insérer la clé USB
+  - Copier les photos sur la clé USB
+  - Retirer la clé USB
+  - Eteindre O ordinateur
+- evaluation_items: 1 Exemple d'items -Modifier l'image d'arrière-plan du bureau. -Modifier l'heure de l'ordinateur. -Vider la corbeille. -Jouer un morceau musical. 2 Traitement de la situation Expliquer les concepts suivants Support externe, Software et Hardware.
+
+### MTIC1.5 — FICHIERS ET obmboqlfobp
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: fichiers et obmboqlfobp 7e ; cours fichiers et obmboqlfobp 7e année de l'Éducation de base RDC ; exercices fichiers et obmboqlfobp 7e ; fichiers et répertoires
+- savoirs_essentiels: Fichiers et Répertoires
+- competence: Traiter des situations faisant appel à : Fichiers et Répertoires.
+- exemple_situation: / Ecole MPOSHI à SEMENDWA a été attaquée par les bandits dans la nuit. Monsieur KASEMWANA, le directeur vient le matin constater les dégâts et décide de contacter les autorités provinciales de MAYINDOMBE. Le Directeur se souvient qu il possédait sur son bureau Windows un fichier PDF coordonnées autorités contenant les coordonnées de toutes les autorités policières de MAYI NDOMBE qu'il ne retrouve plus. Il fait appel aux élèves de la 7ème année de l EB pour retrouver le fichier. Il profite de l'occasion pour leur demander d'organiser ses fichiers de travail placés en vrac dans le répertoire « Mes Documents ».
+- activites_eleve:
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Démarrer l'ordinateur
+  - Cliquer sur le menu « GéPDUUHU »
+  - Ouvrir la liste des fichiers récents
+  - Déconnecter O appareil photo
+  - UV Matrices du programme des TIC en 7ème année de l'EB
+  - Lancer la recherche Windows
+  - Remettre le fichier dans son emplacement originel
+  - Ouvrir le répertoire « Mes Documents »
+  - Créer des répertoires selon la nature des fichiers
+  - Copier les fichiers du répertoire « Mes Documents »
+  - Coller les fichiers dans les répertoires appropriés
+  - Supprimer les fichiers inutiles
+  - Arrêter l'ordinateur
+- evaluation_items: 1 Exemple d'items -Quelle différence y a-t-il entre Fichier et Répertoire ? -Pourquoi certains fichiers sont appelés Fichiers systèmes ? -Comment reconnaît-on le format d'un fichier ? 2 Traitement de la situation Décrire deux façons de retrouver deux fichiers dans un ordinateur
+
+### MTIC1.6 — APERdU ET UTILISATION DE L'INTERNET
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: aperdu et utilisation de l'internet 7e ; cours aperdu et utilisation de l'internet 7e année de l'Éducation de base RDC ; exercices aperdu et utilisation de l'internet 7e ; utilisation de l'internet
+- savoirs_essentiels: Utilisation de l'Internet
+- competence: Traiter des situations faisant appel à : Utilisation de l'Internet.
+- exemple_situation: Après la publication des résultats des épreuves de l'Examen d'Etat édition 2016-2017, OH3UpIHWGXCS MIKA LA YIVLWXpGDQVODFRPPXQHGH/HPEDDQQRQFHDX[SDUHQWV que les résultats de son école sont disponibles sur le site internet du Ministère de l'EPSP. KABONGO Brigitte, enseignante des TIC de la classe de 7ème année de l'EB en profite pour demander à ses élèves de les consulter et lui communiquer le résultat de la section Math-Physique de l'école sous format numérique sur un support amovible.
+- activites_eleve:
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Démarrer l'ordinateur
+  - Vérifier la connexion Internet sur l'ordinateur
+  - Lancer le navigateur Internet/ moteur de recherche
+  - Matrices du programme des TIC en 7ème année de l'EB VM
+  - Chercher / Ouvrir le site Internet du Ministère de l'EPSP
+  - Cliquer sur le lien des résultats des Examens d'Etat
+  - Sélectionner la Province, l'option, l'année, l'école
+  - Afficher les résultats
+  - Imprimer les résultats affichés
+  - Connecter un disque amovible clé USB
+  - Télécharger le résultat de l'option Math-Physique
+  - Enregistrer Le fichier téléchargé sur la clé USB
+  - Fermer la page Internet ouverte
+  - Déconnecter la clé USB
+  - Arrêter l'ordinateur
+  - Remettre les résultats à l'enseignante
+- evaluation_items: -Expliquer l'abréviation « WWW » -Donner l utilisation initiale de l Internet -Expliquer l origine de l DSSHOODWLRQ1(7 -Que contient un site internet -Citer les étapes d'accès à un site internet 3 Traitement de la situation -Participer à un concours en ligne.
+
+### MTIC1.7 — Sites internet et catégories
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: sites internet et catégories 7e ; cours sites internet et catégories 7e année de l'Éducation de base RDC ; exercices sites internet et catégories 7e
+- savoirs_essentiels: Sites Internet et Catégories
+- competence: Traiter des situations faisant appel à : Sites Internet et Catégories.
+- activites_eleve:
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Se connecter à l
+  - Internet
+  - Lancer la recherche des sites de ventes des billets d'avions
+  - Ouvrir quelques sites de ventes des billets d'avion
+  - Sélectionner la destination et la date
+  - Présenter aux parents les différentes options
+  - Comparer les prix entre ces différents sites
+  - Identifier le meilleur offrant
+  - Choisir et réserver le vol
+  - Fournir les détails de la carte bancaire pour le paiement
+  - Valider O achat en ligne
+  - Allumer l'imprimante
+  - Imprimer les billets d'avion
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Se connecter à l
+  - Internet
+  - Ouvrir le site www.rfi.fr
+  - Entrer dans la rubrique « sciences »
+  - Cliquer Sur chaque produit présenté
+  - Sélectionner les informations pertinentes sur chaque produit
+  - Allumer l'imprimante
+  - Imprimer les détails sélectionnés de chaque produit
+  - Présenter les informations obtenues aux Directeur
+  - Matrices du programme des TIC en 7ème année de l'EB VO
+- evaluation_items: 1 Exemple d'items -Citer les catégories des sites que vous connaissez. -Donner 2 sites d'actualités que vous connaissez. -Dire pourquoi nous ne pouvons pas modifier les informations sur un site Internet. 2 Traitement de la situation -Donner l'intérêt d'avoir un comportement responsable sur Internet -Le directeur demande aux élèves de s'abonner sur le site de RFI pour être alerté chaque fois qu'il y a présentation des nouveaux produits.
+
+### MTIC1.8 — Navigateurs internet et moteurs de recherche
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: navigateurs internet et moteurs de recherche 7e ; cours navigateurs internet et moteurs de recherche 7e année de l'Éducation de base RDC ; exercices navigateurs internet et moteurs de recherche 7e
+- savoirs_essentiels: Navigateurs Internet et Moteurs de Recherche
+- competence: Traiter des situations faisant appel à : Navigateurs Internet et Moteurs de Recherche.
+- exemple_situation: Afin de faciliter la circulation d'informations importantes entre l'école et les élèves de l'Institut DITUTU de DIMBELENGE dans le Kasaw Central, le Directeur demande à l'enseignant des TIC MUTEBA, de la 7ème année de l'EB, de mettre en place avec le concours de ses élèves, un groupe de discussion « Institut DITUTU » dans un réseau social accessible à tous, avec des sous-groupes par classe. Tous les élèves sont appelés à adhérer au groupe.
+- activites_eleve:
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Se connecter à l'Internet
+  - Chercher les réseaux sociaux sur Internet
+  - Etablir une liste des réseaux sociaux trouvés
+  - Présenter au Directeur la liste des réseaux sociaux trouvés
+  - Choisir un réseau social
+  - Créer le groupe « Institut DITUTU »
+  - Insérer le logo de l'école sur la page d'accueil du groupe
+  - VP Matrices du programme des TIC en 7ème année de l'EB
+  - Subdiviser le groupe en sous-groupes selon les classes
+  - Placer quelques images de l'école
+  - Créer les comptes individuels dans le réseau social
+  - Désigner les administrateurs du groupe et des sous-groupes
+  - Ajouter les membres dans le groupe
+  - Répartir les membres dans les sous-groupes
+- evaluation_items: -Citer quelques navigateurs Internet que vous connaissez. -Qu'est-ce qu'un moteur de recherche ? -Expliquer le fonctionnement d'un réseau social - Expliquer le fonctionnement d un moteur de recherche.
+- evaluation_situation: Créer un groupe de discussion des anciens élèves de l'institut DITUTU.
+
+### MTIC1.9 — Messagerie électronique
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: messagerie électronique 7e ; cours messagerie électronique 7e année de l'Éducation de base RDC ; exercices messagerie électronique 7e
+- savoirs_essentiels: Messagerie électronique
+- competence: Traiter des situations faisant appel à : Messagerie électronique.
+- exemple_situation: Au cours d'une activité interscolaire, les élèves de la 7ème année de l EB du complexe scolaire NDWENGA de Binza font connaissance avec les élèves de plusieurs écoles de la ville. Lors de l'échange des coordonnées, ils se rendent compte avec honte qu'ils n'avaient pas d'adresses mails. Pour rester en contact avec leurs amis d'ailleurs, ils décident en rentrant à l'école, d'ouvrir chacun une adresse e-mail.
+- activites_eleve:
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Identifier un cybercafé dans les environs
+  - Payer l'accès à l'ordinateur
+  - Lancer le navigateur Internet
+  - Google chrome, Internet Explorer, Mozila,«
+  - Saisir www.google.com dans la barre d'adresse
+  - Matrices du programme des TIC en 7ème année de l'EB VQ
+  - Ouvrir Google mail
+  - JPDLO
+  - S'enregistrer dans Google mail
+  - Obtenir une adresse de messagerie électronique
+  - Ouvrir le sms de confirmation
+  - Lire le code de confirmation
+  - Saisir le code de confirmation
+  - Activer l'adresse de messagerie
+  - Ouvrir la boite e-mail
+  - Envoyer des messages électroniques aux amis
+- evaluation_items: ;ϭͿ Exemples d'items -Quelle différence faites-vous entre boîte d'envoi et boîte de réception ? -Est-il possible d'envoyer un mail à plusieurs destinataires ? Si oui, expliquer la démarche. - Citez quelques Opérateurs de messagerie électronique que vous connaissez et faites-en la comparaison ;ϮͿ Traitement de la situation Monsieur MUKUMAR a oublié son mot de passe et n'arrive plus à accéder à son compte de messagerie. Aidez-le à trouver la solution à son problème.
+
+### MTIC1.10 — Les pièces jointes
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: les pièces jointes 7e ; cours les pièces jointes 7e année de l'Éducation de base RDC ; exercices les pièces jointes 7e
+- savoirs_essentiels: Les Pièces Jointes
+- competence: Traiter des situations faisant appel à : Les Pièces Jointes.
+- activites_eleve:
+  - 6FDQQHU
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Allumer l'ordinateur
+  - Allumer le scanneur
+  - Identifier l'icône du scanner sur le bureau de Windows
+  - Lancer le programme de scannage
+  - Scanner les feuilles d'interrogations et le bulletin
+  - Créer un répertoire pour sauvegarder les documents scannés
+  - Enregistrer les documents scannés dans le répertoire créé
+  - Fermer le programme de scannage
+  - Eteindre le scanneur
+  - Envoie Mail
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Brancher le modem 3G
+  - Lancer Internet explorer
+  - Ouvrir sa messagerie électronique
+  - Créer un nouveau message
+  - Attacher les documents scannés au mail
+  - Envoyer le mail
+  - Fermer la messagerie
+  - Fermer Internet explorer
+  - Déconnecter le modem 3G
+  - Eteindre l'ordinateur
+- evaluation_items: ;ϭͿ([HPSOHG¶LWHPV4X¶DSSHOOHWRQSLqFHMRLQWH"(VWLOSR VV LE le de joindre plusieurs fi FKLHUVjXQPDLO"VLQRQMXVWLILHUODUpSRQVH&RPPHQWMRLQGUHXQ IL FKLHUjXQPDLO";ϮͿ7UDLWHPHQWGHODVLWXDWLRQ$LGHUOHIUqUHGH76+,0$1*$jVRXVFULUHjXQHRIIUHG¶HPSORLVXURNDSLQHWS DU PDLOHQ\MRLJQDQWVRQGRVVLHU3URJUDPPHpGXFDWLIGX'RPDLQHG¶$SSUHQWLVVDJHGHV6FLHQFHV0DWULFHVGXSUR gramme des TIC en 7ème année de l'EB VS
+
+### MTIC1.11 — APERÇU ET NOTIONS ELEMENTAIRES DE MICROSOFT tloa
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: aperçu et notions elementaires de microsoft tloa 7e ; cours aperçu et notions elementaires de microsoft tloa 7e année de l'Éducation de base RDC ; exercices aperçu et notions elementaires de microsoft tloa 7e ; aperçu et notions élémentaires de microsoft word
+- savoirs_essentiels: Aperçu et notions élémentaires de Microsoft Word
+- competence: Traiter des situations faisant appel à : Aperçu et notions élémentaires de Microsoft Word.
+- exemple_situation: A l'Institut Bobokoli de Binza Delvaux, l'enseignant LUBANGI demande aux élèves de la 7ème année de l'EB de faire individuellement un rapport des vacances dans lequel ils devront décrire leurs activités pendant les vacances de fin d'année. Le rapport doit être présenté sur un document Word à envoyer par e-mail à l'enseignant. Puisque chaque élève est sensé avoir une clé USB personnelle pour ses travaux en TIC, l'enseignant demande aux élèves d'enregistrer une copie du rapport dans la clé USB. L'enseignant recommande aux élèves d'utiliser les raccourcis-clavier pour accélérer la saisie.
+- activites_eleve:
+  - Création d un fichier Word
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Allumer l'ordinateur
+  - Lancer Microsoft Word
+  - Créer un nouveau fichier
+  - Nommer le fichier créé « Rapport des vacances »
+  - Créer un répertoire personnel pour la sauvegarde des documents dans le cadre du cours des TIC
+  - Enregistrer le fichier créé dans le répertoire personnel
+  - 6DLVLHHWUDFFRXUFLV±&ODYLHU
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Procéder à la saisie du rapport
+  - Déplacer le curseur avec les touches de direction
+  - Sélectionner le texte avec la combinaison des touches « shift » et touches de direction
+  - VT Matrices du programme des TIC en 7ème année de l'EB
+  - Utiliser la touche « tab » pour aligner les textes
+  - Corriger progressivement les fautes d'orthographe par le moyen de la touche du menu contextuel
+  - Enregistrer progressivement le fichier par la combinaison des touches ©FWUOªHW©Vª
+  - Imprimer le document en utilisant le raccourci clavier « ctrl » et « P »
+  - Envoi du fichier par mail
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Brancher le Modem Internet
+  - Activer la connexion Internet
+  - Lancer Google chrome
+  - Se connecter à son compte de messagerie Google
+  - Créer un nouveau mail
+  - Attacher le fichier du rapport des vacances
+  - Composer un texte accompagnateur
+  - Mettre l'adresse de destination
+  - Envoyer le mail à l'enseignant
+  - Se déconnecter de son compte de messagerie Google
+  - Fermer Google chrome
+  - Couper la connexion Internet
+  - Débrancher le modem Internet
+  - Brancher la clé USB
+  - Copier le fichier dans la clé USB
+  - Fermer le fichier et MS Word
+  - Eteindre l'ordinateur
+- evaluation_items: -Citer les principaux menus de Word. -Donner la différence entre un bouton et un menu dans Word. -Il existe combien de modes d'affichage d'un document Word ? Citer les.
+- evaluation_situation: Il est demandé aux élèves de préparer aussi une page de couverture Matrices du pro gramme des TIC en 7ème année de l'EB VU
+
+### MTIC1.12 — TRAITEMENT D'rk TEXTE AVEC MS tloa
+- type: matrice_programme | niveau: 7e | matiere: Sciences physiques, technologie et TIC | rubrique: TIC | base: programme_officiel
+- requetes_cibles: traitement d'rk texte avec ms tloa 7e ; cours traitement d'rk texte avec ms tloa 7e année de l'Éducation de base RDC ; exercices traitement d'rk texte avec ms tloa 7e ; traitement d'un texte avec ms word
+- savoirs_essentiels: Traitement d'un texte avec MS Word
+- competence: Traiter des situations faisant appel à : Traitement d'un texte avec MS Word.
+- exemple_situation: Pierrette Kankishi, animatrice culturelle à la 571& prépare depuis six mois un reportage/documentaire sur les bonobos. Le texte de son documentaire est contenu dans un fichier Word de 56 pages. Elle s'est rendu compte qu'à plusieurs reprises, elle a nommé le bonobo chef du groupe « KADI » alors qu'il s'appelle « PADI ». Le texte comprend aussi beaucoup de fautes d'orthographes. Pendant qu'elle travaille sur le montage vidéo, elle appelle Bidwaya, élève de la 7ème année de l'EB à venir l'aider à mettre en forme son texte et finaliser son document. Pour la bonne présentation du document, elle souhaite que les noms des différents lieux où vivent les bonobos soient soulignés et gras. Elle souhaite aussi que les pages soient numérotées, les titres et les sous-titres numérotés et soulignés, les paragraphes alignés, la police et la taille des textes uniformisés et insérer une table des matières.
+- activites_eleve:
+  - L'édition d'un document
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Parcourir le document
+  - Rechercher le nom « KADI » en utilisant le raccourci clavier « Ctrl » +
+  - « H »
+  - Remplacer « KADI » par « PADI »
+  - Identifier les noms des lieux où vivent les bonobos
+  - Formater les noms des lieux où vivent les bonobos en les mettant en
+  - « gras » et en les soulignant
+  - ©FWUOª©EªHW©FWUOª
+  - « u »
+  - Effectuer la correction automatique des fautes d'orthographes
+  - Enregistrer les modifications apportées au document
+  - Fermer le fichier
+  - Eteindre l'ordinateur
+  - VV Matrices du programme des TIC en 7ème année de l'EB
+  - Le Formatage d'un document
+  - Actions de l'élève
+  - Contenus sur lesquels portent les actions de l'élève
+  - Numéroter les pages, les titres et les sous-titres
+  - Séparer les paragraphes
+  - Souligner les titres et les sous-titres
+  - Définir les interlignes
+  - Aligner les paragraphes
+  - Uniformiser la police et la taille des textes
+  - Insérer la table des matières
+  - Enregistrer le document
+  - Quitter 06:RUG
+- evaluation_items: ([HPSOHG¶LWHPV'RQQHUOHVSR LQWVGHFRQYHUJHQFHHWGHGLY HUJHQFHHQWUHOHVIRQFWLRQV©FRXSHUªHW©FRSLHUª"&RPELHQGHIRLVSHXWRQXWLO LVHUXQpOpPHQWFRQWHQXGDQV©SUHVVHSDSLHUª"&RPELHQG¶RSWLRQVG¶DOLJQHPHQWGHVWH[WHVGDQVXQGRFXPHQW:RUGH[LVWHWLO"/HVFLWHU'RQQHUODGLIIpUHQFHHQW UHXQHSUpVHQWDWLRQHQSRUWU DLWHWXQHSUpVHQWDWLRQHQSD\VDJH7UDLWHPHQWGHODVLWXDWLRQ2ULHQWHUHQSD\VDJHOHV SDJHVFRQWHQDQWGHVWDEOHDX[',3520$'(363
