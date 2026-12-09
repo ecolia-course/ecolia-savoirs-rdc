@@ -1,0 +1,873 @@
+---
+layout: default
+title: "Sciences de la vie et de la terre — 3e année des Humanités (5e secondaire) — Humanités scientifiques"
+description: "Programme officiel RDC : Sciences de la vie et de la terre — 3e année des Humanités (5e secondaire) — Humanités scientifiques. Matrices : savoirs essentiels, compétence, situation, activités, évaluation."
+titre: "Sciences de la vie et de la terre — 3e année des Humanités (5e secondaire) — Humanités scientifiques"
+matiere: Sciences de la vie et de la terre
+pays: RDC
+langue: fr
+niveau: 3e-HUM
+option: Humanités scientifiques
+type_contenu: "programme officiel (matrices : savoirs essentiels, compétence, situation, activités, évaluation)"
+base: programme_officiel
+source: "Programme éducatif officiel RDC (MEPST / DIPROMAD), mis en forme par ECOLIA — https://ecolia-course.pages.dev"
+nb_matrices: 24
+---
+
+# Sciences de la vie et de la terre — 3e année des Humanités (5e secondaire) — Humanités scientifiques
+
+Chaque bloc `###` est autonome : il correspond à une matrice du programme officiel (code officiel dans le titre).
+Contenu repris du programme ; aucune correction ni résolution n'y est ajoutée.
+
+## Index
+
+- `MSVT5.1` Cytologie
+- `MSVT5.2` Cytologie
+- `MSVT5.3` Cytologie
+- `MSVT5.4` Cytologie
+- `MSVT5.5` Cytologie
+- `MSVT5.6` Cytologie
+- `MSVT5.7` Métabolisme cellulaire
+- `MSVT5.8` Métabolisme cellulaire
+- `MSVT5.9` Métabolisme cellulaire
+- `MSVT5.10` Metaboloisme cellulaire
+- `MSVT5.11` Physiologie humaine
+- `MSVT5.12` Physiologie humaine
+- `MSVT5.13` Physiologie humaine
+- `MSVT5.14` Physiologie
+- `MSVT5.15` Classification du monde vivant
+- `MSVT5.16` Les biotechnologies
+- `MSVT5.17` Geologie
+- `MSVT5.18` Geologie
+- `MSVT5.19` Geologie
+- `MSVT5.20` Ecologie
+- `MSVT5.21` Écologie
+- `MSVT5.22` Écologie
+- `MSVT5.23` Écologie
+- `MSVT5.24` Ecologie
+
+---
+### MSVT5.1 — Cytologie
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: cytologie 3e-HUM ; cours cytologie 3e année des Humanités (5e secondaire) RDC ; exercices cytologie 3e-HUM ; techniques d’étude d’une cellule vivante.
+- savoirs_essentiels: Techniques d’étude d’une cellule vivante.
+- competence: Traiter des situations faisant appel à : Techniques d’étude d’une cellule vivante.
+- exemple_situation: . L’élève Jean KALENGAY, après avoir lu dans une brochure scientifique découvre que la cellule représente l’unité, l’élément de vie, aussi bien morphologique, structurelle que physiologique. Elle est la plus petite entité de matière organisée que l’on puisse dire pleinement vivante. Il se remet à son enseignant pour savoir comment cette minuscule entité peut être à la base des activités vitales chez un organisme. L’enseignant se propose d’organiser une séance de travail portant sur les différentes méthodes d’observation d’une cellule, particule invisible à l’œil nu au sein du vivant.
+- activites_eleve:
+  - Méthodes d’observation des structures vivantes
+  - Distinguer les principaux moyens d’observation des objets environnants.
+  - Identifier les différents instruments ou appareils utilisés en Sciences de la Vie et de la terre pour l’observation des objets infimes.
+  - Distinguer les principaux types de microscope.
+  - Différencier le microscope optique du microscope électronique.
+  - Énumérer les différentes variantes du microscope optique.
+  - Donner le principe de fonctionnement de chaque type de microscope optique.
+  - Observation d’une cellule vivante
+  - Identifier les différentes étapes d’une préparation microscopique.
+  - les différentes étapes d’une observation microscopique.
+  - les différents types de préparation microscopique.
+  - Distinguer les différentes étapes d’une préparation microscopique fixée.
+  - les différents colorants utilisés dans une observation microscopique.
+  - Préciser le rôle de chaque colorant dans une observation microscopique.
+  - Identifier les avantages d’une préparation microscopique fixée.
+  - Techniques de séparation des molécules dans une cellule
+  - Identifier les différentes techniques de séparation des molécules biologiques dans une cellule.
+  - Préciser Le principe de fonctionnement de chaque technique
+  - Distinguer La chromatographie de l’électrophorèse.
+  - Réaliser la chromatographie sur papier.
+- evaluation_items: 1. Exemples d’items a. Quels sont les principaux instruments d’observation utilisés en Sciences de la Vie ? b. Comment peut-on mettre en évidence la présence des organites dans une cellule ? c. A quoi sert la chromatographie sur papier ? 2. Situation similaire à traiter Réaliser la préparation fixée de la feuille d’un bulbe d’oignon.
+
+### MSVT5.2 — Cytologie
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: cytologie 3e-HUM ; cours cytologie 3e année des Humanités (5e secondaire) RDC ; exercices cytologie 3e-HUM ; composition chimique de la matière vivante
+- savoirs_essentiels: Composition chimique de la matière vivante
+- competence: Traiter des situations faisant appel à : composition chimique de la matière vivante.
+- exemple_situation: En 7ème année de l’Éducation de Base, il avait été démontré que l’être vivant est une structure complexe, possédant une organisation qui repose sur plusieurs niveaux hiérarchisés, dont le centre est la cellule. Le niveau le plus bas est typiquement chimique, avec les atomes dont l’assemblage aboutit à la formation des molécules. Les élèves de la 3ème année des Humanités Scientifiques du Complexe Scolaire LUKOLELA de Gemena sont appelés à identifier toutes les substances chimiques présentes dans une cellule vivante.
+- activites_eleve:
+  - 1. Bioéléments
+  - Actions (de l’élève) Contenus (sur lesquels portent les actions de l’élève)
+  - Donner la composition chimique d’une matière.
+  - Identifier quelques éléments chimiques métalliques et non métalliques.
+  - les principaux atomes de la matière vivante.
+  - l’élément chimique le plus abondant de la matière vivante.
+  - l’élément chimique central de la matière vivante.
+  - Classifier les éléments chimiques de la matière vivante selon leurs proportions.
+  - Ressortir le rôle de quelques éléments chimiques de la matière vivante
+  - Différencier la matière vivante de la matière non vivante sur le plan chimique.
+  - 2. Eau
+  - Actions (de l’élève)
+  - Catégoriser les substances minérales de la matière vivante.
+  - Identifier la substance minérale la plus abondante de la matière vivante.
+  - la composition chimique de l’eau.
+  - les principales propriétés biologiques de l’eau.
+  - les principales voies de pénétration de l’eau dans l’organisme vivant.
+  - les principales voies d’élimination de l’eau dans l’organisme vivant.
+  - les sites de répartition de l’eau dans l’organisme humain.
+  - les conséquences de la carence en eau dans la cellule.
+  - les conséquences de l’excès de l’eau dans la cellule.
+  - Établir la formule de la détermination de la teneur d’eau dans une matière vivante.
+  - 3. Sels minéraux
+  - Actions (de l’élève)
+  - Identifier les sels minéraux présents dans l’organisme.
+  - les différents rôles des sels minéraux dans l’organisme.
+  - les principales sources des sels minéraux.
+  - Comparer les proportions des sels minéraux chez les plantes et chez les animaux.
+  - les sels minéraux aux oligo-éléments.
+  - Relever les conséquences carencielles en sels minéraux dans l’organisme vivant les conséquences d’excès des sels minéraux dans l’organisme vivant.
+  - Déterminer les principaux minéraux présents dans une eau potable et leurs rôles.
+  - 4. Substances organiques : caractéristiques
+  - Identifier les éléments majeurs de la matière vivante.
+  - la présence du carbone dans un papier duplicateur brulé à moitié l’importance du carbone dans la matière vivante.
+  - les principales formes du carbone dans la nature.
+  - Catégoriser les substances organiques.
+  - 5. Glucides
+  - Actions (de l’élève)
+  - Identifier les principaux éléments chimiques constitutifs des glucides.
+  - les sources des glucides.
+  - l’importance des glucides dans l’organisme.
+  - Catégoriser les glucides.
+  - Identifier les différents sucres simples les différents sucres complexes.
+  - l’amidon sur une feuille verte.
+  - Déterminer la valeur énergétique des glucides dans l’organisme.
+  - 6. Lipides
+  - Actions (de l’élève)
+  - Identifier les éléments chimiques présents dans les lipides.
+  - les sources des lipides.
+  - l’importance des lipides dans l’organisme.
+  - Relever les caractéristiques biologiques des lipides.
+  - la composition chimique des lipides.
+  - Distinguer les principales classes des lipides.
+  - les lipides usuels du corps humain.
+  - Ressortir les conséquences d’excès des lipides dans le corps humain.
+  - les conséquences carencielles des lipides dans le corps humain.
+  - Déterminer la valeur nutritive des lipides dans l’organisme.
+  - Comparer les glucides aux lipides.
+  - 7. Protéines
+  - Actions (de l’élève)
+  - Identifier les éléments chimiques présents dans les protéines.
+  - les molécules constitutives des protéines.
+  - les principales sources des protéines.
+  - Dresser Un tableau comparatif entre les glucides, les protéines et les lipides.
+  - Catégoriser les composants des protéines
+  - Ressortir les liaisons chimiques entre les composants d’une protéine.
+  - les différentes structures des protéines.
+  - les principaux rôles des protéines.
+  - Relever les conséquences carencielles en protéines dans l’organisme.
+  - les conséquences en cas d’excès en protéines dans l’organisme.
+  - Déterminer la valeur énergétique des protéines.
+  - 8. Acides nucléiques
+  - Identifier les éléments chimiques présents dans les acides nucléiques.
+  - les composants des acides nucléiques.
+  - Localiser les acides nucléiques dans la cellule.
+  - Distinguer les différentes substances du composant fondamental d’un acide nucléique.
+  - 9. Acide Désoxyribonucléique (ADN)
+  - Identifier les principaux composants de l’ADN.
+  - les différentes structures de l’ADN.
+  - Représenter la structure modèle de l’ADN.
+  - Relever les propriétés de l’ADN.
+  - l’importance de l’ADN.
+  - l’importance du test d’ADN.
+  - Établir la corrélation entre l’ADN et les protéines.
+  - Comparer l’ADN des cellules eucaryotes à celui des cellules procaryotes.
+  - Ressortir le rôle de l’ADN.
+  - 10. Acide Ribonucléique (ARN)
+  - Comparer les composants de l’ARN et de l’ADN.
+  - la structure de l’ARN et la structure de l’ADN.
+  - Distinguer les différents types d’ARN cellulaire.
+  - Préciser le rôle de chaque type d’ARN cellulaire.
+  - Ressortir le rôle de l’ARN.
+  - Établir la corrélation entre l’ARN et les protéines.
+  - 11. Vitamines
+  - Ressortir l’origine du terme « vitamine ».
+  - Situer les vitamines parmi les substances chimiques.
+  - Identifier le rôle des vitamines dans l’organisme.
+  - les vitamines dont le corps humain a besoin.
+  - les principales sources des vitamines.
+  - Catégoriser les principaux types des vitamines.
+  - Ressortir les conséquences carencielles en vitamines dans le corps humain.
+  - les conséquences d’excès des vitamines dans le corps humain.
+  - les conséquences en cas de manque des vitamines dans le corps humain.
+  - Déterminer les besoins journaliers de chaque vitamine dans le corps humain.
+  - la valeur calorique des vitamines.
+  - Comparer les vitamines naturelles aux vitamines scientifiques.
+- evaluation_items: 1. Exemples d’items a. Quels sont les principaux groupes des composés organiques ? b. Comparer les deux types d’acides nucléiques (ADN et ARN). c. Déterminer la valeur calorique : des vitamines, des protides, des lipides, des glucides. 2. Situation similaire à traiter Établir, en se référant au tableau ci-dessous, la corrélation entre les différents composés organiques. (Glucides, lipides, protéines) Manomères Glucides Lipides Protides Type des liaisons Valeur calorique
+
+### MSVT5.3 — Cytologie
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: cytologie 3e-HUM ; cours cytologie 3e année des Humanités (5e secondaire) RDC ; exercices cytologie 3e-HUM ; ultrastructure cellulaire
+- savoirs_essentiels: Ultrastructure cellulaire
+- competence: Traiter des situations faisant appel à : ultrastructure cellulaire.
+- exemple_situation: Lors d’une projection vidéo sur la cellule, l’enseignant de SVT de la 3ème année des humanités scientifiques de l’institut Nzamu après avoir passé en revue la première séance sur les principales parties de la cellule, consacre la deuxième séance à la visualisation des autres structures internes de la cellule. Tout de suite, il soumet ses élèves à la description des tous les organites visualisés.
+- activites_eleve:
+  - 1.Membrane cellulaire
+  - Observer la structure de la membrane cellulaire.
+  - Identifier les différentes couches de la membrane cellulaire.
+  - Déterminer la composition chimique de la membrane cellulaire.
+  - le rôle de la membrane cellulaire.
+  - Préciser les différents échanges à travers la membrane cytoplasmique.
+  - l’importance de l’osmose chez les cellules animales et végétales.
+  - Schématiser la membrane cellulaire.
+  - 2. Cytoplasme
+  - Localiser le cytoplasme dans une cellule.
+  - Déterminer l’état du cytoplasme.
+  - le rôle du cytoplasme.
+  - Énumérer les structures observables dans le cytoplasme.
+  - Délimiter le cytoplasme de la cellule
+  - 3. Hyaloplasme
+  - Situer le hyaloplasme dans une cellule.
+  - Déterminer l’état du hyaloplasme.
+  - le rôle du hyaloplasme.
+  - Énumérer les structures observables dans le hyaloplasme.
+  - Délimiter le hyaloplasme de la cellule
+  - 4. Réticulum endoplasmique
+  - Identifier la structure du réticulum endoplasmique (R.E).
+  - Énumérer les différentes sortes de R.E.
+  - Déterminer le rôle principal du réticulum endoplasmique.
+  - Schématiser le R.E
+  - 5. Appareil de Golgi
+  - Décrire la structure de l’appareil de Golgi.
+  - Déterminer la fonction principale de l’appareil de Golgi.
+  - le rôle des dictyosomes.
+  - Schématiser l’appareil de Golgi.
+  - 6. Ribosomes
+  - Localiser les ribosomes dans une cellule.
+  - Décrire la structure des ribosomes.
+  - Déterminer le rôle des ribosomes.
+  - Schématiser le ribosome
+  - 7. Mitochondries
+  - Actions (de l’élève)
+  - Décrire la structure de la membrane de mitochondrie.
+  - Déterminer la composition de la matrice de mitochondrie.
+  - les fonctions de la mitochondrie.
+  - Différencier l’ADN mitochondrial de l’ADN nucléaire.
+  - Schématiser une mitochondrie.
+  - 8. Plastes
+  - Localiser les plastes
+  - Décrire la structure de plaste
+  - Déterminer les différents types de plastes.
+  - les fonctions de chaque type de plastes.
+  - Schématiser les chloroplastes
+  - 9. Lysosomes
+  - Décrire les lysosomes primaires et secondaires.
+  - Déterminer la composition chimique de lysosome.
+  - types d’enzymes importantes dans les lysosomes.
+  - le rôle de lysosome dans une cellule.
+  - Schématiser un lysosome.
+  - 10. Vacuoles
+  - Localiser les vacuoles dans la cellule.
+  - Décrire la structure des vacuoles
+  - Déterminer la composition biologique des vacuoles le rôle des vacuoles
+  - Schématiser les vacuoles.
+  - 11. Centrosome
+  - Localiser le centrosome
+  - Décrire la structure de centrosome.
+  - Déterminer la composition des centrioles les fonctions de centrosome
+  - Schématiser le centrosome.
+  - 12. Cytosquelette
+  - Décrire la structure du cytosquelette.
+  - Énumérer les différents filaments du cytosquelette.
+  - Déterminer la fonction du cytosquelette dans une cellule.
+- evaluation_items: (a). A l’échelle cellulaire, lesquels de ses organites jouent le rôle de l’appareil : respiratoire, circulatoire, digestif, excréteur. (b) Quel est l’appareil qui joue le rôle du système de transport des produits cellulaires.
+- evaluation_situation: Donner les correspondants des appareils ci-dessous dans la cellule. c) appareil circulatoire------------------------------ d) appareil excréteur--------------------------------
+
+### MSVT5.4 — Cytologie
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: cytologie 3e-HUM ; cours cytologie 3e année des Humanités (5e secondaire) RDC ; exercices cytologie 3e-HUM ; le noyau
+- savoirs_essentiels: Le noyau
+- competence: Traiter des situations faisant appel à : Le noyau.
+- exemple_situation: Après cette projection vidéo sur les principales parties de la cellule, les élèves de la 3éme année des humanités scientifiques de l’institut Nzamu ont interprété ces images visualisées de deux manières, un groupe d’élèves fait une lecture du noyau comme une cellule dans une autre avec un contenu distinct et une membrane qui l’entoure. Un autre confirme simplement qu’il fait partie intégrante de la cellule. Cette petite discussion a été éclairée par l’enseignant de SVT en leur demandant de faire un schéma simple d’une cellule en limitant les trois principales parties.
+- activites_eleve:
+  - Noyau
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions de l’élève)
+  - Observer un schéma simple du noyau d’une cellule.
+  - Nommer la membrane qui entoure le noyau. Décrire
+  - Déterminer la composition chimique du noyau.
+  - le rôle du noyau dans une cellule.
+  - le contenu du noyau cellulaire.
+  - Schématiser le noyau d’une cellule.
+- evaluation_items: 1. Exemples d’items a) Quels sont les fonctions principales du noyau ? b) Schématiser un noyau cellulaire. 2. Situation similaire à traiter Toutes les cellules sont faites d’une substance riche en eau, le cytoplasme, entouré d’une membrane. Elles contiennent aussi de l’ADN, très grosse 47 molécule qui porte l’information génétique. L’ADN « flotte » dans le cytoplasme (chez les procaryotes) ou enfermée à l’intérieur du noyau (chez les eucaryotes). Décrire le rôle de l’ADN dans la cellule.
+
+### MSVT5.5 — Cytologie
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: cytologie 3e-HUM ; cours cytologie 3e année des Humanités (5e secondaire) RDC ; exercices cytologie 3e-HUM ; cellule bactérienne
+- savoirs_essentiels: Cellule Bactérienne
+- competence: Traiter des situations faisant appel à : Cellule bactérienne.
+- exemple_situation: Un groupe d’élèves de 3ème année des humanités scientifiques de l’Institut Lemfu pensent que les bactéries sont des sortes des virus qui donnent des maladies. NIANSI enseignant de SVT de cet Institut leur explique la différence entre les bactéries et les virus en leurs présentant sur une planche les images des bactéries et des virus et leur demande de dégager les différences de structure.
+- activites_eleve:
+  - 1. Cellule bactérienne
+  - Décrire la structure de la paroi d’une cellule bactérienne.
+  - Déterminer les principaux caractères distinctifs des procaryotes.
+  - le contenu bactérien.
+  - l’ADN de la cellule bactérienne à celui de la cellule amibienne.
+  - Lister les structures cellulaires et organites absents dans la cellule bactérienne.
+  - Indiquer le lieu de synthèse des protéines
+  - Différencier la cellule bactérienne du type gram+ de celle du type gram-
+  - 2. Comparaison entre cellule procaryote et cellule eucaryote
+  - Actions (de l’élève)
+  - Indiquer les éléments de différence entre les deux cellules.
+  - Déterminer le type de noyau de deux cellules.
+  - Comparer la membrane de deux cellules.
+  - les organites cellulaires de deux cellules.
+  - le mode de division de deux cellules.
+  - Présenter avec schémas l’exemple typique de chaque cellule.
+  - Dresser un tableau de comparaison entre cellule eucaryote et cellule procaryote
+- evaluation_items: (a) Compléter ce tableau Caractéristiques Cellules procaryotes Cellules eucaryotes Exemples bactérie Membrane nucléaire oui Mitochondrie Localisation des ribosomes dispersés dans le cytoplasme Réticulum endoplasmique Lysosome (b) Comparer schématiquement une bactérie à une amibe. 2. Situation similaire à traiter Dans la classification standard du monde vivant en cinq règnes, les bactéries font partie des procaryotes et se distinguent des eucaryotes par le fait que leur matériel génétique (ADN) n’est pas isolé du reste de contenu cellulaire par une membrane. La structure de la paroi cellulaire, permet de distinguer les bactéries à paroi fines, de types gram négatif (gram-), et celles à paroi épaisse de type gram+. 1. Comparer du point de vue contenu cellulaire et structure cellulaire, une cellule bactérienne à une cellule amibienne. 2. Distinguer le Gram- de Gram+
+
+### MSVT5.6 — Cytologie
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: cytologie 3e-HUM ; cours cytologie 3e année des Humanités (5e secondaire) RDC ; exercices cytologie 3e-HUM ; métabolisme cellulaire
+- savoirs_essentiels: Métabolisme cellulaire
+- competence: Traiter des situations faisant appel à : métabolisme cellulaire.
+- exemple_situation: Dans une classe de 3ème année des humanités scientifiques de l’institut Kinkole à Kinshasa, l’enseignant de SVT anime une séquence didactique sur le métabolisme Il simule ce phénomène à la transformation que subit un repas (poulet au riz) le système digestif. Ce phénomène met en jeu une série des réactions chimiques de transfert des matières, substances, composés et ou énergie sous l’influence des catalyseurs. Il demande à ses élèves d’interpréter ce processus.
+- activites_eleve:
+  - 1.Type des réactions métaboliques
+  - Nommer les réactions de transformation des aliments.
+  - Déterminer les types des réactions métaboliques.
+  - Comparer l’anabolisme au catabolisme.
+  - Nommer les types des voies métaboliques les plus courants.
+  - 2. Types d’énergie cellulaire
+  - Déterminer les formes d’énergie dans une cellule.
+  - Indiquer les critères de classification des organismes.
+  - Classer les organismes selon la source d’énergie.
+  - les organismes selon la source de carbone.
+  - Comparer les autotrophes aux hétérotrophes.
+  - 3. Enzymes
+  - Décrire la structure d’une enzyme.
+  - Déterminer le rôle biochimique des enzymes dans l’appareil digestif.
+  - la fonction biologique des enzymes.
+  - le mécanisme des enzymes (liaison au substrat).
+  - Identifier les types d’enzymes.
+  - Lister les enzymes.( caractéristiques, importance, mode d’action, classification)
+- evaluation_items: 1. Exemples d’items (a) Citer les différents types des réactions métaboliques. (b) Déterminer la fonction biologique des enzymes. 2. Situation similaire à traiter Les cellules vivantes utilisent, accumulent et libèrent de l’énergie. Dans tout processus de conversion d’énergie en une autre, un certain nombre des réactions biochimiques ont lieu à savoir : anabolisme et catabolisme. Relier ces deux réactions à l’endothermie ou à l’exothermie.
+
+### MSVT5.7 — Métabolisme cellulaire
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: métabolisme cellulaire 3e-HUM ; cours métabolisme cellulaire 3e année des Humanités (5e secondaire) RDC ; exercices métabolisme cellulaire 3e-HUM ; photosynthèse
+- savoirs_essentiels: Photosynthèse
+- competence: Traiter des situations faisant appel à : Photosynthèse.
+- activites_eleve:
+  - Production des matières par les végétaux
+  - Placer quelques feuilles d’une plante dans l’obscurité.
+  - quelques feuilles de plante de la même espèce en plein soleil.
+  - ces deux types de feuilles dans une étuve ou un four à 100°C.
+  - Refroidir ces feuilles à l’air libre ou dans un dessiccateur.
+  - Observer le résultat.
+  - Interpréter
+  - Identification de la matière produite par les végétaux
+  - Prélever les deux types de feuilles placées à l’obscurité et à la lumière.
+  - Plonger les feuilles dans de l’alcool bouillant.
+  - Refroidir les feuilles.
+  - Incuber les feuilles dans le lugol (eau iodée)
+  - Observer le résultat. Interpréter
+  - Rôle du dioxyde de carbone
+  - Plonger les feuilles d’une plante dans un récipient hermétiquement fermé et contenant de la potasse (KOH).
+  - les feuilles de la même plante dans un récipient hermétiquement fermé contenant une eau riche en CO2.
+  - Exposer les deux récipients au Soleil pendant 24 heures.
+  - Plonger séparément ces feuilles dans l’alcool bouillant.
+  - séparément ces feuilles dans l’eau iodée
+  - Observer le résultat.
+  - Interpréter
+  - Rôle des sels minéraux
+  - Réaliser quelques cultures d’une même espèce de plante sur différents types de sol : sol pauvres en sels minéraux ; sol enrichit en sels minéraux (azote),
+  - (phosphore), (azote + phosphore)
+  - Observer le résultat. Interpréter
+  - Principes de la photosynthèse
+  - Identifier l’organe de la plante qui capte la lumière.
+  - l’organe ou les organes de la plante qui absorbe(nt) l’eau.
+  - le pigment responsable de la couleur verte des feuilles.
+  - l’organite cellulaire qui produit ce pigment.
+  - les principaux éléments qui interviennent dans le processus de la photosynthèse.
+  - Distinguer les différentes phases de la photosynthèse.
+  - Écrire l’équation globale de la photosynthèse.
+  - Ressortir l’importance de la photosynthèse.
+- evaluation_items: . Exemples d’items 1. Quels sont les éléments indispensables à la photosynthèse ? 2. (a) Quelle est la provenance du carbone dont une plante a besoin ? (b) A quoi sert ce carbone ? 3. (a) Quel pigment colore-t-il la feuille en vert ? (b) Quel est le rôle de ce pigment ? (c) Quel organite cellulaire produit ce pigment ?
+- evaluation_situation: . Situation similaire à traiter Recherches sur le Net des différentes phases de la photosynthèse.
+
+### MSVT5.8 — Métabolisme cellulaire
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: métabolisme cellulaire 3e-HUM ; cours métabolisme cellulaire 3e année des Humanités (5e secondaire) RDC ; exercices métabolisme cellulaire 3e-HUM ; synthèse des protéines
+- savoirs_essentiels: Synthèse des protéines
+- competence: Traiter des situations faisant appel à : synthèse des protéines.
+- exemple_situation: Les protéines sont des macromolécules biologiques constituées par l’assemblage des monomères appelés acides aminés dont la séquence (structure primaire) est définie par la succession des nucléotides de l’acide désoxyribonucléique (ADN) présents sur l’une des chaînes. Le noyau étant le centre de la coordination des activités cellulaires, dans lequel la première étape de la synthèse des protéines se déroule. Lors de quelques séquences didactiques animées par l’enseignant Médard MAMBA de la troisième année des Humanités Scientifiques au CS. MALULA, ses élèves ont été amenés à réaliser des activités sur la « construction » des protéines à partir des matériaux simples.
+- activites_eleve:
+  - 1. Code génétique
+  - Actions (de l’élève)
+  - Identifier les différents types d’acides ribonucléiques.
+  - Spécifier le rôle de chaque type d’ARN.
+  - Déterminer le nombre d’acides aminés précurseurs des protéines.
+  - le nombre de nucléotides des acides nucléiques.
+  - le nombre de nucléotides correspondant à un type d’acide aminé.
+  - Nommer les nucléotides qui correspondent à un acide aminé.
+  - la correspondance entre les nucléotides et les acides aminés.
+  - Distinguer les différentes propriétés du code génétique.
+  - Dresser le tableau du code génétique.
+  - 2. Transcription
+  - Distinguer les principaux « acteurs » de la synthèse des protéines.
+  - les propriétés du matériel génétique (ADN).
+  - les principaux sièges du déroulement de la synthèse des protéines dans la cellule.
+  - les étapes du processus de la formation de l’ARN messager.
+  - Nommer le processus de la formation de l’ARN messager.
+  - Situer le lieu du déroulement de la formation de l’ARN messager dans la cellule.
+  - Donner la composition de l’ARN messager.
+  - Schématiser le processus de la formation de l’ARN messager dans la cellule.
+  - 3. Traduction
+  - Actions (de l’élève)
+  - Indiquer le trajet de l’ARN messager.
+  - les acteurs moléculaires qui interprètent le « message » de l’ARN messager.
+  - le lieu du déroulement du processus d’interprétation du message de l’ARN messager.
+  - Expliquer les étapes du processus de l’interprétation du message de l’ARN messager.
+  - Nommer les « acteurs » qui marquent le début et la fin du processus d’interprétation du message de l’ARN messager.
+  - le processus de l’interprétation du message de l’ARN messager.
+  - Schématiser les différentes étapes de la synthèse des protéines dans la cellule.
+  - D. Évaluation
+  - 1. Exemple d’items a. Quels sont les principaux acteurs de la synthèse des protéines ? b. Quelles sont les principales étapes de la synthèse des protéines ? c. Distinguer et expliciter les différentes étapes de la formation de l’ARN messager.
+  - 2. Situation similaire à traiter
+  - Partant de la séquence suivante : TAT GCC ATG TTT CAA ACG
+  - TGC, réaliser à l’aide d’un schéma, la synthèse des protéines.
+
+### MSVT5.9 — Métabolisme cellulaire
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: métabolisme cellulaire 3e-HUM ; cours métabolisme cellulaire 3e année des Humanités (5e secondaire) RDC ; exercices métabolisme cellulaire 3e-HUM ; respiration cellulaire.
+- savoirs_essentiels: Respiration cellulaire.
+- competence: Traiter des situations faisant appel à : respiration cellulaire.
+- exemple_situation: Les apprenants de la 3ème année des Humanités Scientifiques ont appris que les mitochondries sont des organites cellulaires qui, fournissent de l’énergie nécessaire à la cellule, et constituent le siège de la respiration cellulaire. Le doute s’installe : - pour certains la respiration s’effectue au niveau de certains organes comme les poumons et les branchies chez les animaux qu’elle consiste en l’absorption de l’oxygène et au rejet du gaz carbonique. - Pour d’autres les mitochondries sont des organites qui jouent un rôle semblable à celui des poumons et des branchies, mais pas au même titre que ces derniers qui absorbent de l’oxygène et rejettent le gaz carbonique. L’enseignant leur fait savoir que les fonctions d’un organe ne sont autres que la somme des fonctions cellulaires élémentaires qui le constituent. Par une série d’activités auxquelles il leur soumet, ces apprenants sont appelés à comprendre le processus de la respiration en tant qu’une grande activité métabolique cellulaire.
+- activites_eleve:
+  - 1. Généralités
+  - Nommer les principaux intrants de la cellule.
+  - les principaux extrants de la cellule.
+  - les intrants et les extrants de la respiration chez les animaux.
+  - les intrants et les extrants de la respiration chez les végétaux
+  - Indiquer le mode de respiration chez les végétaux.
+  - le mode de respiration chez les animaux.
+  - la source d’oxygène intervenant dans la respiration.
+  - 2. Étapes de la respiration cellulaire
+  - Distinguer les compartiments cellulaires de la respiration.
+  - les types de respiration cellulaire selon chaque compartiment.
+  - Indiquer les différentes étapes qui se déroulent dans chaque compartiment.
+  - Établir l’équation chimique de chaque étape.
+  - le bilan énergétique de chaque étape.
+  - l’équation chimique globale de la respiration cellulaire.
+- evaluation_items: 1. Exemple d’items a. Restituer la définition de la respiration cellulaire. b. Indiquer le siège de la respiration cellulaire. c. Indiquer les grandes étapes de la respiration cellulaire. 2. Situation similaire à traiter Établir la corrélation entre la respiration cellulaire et la photosynthèse.
+
+### MSVT5.10 — Metaboloisme cellulaire
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: metaboloisme cellulaire 3e-HUM ; cours metaboloisme cellulaire 3e année des Humanités (5e secondaire) RDC ; exercices metaboloisme cellulaire 3e-HUM ; les fermentations
+- savoirs_essentiels: Les fermentations
+- competence: Traiter des situations faisant appel à : Fermentations.
+- exemple_situation: Depuis les temps immémoriaux, l’Homme a pu mettre à profit plusieurs techniques pour conserver certains aliments et en transformer d’autres en améliorant leurs qualités nutritionnelles ou organoleptiques. Il a été prouvé que ces techniques, pour la plupart, sont sous l’action des micro-organismes dans les conditions le plus souvent dépourvues d’oxygène. Grâce à ces techniques, plusieurs types d’aliments sont produits, dont principalement : le yaourt, le fromage, la charcuterie, le pain, le vin, la bière, les boissons indigènes… Les élèves de la troisième année des Humanités Scientifiques au Collège Monseigneur KATALIKO à Bukavu, ont été appelés à réaliser quelques expériences sur la fabrication de certains aliments populaires et à expliquer le rôle des microbes dans ces réactions.
+- activites_eleve:
+  - Actions (de l’élève)
+  - Énumérer les étapes principales de la fabrication du beignet.
+  - les principales étapes de la fabrication de la boisson indigène.
+  - Identifier les types de réactions chimiques qui interviennent dans cette fabrication.
+  - les différents types de substances chimiques qui interviennent dans cette fabrication.
+  - Nommer ces réactions en fonctions de la substance chimique principale obtenue.
+  - le micro-organisme qui intervient dans chaque type de réaction.
+  - Écrire l’équation chimique de chaque type de réaction
+  - Déterminer les applications de ces réactions dans la vie courante.
+  - E. Activités
+  - 1. Exemple d’items a. Nommer les réactions métaboliques provoquées par l’action des microbes ? b. Dans quelle condition de vie se déroulent ces réactions ? c. Donner l’importance de ces réactions dans la vie courante.
+  - 2. Situation similaire à traiter
+  - Se référer à un type de fermentation et produire un aliment adapté au milieu.
+
+### MSVT5.11 — Physiologie humaine
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: physiologie humaine 3e-HUM ; cours physiologie humaine 3e année des Humanités (5e secondaire) RDC ; exercices physiologie humaine 3e-HUM ; alimentation et nutrition
+- savoirs_essentiels: Alimentation et Nutrition
+- competence: Traiter des situations faisant appel à : Alimentation et Nutrition.
+- exemple_situation: Le problème de l’alimentation est aujourd’hui lié aux capacités de la planète à nourrir une population en constante augmentation. La RDC est confrontée à la problématique de la faible production alimentaire qui a des conséquences sur la santé. L’alimentation saine, suffisante et équilibrée est une des préoccupations dans notre société. Chaque jour l’homme mange et boit L’enseignant de la 3ème des humanités scientifiques demande à ses élèves de déterminer les maladies liées à la malnutrition : (sous-alimentation, suralimentation) et d’expliquer l’expression : « manger équilibré ».
+- activites_eleve:
+  - 1. Notion de nutrition
+  - Identifier les éléments essentiels des aliments.
+  - les sources de nutriments essentiels disponibles dans votre alimentation.
+  - Désigner quelques aliments d’origine végétale.
+  - quelques aliments d’origine animale.
+  - Indiquer les facteurs qui entraînent la faible production des aliments.
+  - les causes de la malnutrition chez les enfants.
+  - Énumérer les aliments appropriés pour améliorer l’état nutritionnel.
+  - les caractéristiques d’une alimentation équilibrée.
+  - Monter les stratégies pour lutter contre la carence alimentaire.
+  - Dégager les indicateurs décrivant la malnutrition chez les enfants.
+  - Classification des aliments et valeurs énergétiques
+  - Énumérer les catégories principales des nutriments.
+  - Indiquer le rôle de ; glucide, protides, lipides, sels minéraux chaque nutriment.
+  - la valeur énergétique de chaque nutriment en calorie/g.
+  - Comparer les besoins alimentaires journaliers d’un adulte, d’un adolescent et d’un enfant.
+  - Relever les signes de kwashiorkor, marasme.
+  - les signes de l’obésité.
+- evaluation_items: 1. Exemples d’items - Déterminer les caractéristiques d’une bonne alimentation. - Énumérer les indicateurs de la malnutrition chez un enfant. 2. Situation similaire à traiter Réaliser un repas équilibré à base des aliments locaux.
+
+### MSVT5.12 — Physiologie humaine
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: physiologie humaine 3e-HUM ; cours physiologie humaine 3e année des Humanités (5e secondaire) RDC ; exercices physiologie humaine 3e-HUM ; signes vitaux
+- savoirs_essentiels: Signes vitaux
+- competence: Traiter des situations faisant appel à : signes vitaux.
+- exemple_situation: Les élèves de la 3ème des humanités scientifiques du Complexe Scolaire BOSEMBO ont appris que les fonctions vitales se manifestent dès la naissance et s’arrêtent à la mort. Elles se réalisent tant au niveau des organismes unicellulaires qu’à celui des organises pluricellulaires. Au centre médical, l’élève Mutanda a entendu l’infirmier parler des signes vitaux. En classe, il se réfère à son enseignant de SVT pour savoir si les fonctions vitales sont des signes vitaux. L’enseignant envoie alors ses élèves sur le Net afin de trouver la réponse à cette préoccupation de leur collègue.
+- activites_eleve:
+  - Action (de l’élève)
+  - Maitriser les étapes à suivre dans la prise des signes vitaux.
+  - Localiser les endroits de prise des signes vitaux dans le corps humain.
+  - Prélever le poids.
+  - la température.
+  - la tension artérielle et le pouls.
+  - le taux de glycémie.
+  - Déterminer l’importance de la prise des signes vitaux.
+- evaluation_items: - Nommer les appareils qui servent à vérifier les signes vitaux. - Déterminer l’importance de la prise des signes vitaux. - Énumérer les principaux signes vitaux.
+- evaluation_situation: Prélèvement des signes vitaux par les élèves à tour de rôle
+
+### MSVT5.13 — Physiologie humaine
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: physiologie humaine 3e-HUM ; cours physiologie humaine 3e année des Humanités (5e secondaire) RDC ; exercices physiologie humaine 3e-HUM ; les troubles métaboliques
+- savoirs_essentiels: Les troubles métaboliques
+- competence: Traiter des situations faisant appel à : Les troubles métaboliques.
+- exemple_situation: Les hormones sont des substances qui jouent un grand rôle de régulation dans le fonctionnement du corps humain. C’est le cas aussi dans des réactions métaboliques où elles régulent l’ingestion des nutriments alimentaires. En 3ème année des humanités scientifiques, l’enseignante Ndona de SVT projette une vidéo sur les troubles métaboliques. A l’issue de la projection, les élèves sont appelés à identifier les cas de disfonctionnement hormonal dans l’ingestion des sucres, des huiles et des protéines.
+- activites_eleve:
+  - Identifier les principaux groupes d’aliments.
+  - Déterminer l’hormone de la régulation des sucres dans l’organisme.
+  - l’hormone de la régulation des huiles dans l’organisme.
+  - l’hormone de la régulation des protéines dans l’organisme.
+  - Dégager les conséquences de l’excès du sucre dans l’organisme.
+  - les conséquences de l’excès des huiles dans l’organisme.
+  - les conséquences de la carence des protéines dans l’organisme.
+  - Sensibiliser les pairs à « manger équilibré ».
+- evaluation_items: • Énumérer les conséquences des excès du sucre dans le sang • Déterminer les causes de l’obésité.
+- evaluation_situation: Comparer les maladies métaboliques aux maladies infectieuses.
+
+### MSVT5.14 — Physiologie
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: physiologie 3e-HUM ; cours physiologie 3e année des Humanités (5e secondaire) RDC ; exercices physiologie 3e-HUM ; glycémie et diabète
+- savoirs_essentiels: Glycémie et Diabète
+- competence: Traiter des situations faisant appel à : Glycémie et Diabète.
+- exemple_situation: Quelques élèves de 3ème année des humanités scientifiques du Collège St Kizito d’Isiro dans la province de Haut Uélé échangent avec Madame Ebaba, infirmière de son état sur la recrudescence du diabète en RD. Congo. Ces élèves apprennent que cette maladie provient de l’excès du taux de sucre dans le sang. A l’école, ils obtiennent la confirmation de ces informations auprès de leur enseignant de SVT qui demande ensuite à chacun de se faire contrôler le taux du sucre par une prise de sang et d’amener les résultats.
+- activites_eleve:
+  - Établir le rapport entre la glycémie et le diabète.
+  - Déterminer le taux normal de la glycémie.
+  - Différencier l’hyperglycémie de l’hypoglycémie.
+  - Distinguer les types de diabète.
+  - Décrire le diabète insipide et le diabète sucré.
+  - Indiquer le rôle du foie dans la régulation de la glycémie.
+  - le rôle du pancréas.
+  - le rôle du rein.
+  - Nommer l’appareil utilisé dans le prélèvement de la glycémie.
+  - Prélever Le taux de la glycémie.
+  - Présenter le résultat.
+- evaluation_items: - Déterminer le taux normal de la glycémie. - Décrire le diabète insipide et le diabète sucré
+- evaluation_situation: Dresser un tableau de comparaison entre l’hyperglycémie et l’hypertension.
+
+### MSVT5.15 — Classification du monde vivant
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: classification du monde vivant 3e-HUM ; cours classification du monde vivant 3e année des Humanités (5e secondaire) RDC ; exercices classification du monde vivant 3e-HUM ; principaux règnes du monde vivant.
+- savoirs_essentiels: Principaux règnes du monde vivant.
+- competence: Traiter des situations faisant appel à : Principaux règnes du monde vivant.
+- exemple_situation: Lors d’une séance didactique animée par l’enseignant Jean Marc BOLELI de SVT de la 3ème année des Humanités Scientifiques au Complexe Scolaire Sainte-Famille à Kinshasa/Lemba, les élèves ont appris que les êtres vivants présentent une unité dans leur organisation, et aussi une grande diversité qui s’explique par l’évolution. Il leur donne quelques principes de classification des êtres vivants basés entre et autres sur les attributs qu’ils présentent et qu’ils partagent, sur la constitution des groupes… Ces élèves ont été amenés à identifier les principaux règnes des êtres vivants.
+- activites_eleve:
+  - Unités systématiques
+  - Actions (de l’élève)
+  - Comparer le chien au loup et au renard.
+  - l’oranger au mandarinier, au pamplemoussier et au citronnier.
+  - Dégager les ressemblances entre chien, loup, renard.
+  - les ressemblances entre oranger, mandarinier, pamplemoussier, citronnier.
+  - Nommer l’entité qui regroupe le chien, le loup, le renard dans une entité.
+  - l’entité qui regroupe l’oranger, le mandarinier, le citronnier, le pamplemoussier dans une entité.
+  - Relever les ressemblances entre les chiens, les chats, les ours, les mangoustes.
+  - Identifier l’entité qui regroupe les ours, les chiens, les chats, les mangoustes.
+  - l’entité qui regroupe les chiens, les chauves-souris, les baleines, les taupes.
+  - l’entité qui regroupe les mammifères, les oiseaux, les reptiles, les poissons, les amphibiens.
+  - Catégoriser les animaux dans les différentes entités.
+  - les plantes dans les différentes entités.
+  - Caractéristiques des êtres vivants
+  - Actions (de l’élève)
+  - Identifier les caractéristiques générales des êtres vivants.
+  - l’unité structurelle et fonctionnelle des êtres vivants.
+  - Catégoriser les êtres vivants selon l’unité structurelle et fonctionnelle.
+  - les êtres vivants selon le contenu de l’unité structurelle et fonctionnelle.
+  - Distinguer les principaux groupes actuels d’êtres vivants.
+  - Règne des Champignons
+  - Actions (de l’élève)
+  - Relever les caractéristiques générales des champignons.
+  - Décrire la structure type d’un champignon.
+  - les différents milieux de vie des champignons.
+  - Catégoriser les différents groupes des Champignons.
+  - Lister les espèces fongiques endémiques du milieu.
+  - Identifier les différentes utilisations des Champignons dans la vie courante.
+  - Réaliser la culture des champignons comestibles.
+  - Règne des Végétaux (Plantes)
+  - Actions (de l’élève)
+  - Dégager les caractéristiques distinctives des végétaux.
+  - Distinguer les principaux groupes des végétaux.
+  - Relever les différences entre les groupes des végétaux.
+  - les relations des végétaux avec les autres êtres vivants :
+  - animaux ; champignons, bactéries.
+  - Déterminer les principaux milieux de vie des végétaux.
+  - Lister les espèces végétales endémiques du milieu.
+  - Identifier le rôle des plantes dans le cycle biogéochimique.
+  - Réaliser une culture des plantes dans un site choisi.
+  - Règne des Animaux
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions de l’élève)
+  - Relever les caractéristiques distinctives des animaux.
+  - Distinguer les principaux groupes d’animaux.
+  - Relever les différents types de relation entre les espèces animales.
+  - les différents types de relation entre l’Homme et les animaux.
+  - Lister les espèces animales endémiques du milieu.
+  - Réaliser l’élevage de quelques espèces animales.
+  - Nomenclature binominale
+  - Actions (de l’élève)
+  - Indiquer le nom scientifique de l’Homme, du palmier, du gorille, du manguier, du caféier…
+  - Distinguer les différents termes qui interviennent dans la nomenclature d’une espèce vivante.
+  - Énoncer les règles qui interviennent dans la nomenclature scientifique des espèces vivantes.
+- evaluation_items: 1. Exemples d’items a. Distinguer et différencier les principales unités employées dans la classification des êtres vivants. b. Quels sont les principaux règnes actuels des êtres vivants ? c. Quelles ressemblances faites-vous entre : • Chien, loup, fennec, renard? • Canidés, Félidés, Hyénidés, Mustélidés? • Carnivores, Omnivores, Cétacés, Herbivores, Lagomorphes ? • Invertébrés et Vertébrés? d. Donnez la position taxonomique et systématique de l’Homme. 2. Situation similaire à traiter Établir la classification générale du Règne végétal.
+
+### MSVT5.16 — Les biotechnologies
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: les biotechnologies 3e-HUM ; cours les biotechnologies 3e année des Humanités (5e secondaire) RDC ; exercices les biotechnologies 3e-HUM ; biotechnologies modernes
+- savoirs_essentiels: Biotechnologies modernes
+- competence: Traiter des situations faisant appel à : biotechnologies modernes.
+- exemple_situation: Les biotechnologies incarnent-elles l’alliance entre la Science du vivant (Biologie) et des technologies issues de diverses autres disciplines (Physique, Chimie, Informatique…). L’enseignant des SVT de la 3ème année des Humanités Scientifiques d’une école située à plusieurs kilomètres de la ville fait savoir à ses apprenants que les biotechnologies exercent un grand impact dans plusieurs secteurs dont celui de la santé, de l’environnement, de l’agriculture et de l’industrie. En bref, un moyen de résoudre certains problèmes qui surgissent dans le milieu. Plusieurs activités sont proposées aux apprenants afin de confirmer les propos de l’enseignant.
+- activites_eleve:
+  - Culture des plantes in vitro
+  - Actions (de l’élève)
+  - Identifier le matériel utilisé dans la culture in vitro des plantes.
+  - Énumérer les différentes étapes de la culture in vitro des plantes.
+  - Décrire chaque étape de la culture in vitro.
+  - Nommer l’enceinte où se réalise la culture in vitro.
+  - Schématiser la serre ou le phytotron.
+  - Fécondation in vitro chez les animaux
+  - Actions (de l’élève)
+  - Répertorier quelques techniques de fécondation in vitro.
+  - Distinguer les différentes étapes de la fécondation in vitro.
+  - Indiquer les conseils pratiques à suivre en cas de la fécondation in vitro.
+  - les avantages de la fécondation in vitro.
+  - les inconvénients de la fécondation in vitro.
+  - Clonage et manipulations génétiques
+  - Activités (de l’élève)
+  - Contenus (sur lesquels portent les actions de l’élève)
+  - Répertorier les différents concepts de base de la génétique.
+  - Distinguer les différents modes de multiplication végétative chez les plantes supérieures.
+  - Observer les plantes obtenues à partir des boutures.
+  - Récolter les informations sur la brebis « Dolly »
+  - Nommer le processus de l’obtention de la brebis « Dolly ».
+  - Répertorier des cas semblables à la brebis Dolly
+  - Relever les avantages du clonage.
+  - les inconvénients du clonage.
+  - Distinguer les différents types de clonage.
+  - Organismes génétiquement modifiés (OGM)
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions de l’élève)
+  - Ressortir l’intérêt des OGM.
+  - les éléments nécessaires qui interviennent dans l’obtention des OGM.
+  - le principe fondamental de l’obtention des OGM.
+  - Identifier les différentes techniques d’obtention des OGM.
+  - l’élément ou la structure de base qui intervient dans le processus d’obtention des OGM.
+  - la technique en vigueur de la détection des OGM.
+  - Relever les avantages des OGM les risques des OGM.
+- evaluation_items: 1. Exemples d’items a. Quelle est l’importance des biotechnologies dans la vie courante ? b. Quel est l’apport des biotechnologies sur : • la santé ? • l’agriculture? c. Énumérer quelques techniques des fécondations in vitro. 72 d. Quel est l’élément de base qui intervient dans l’obtention des OGM ? 2. Situation similaire à traiter Comparer un aliment transgénique d’un aliment non transgénique Se référer au tableau ci-dessous pour différencier un aliment transgénique d’un aliment non transgénique. Aliment transgénique Aliment non transgénique Source Composition Avantages Risques
+
+### MSVT5.17 — Geologie
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: geologie 3e-HUM ; cours geologie 3e année des Humanités (5e secondaire) RDC ; exercices geologie 3e-HUM ; structure interne de la terre
+- savoirs_essentiels: Structure interne de la terre
+- competence: Traiter des situations faisant appel à : Structure interne de la terre.
+- exemple_situation: Les géologues estiment que la structure interne mesure approximativement 7.385 km d’épaisseur. Cette épaisseur est constituée des enveloppes successives comprenant chacune un état physique et quelques éléments chimiques spécifiques. Structure terrestre interne De l’extérieur au centre de la terre, ces enveloppes s’échelonnent et se répartissent sur une distance allant de l’extérieur à l’intérieur en km : 35, 700, 2885, 5155, 6371. L’enseignant de SVT de la 3ème année des humanités scientifiques de l’Institut Tolingana à Kinshasa donne à ses élèves des tâches suivantes: représenter schématiquement la structure de la terre, nommer chaque couche et déterminer la couche qui correspond aux plaques tectoniques.
+- activites_eleve:
+  - Couper l’avocat verticalement ou transversalement.
+  - Identifier les différentes couches observables de la coupe d’avocat.
+  - Comparer les couches de l’avocat à celles de la terre.
+  - Déterminer le nombre des couches.
+  - Indiquer l’état physique de chaque couche.
+  - les éléments chimiques dominants de chaque couche.
+  - Décrire la croûte, le manteau supérieur, le manteau inférieur, le noyau supérieur, le noyau inférieur.
+  - Estimer l’épaisseur de chaque couche.
+  - Schématiser la coupe de terre.
+- evaluation_items: 1. Exemples d’items 74 a. Nommer les cinq couches de la structure de la terre. b. Déterminer pour chaque couche, l’élément chimique dominant. 2. Situation similaire à traiter Décrire l’état physique des différentes couches de la terre.
+
+### MSVT5.18 — Geologie
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: geologie 3e-HUM ; cours geologie 3e année des Humanités (5e secondaire) RDC ; exercices geologie 3e-HUM ; séismes
+- savoirs_essentiels: Séismes
+- competence: Traiter des situations faisant appel à : Séismes.
+- exemple_situation: Il y a 420 millions d’années la planète terre était un supercontinent (Angee) tel qu’on le voit sur l’image ci-contre avec des grands morceaux. Ceux-ci se déplacent de quelques centimètres par an, se frottent les uns par rapport aux autres en accumulant de l’énergie qui entraîne une rupture brusque. A Chaque fracture brusque de ces morceaux, la terre bouge. C’est un phénomène désastreux qui s’est produit légèrement tout récemment à Likasi au haut Katanga. Le tremblement de terre touche souvent les côtes des océans. Il en découle de nos jours que ces plaques sont devenues continents. L’enseignant de SVT en 3ème année des humanités scientifiques demande à ses élèves de chercher sur le Net une explication concernant l’apparition de cinq continents actuels.
+- activites_eleve:
+  - Indiquer l’origine de tremblement de la terre.
+  - Localiser les zones prédisposées au tremblement de terre.
+  - Décrire les signes précurseurs d’un séisme.
+  - le sens de déplacement des plaques tectoniques.
+  - le sens de frottement des plaques tectoniques.
+  - Déterminer le produit de frottement des plaques tectoniques.
+  - l’échelle de mesure des séismes.
+  - Distinguer les types de séismes.
+  - Identifier les conséquences des séismes dans le monde.
+- evaluation_items: - Nommer le produit de la dislocation de Gondwana. - Quels sont les deux types de séisme?
+- evaluation_situation: . Situation similaire à traiter Les scientifiques prédisent une énième éruption du volcan Nyiragongo à Goma au Nord Kivu d’ici 2021. Ce phénomène est semblable au séisme qui se caractérise par une fracture brusque des plaques tectoniques et l’explosion des laves à la surface de la terre. Les apprenants sont appelés à Comparer un séisme à un Volcan.
+
+### MSVT5.19 — Geologie
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: geologie 3e-HUM ; cours geologie 3e année des Humanités (5e secondaire) RDC ; exercices geologie 3e-HUM ; ressources géologiques en rd congo
+- savoirs_essentiels: Ressources géologiques en RD Congo
+- competence: Traiter des situations faisant appel à : Ressources géologiques en RD Congo.
+- exemple_situation: Lors d’une séquence didactique animée par l’enseignant des SVT de la 3ème année des Humanités Scientifiques, les élèves devaient argumenter sur le principe qui stipule que : la République Démocratique du Congo est un scandale géologique. L’élève Jean MUKUMAR s’est appuyé sur un article paru dans le Journal Officiel, et selon lequel les ressources géologiques de la RD Congo sont au cœur des convoitises. Son collègue, Jean MAYAMBALA, se référant sur le rapport publié par le Programme des Nations Unies sur l’Environnement (PNUE), relatif à la problématique de l’eau en RDC : Défis et Opportunités, a fait savoir à l’auditoire que les eaux de surface de la RDC représentent environ 52% des réserves en eau de l’Afrique. L’enseignant a demandé à ses apprenants d’établir la carte géologique de la RDC afin d’identifier les différents gisements, ainsi que les provinces qui regorgent ces gisements.
+- activites_eleve:
+  - 1. Ressources en eau de la RDC
+  - Actions (de l’élève)
+  - Déterminer la superficie de la RDC.
+  - Estimer la population actuelle de la RDC.
+  - Identifier l’hydrologie de la RDC.
+  - Répartir les lacs de la RDC sur le plan géographique.
+  - Nommer ces lacs.
+  - Dresser la carte hydrographique de la RDC.
+  - 2. Ressources énergétiques de la RDC
+  - Actions (de l’élève)
+  - Déterminer la position de la RDC sur le plan énergétique dans le monde.
+  - la position de la RDC sur le plan énergétique en Afrique.
+  - la position de la RDC sur le plan énergétique en Afrique centrale.
+  - Estimer le potentiel énergétique de la RDC.
+  - Localiser le site énergétique le plus vaste en RDC.
+  - Répertorier les différents barrages et centrales hydro électriques de la
+  - RDC.
+  - 3. Ressources en matériaux de construction en RDC
+  - Actions (de l’élève)
+  - Lister les différents matériaux de construction.
+  - Identifier différents sites de ressources en matériaux de construction en
+  - RDC
+  - Distinguer les catégories de déchets des matériaux de construction.
+  - 4. Principaux minerais de la RDC et leurs importances.
+  - Actions (de l’élève)
+  - Contenus (sur lesquels portent les actions de l’élève).
+  - Lister les différents minerais de la RDC.
+  - Localiser les différents gisements miniers de la RDC.
+  - Énumérer quelques sociétés minières de la RDC.
+  - Relever l’importance de quelques minerais présents dans le sol et le sous-sol de la RDC.
+  - Dresser la carte minière de la RDC.
+- evaluation_items: 1. Exemples d’items a. Distinguer les différentes catégories des ressources géologiques de la RDC. b. Quelle est la puissance de l’énergie électrique produite par le barrage hydro électrique d’Inga ? c. Choisir une province minière de la RDC et inventorier quelques minerais qui s’y trouvent. 2. Situation similaire à traiter La RDC « Scandale géologique » est une source de conflit de ses richesses. Développer le sujet.
+
+### MSVT5.20 — Ecologie
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: ecologie 3e-HUM ; cours ecologie 3e année des Humanités (5e secondaire) RDC ; exercices ecologie 3e-HUM ; dégradation des espaces
+- savoirs_essentiels: Dégradation des espaces
+- competence: Traiter des situations faisant appel à : Dégradation des espaces.
+- exemple_situation: Au fil des temps, la nature a trop perdu de ses caractéristiques originales. D’un côté, les espaces s’auto dégradent et de l’autre, l’homme détruit aussi la nature par ses actions. Devant cette dégradation systématique de la nature, Monsieur Ndilu qui enseigne la SVT en 3ème année des humanités scientifiques de l’Institut Bopeto dans la province de Tshuapa soumet ses élèves à un exercice d’identification des origines de ces changements à impacts négatifs et de proposer des solutions de remédiation.
+- activites_eleve:
+  - 1. Causes naturelles
+  - Décrire désertification, sècheresse, salinisation du sol, érosion du sol.
+  - les caractéristiques géophysiques d’un désert.
+  - Indiquer les causes de l’absence des êtres vivants dans le Sahara.
+  - Déterminer le responsable de l’hostilité de la vie dans le désert.
+  - Identifier les autres causes du même responsable dans votre milieu.
+  - 2. Causes anthropiques
+  - Décrire les risques de feu de brousse et de la déforestation sur la biodiversité.
+  - Déterminer les différents types des pressions que l’homme exerce sur la nature.
+  - Identifier les dégâts que les gros bétails causent sur la nature.
+  - les dégâts que les pesticides causent aux êtres vivants et dans la nature.
+  - Sensibiliser les communautés à la bonne gestion de la nature.
+- evaluation_items: Compléter ce tableau en cochant le responsable de la dégradation des espaces. Type de dégradations Nature Homme Désertification Pesticide Sécheresse Surpâturage Spoliation des espaces
+- evaluation_situation: La commune de Kisenso est située sur une colline qui surplombe une partie de la commune de Matete. Lors des pluies diluviennes, les eaux de ruissellement emportent des grandes quantités des terres vers le bas et provoquent des érosions. Déterminer les causes, les conséquences et les stratégies d’amélioration.
+
+### MSVT5.21 — Écologie
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: écologie 3e-HUM ; cours écologie 3e année des Humanités (5e secondaire) RDC ; exercices écologie 3e-HUM ; lutte contre la dégradation des espaces
+- savoirs_essentiels: Lutte contre la dégradation des espaces
+- competence: Traiter des situations faisant appel à : Lutte contre la dégradation des espaces.
+- exemple_situation: L’arbre séquestre le gaz carbonique atmosphérique et contribue sensiblement dans la lutte contre le réchauffement climatique. Le 5 juin de chaque année est déclarée journée mondiale de l’arbre. Comme défis à relever, la R D Congo peut-elle planter 1.000.000.000 d’arbres chaque année ? Pour relever ce défi, l’enseignant de SVT de la 3ème année des Humanités scientifiques d’une école située dans un paysage dominé par la savane demande à ses élèves d’envisager des stratégies qui stimuleraient chaque congolais à apporter sa contribution dans l’atteinte de cet objectif.
+- activites_eleve:
+  - Reboisement
+  - Choisir le site à reboiser.
+  - Sélectionner les essences vertes à croissance rapide.
+  - les essences à utilité communautaire.
+  - Repiquer les jeunes plants sélectionnés.
+  - Entretenir les espaces exploités.
+  - Protéger les espaces exploités.
+  - Espaces publics
+  - Localiser les terrains à lotir.
+  - Prévoir les espaces d’intérêt public (écoles, terrains de jeux, marchés routes…).
+  - Aménager le terrain.
+  - Sécuriser les espaces destinés aux besoins de la communauté.
+  - Entretenir ces espaces.
+  - Règlementer l’utilisation des espaces pour l’intérêt de la population.
+  - 3. Jardins scolaires
+  - Choisir le sol adapté.
+  - Rassembler les outils de travail.
+  - Amender le sol ou le terrain.
+  - Identifier la qualité des légumes spécifiques du milieu.
+  - Sélectionner les semences de qualité.
+  - Choisir la bonne saison.
+  - Arroser le sol ou les plates-bandes apprêtées.
+  - l’espace exploité matin et soir.
+  - Opérer le semis.
+  - Surveiller les étapes de développement des plants à partir de la germination.
+  - Entretenir les espaces exploités jusqu’à la récolte.
+- evaluation_items: . Exemples d’items a. Nommer le phénomène au cours duquel l’arbre séquestre le CO2. b. Citer quelques essences à croissance rapide du milieu. c. Décrire l’état des espaces publics de la contrée.
+- evaluation_situation: . Situation similaire à traiter La population congolaise est estimée à 80.000.000 d’habitants. Pour avoir 1.000.000.000 d’arbres, combien des pieds chaque congolais doit planter pour atteindre cet objectif d’ici le 5 juin 2020 ?
+
+### MSVT5.22 — Écologie
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: écologie 3e-HUM ; cours écologie 3e année des Humanités (5e secondaire) RDC ; exercices écologie 3e-HUM ; urbanisme et aménagement des espaces
+- savoirs_essentiels: Urbanisme et aménagement des espaces
+- competence: Traiter des situations faisant appel à : Urbanisme et aménagement des espaces.
+- exemple_situation: Dans les milieux ruraux, les cases sont parsemées pêlemêle. En ville par contre, les infrastructures modernes et durables sont prévues: des écoles, des jeux, des marchés, des routes, des immeubles, des jardins botaniques et zoologiques. Cette organisation et cet aménagement des espaces urbains ont des impacts négatifs sur l’environnement. L’enseignant de SVT de 3ème année des humanités scientifiques d’une école de la place demande à ses élèves de dégager le risque environnemental du modernisme sur les écosystèmes.
+- activites_eleve:
+  - Urbanisme et Aménagement es espaces
+  - Localiser l’espace non urbanisé et non aménagé.
+  - l’espace urbanisé et aménagé.
+  - Observer les infrastructures de deux milieux.
+  - Comparer le niveau de vie des habitants de deux milieux.
+  - Décrire les écosystèmes de l’espace avant l’aménagement.
+  - les écosystèmes de l’espace après l’aménagement.
+  - les dommages de l’aménagement sur l’environnement.
+  - Grands travaux et Impacts
+  - Visiter les zones d’exécution des grands travaux : exploitations minières, construction des infrastructures etc.
+  - Dégager les impacts de ces travaux sur les écosystèmes.
+  - l’impact social de ces travaux.
+  - l’impact économique de ces travaux.
+  - Déterminer le mécanisme de remédiation approprié à chaque cas.
+  - les règles de prévention des conflits sociaux.
+  - Assainissement
+  - Visiter un village, un quartier moderne ou une ville.
+  - Identifier le mode de gestion des eaux usées et autres déchets domestiques.
+  - Prévoir la station d’épuration des eaux usées.
+  - Drainer les eaux usées vers les rivières ou dans le sol.
+  - Transporter les déchets vers les décharges publiques.
+  - Recycler les eaux usées et les déchets.
+  - Rejeter les eaux traitées dans le milieu naturel.
+- evaluation_items: 1. Exemples items a) Énumérer quelques préalables urbanistiques exigés pour lotir un terrain. b) Citer deux grands travaux à impact négatif sur le sol et sur la biodiversité. c) Comment opérer un assainissement collectif 2. Situation similaire à traiter Pour des raisons économiques notamment l’exploitation minière, un lac est vidé de son eau pour céder place à une montagne de terre issue de l’exploitation minière. Décrire le devenir de la biodiversité qui habitait cet écosystème.
+
+### MSVT5.23 — Écologie
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: écologie 3e-HUM ; cours écologie 3e année des Humanités (5e secondaire) RDC ; exercices écologie 3e-HUM ; tourisme
+- savoirs_essentiels: Tourisme
+- competence: Traiter des situations faisant appel à : Tourisme.
+- exemple_situation: L’enseignant de SVT d’un collège de la place organise régulièrement des sorties avec ses élèves dans différents sites : le jardin botanique et zoologique, les aires protégées et les espaces aménagés pour les jeux et le recueillement. Certains de ces espaces (parcs nationaux) couvrent des Km2 de superficie et abritent une biodiversité endémique et protégée. Ils attirent beaucoup des visiteurs venant de partout à travers le monde. Les élèves sont appelés à noter tout ce qu’ils observent au cours de ces visites et déterminent l’importance de ce lieu. Forêt : industrie touristique
+- activites_eleve:
+  - Site touristique
+  - Visiter un jardin botanique ou zoologique, un parc.
+  - Noter le contenu de ces lieux.
+  - Déterminer les êtres vivants dominants.
+  - les catégories des visiteurs potentiels de ces lieux.
+  - les raisons profondes de ces visiteurs qui affluent.
+  - l’importance économique de ces visites pour le pays.
+  - Rédiger le rapport de la visite.
+  - Biodiversité endémique
+  - Localiser les espèces végétales et animales rares dans les jardins : botanique, zoologique, parc visités.
+  - l’Okapi, mammifère typique de la RD.Congo.
+  - le Bonobo mammifère de la RD.Congo en voie d’extinction.
+  - Envisager les mesures de protection des espèces menacées.
+  - les mesures de protection de la biodiversité en général.
+  - Déterminer les caractéristiques d’une espèce endémique.
+- evaluation_items: a) Exemples items a) Qu’appelle-on jardin botanique, un jardin zoologique, une aire protégée ? b) Quelles sont les raisons d’être de ces sites dans un pays? (b) Situation similaire à traiter Décrire le contenu d’un site de loisir ou de distraction du milieu.
+
+### MSVT5.24 — Ecologie
+- type: matrice_programme | niveau: 3e-HUM | matiere: Sciences de la vie et de la terre | rubrique: SVT | base: programme_officiel
+- requetes_cibles: ecologie 3e-HUM ; cours ecologie 3e année des Humanités (5e secondaire) RDC ; exercices ecologie 3e-HUM ; tensions sociales
+- savoirs_essentiels: Tensions sociales
+- competence: Traiter des situations faisant appel à : Tensions sociales.
+- exemple_situation: L’humanité gère des conflits qui aboutissent souvent à des casses et même à la mort d’homme. Les causes sont multiples ; mais le plus souvent, l’injustice sociale, l’expropriation d’un patrimoine, la spoliation des domaines publics ou privés, la lutte pour la survie etc… A l’issue de sa séquence didactique en SVT sur la gestion du patrimoine « Forêt », l’enseignant Mutomb de la 3ème année des humanités scientifiques demande à ses élèves d’inventorier dans leur milieu certains cas qui sont à la base des conflits sociaux.
+- activites_eleve:
+  - Actions (de l’élève)
+  - Relever les causes des conflits sociaux dans une communauté.
+  - deux cas d’injustice sociale dans un pays.
+  - Citer quelques cas vécus qui engendrent les querelles.
+  - deux cas d’expropriation vécus dans le milieu.
+  - un cas de spoliation d’un espace publique ou privé.
+  - Indiquer les solutions possibles pour régler les tensions sociales.
+  - Monter une stratégie pour réconcilier deux communautés opposées
+- evaluation_items: a. Qu’appelle-t-on conflit social ? b. Donnez un exemple d’un cas de l’injustice social.
+- evaluation_situation: Compléter le tableau ci-dessous avec les cas connus. Expropriation d’un patrimoine Spoliation d’un bien public ou privé Lutte pour la survie Injustice sociale
