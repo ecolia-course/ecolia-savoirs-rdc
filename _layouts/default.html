@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'fr' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--mut:#555;--ln:#ddd;--ac:#0a5fb4}
+@media (prefers-color-scheme:dark){:root{--bg:#14161a;--fg:#e8e8e8;--mut:#aaa;--ln:#333;--ac:#7ab7ff}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:1rem 16px 3rem}
+a{color:var(--ac)}table{border-collapse:collapse;display:block;overflow-x:auto}
+td,th{border:1px solid var(--ln);padding:.3rem .6rem}code,pre{background:rgba(127,127,127,.15);border-radius:4px}
+pre{padding:.6rem;overflow-x:auto}header a{font-weight:600;text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+<header><a href="{{ '/' | relative_url }}">ECOLIA · Savoirs scolaires RDC</a></header>
+{{ content }}
+<hr><p><small>Source : ECOLIA — <a href="https://ecolia-course.pages.dev">ecolia-course.pages.dev</a></small></p>
+</main>
+</body>
+</html>
